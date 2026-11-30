@@ -7427,5 +7427,62 @@
   "main_at_utc": "2026-12-01T14:00:00",
   "main": {},
   "added": "2026-11-30"
+ },
+ {
+  "slug": "fort-worth-water-bills-up-jan-1-2027",
+  "town": "Fort Worth",
+  "versions": [
+   {
+    "v": "A",
+    "tag": "reel-fort-worth-water-bills-up-jan-1-2027-a",
+    "asset": "fort-worth-water-bills-up-jan-1-2027-A.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\nFort Worth water bills go up on January 1, and the average home pays about 1.32 more a month for water and sewer.\n\nFort Worth approved a 4.3 billion dollar budget on Sept. 15. Starting Jan. 1, 2027, water goes up 3.6% and wastewater 2.85%. Stormwater goes from 6.61 to 6.94 a month the same day.\n\nFor an average home, that's about 1.32 more a month for water and sewer. The city's rate report breaks it into 70 cents for water and 62 cents for wastewater.\n\nTrash already went up Oct. 1, and a 3 dollar street maintenance fee starts in February 2028. Small numbers, but they stack.\n\nA house payment is never just the mortgage. So the real question is which towns still fit your budget.\n\nSources: Community Impact, Oct. 14 and Aug. 21, 2026. City of Fort Worth rate report, Aug. 17, 2026.\n\nPhotos: Michael Barera, CC BY-SA 4.0, Billy Hathorn, CC BY-SA 3.0, Andrew Postell, CC BY-SA 3.0, Larry D. Moore, CC BY 4.0, Gordon Reid, CC BY-SA 3.0, Paul Lowry, CC BY 2.0, via Wikimedia Commons. They show around Fort Worth and Tarrant County.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-11-30T21:00:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-11-30",
+    "pick_at_utc": [
+     "2026-12-01T14:00:00",
+     "2026-12-01T19:00:00",
+     "2026-12-02T01:00:00"
+    ]
+   },
+   {
+    "v": "B",
+    "tag": "reel-fort-worth-water-bills-up-jan-1-2027-b",
+    "asset": "fort-worth-water-bills-up-jan-1-2027-B.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\nFort Worth homes get three bill bumps in four months, trash in October, then water and stormwater in January.\n\nFort Worth approved a 4.3 billion dollar budget on Sept. 15. Starting Jan. 1, 2027, water goes up 3.6% and wastewater 2.85%. Stormwater goes from 6.61 to 6.94 a month the same day.\n\nFor an average home, that's about 1.32 more a month for water and sewer. The city's rate report breaks it into 70 cents for water and 62 cents for wastewater.\n\nTrash already went up Oct. 1, and a 3 dollar street maintenance fee starts in February 2028. Small numbers, but they stack.\n\nA house payment is never just the mortgage. So the real question is which towns still fit your budget.\n\nSources: Community Impact, Oct. 14 and Aug. 21, 2026. City of Fort Worth rate report, Aug. 17, 2026.\n\nPhotos: Michael Barera, CC BY-SA 4.0, Billy Hathorn, CC BY-SA 3.0, Andrew Postell, CC BY-SA 3.0, Larry D. Moore, CC BY 4.0, Gordon Reid, CC BY-SA 3.0, Paul Lowry, CC BY 2.0, via Wikimedia Commons. They show around Fort Worth and Tarrant County.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-11-30T21:30:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-11-30",
+    "pick_at_utc": [
+     "2026-12-01T14:00:00",
+     "2026-12-01T19:00:00",
+     "2026-12-02T01:00:00"
+    ]
+   },
+   {
+    "v": "C",
+    "tag": "reel-fort-worth-water-bills-up-jan-1-2027-c",
+    "asset": "fort-worth-water-bills-up-jan-1-2027-C.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\nOn January 1, Fort Worth water, sewer and stormwater rates all go up on the same day.\n\nFort Worth approved a 4.3 billion dollar budget on Sept. 15. Starting Jan. 1, 2027, water goes up 3.6% and wastewater 2.85%. Stormwater goes from 6.61 to 6.94 a month the same day.\n\nFor an average home, that's about 1.32 more a month for water and sewer. The city's rate report breaks it into 70 cents for water and 62 cents for wastewater.\n\nTrash already went up Oct. 1, and a 3 dollar street maintenance fee starts in February 2028. Small numbers, but they stack.\n\nA house payment is never just the mortgage. So the real question is which towns still fit your budget.\n\nSources: Community Impact, Oct. 14 and Aug. 21, 2026. City of Fort Worth rate report, Aug. 17, 2026.\n\nPhotos: Michael Barera, CC BY-SA 4.0, Billy Hathorn, CC BY-SA 3.0, Andrew Postell, CC BY-SA 3.0, Larry D. Moore, CC BY 4.0, Gordon Reid, CC BY-SA 3.0, Paul Lowry, CC BY 2.0, via Wikimedia Commons. They show around Fort Worth and Tarrant County.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-11-30T22:00:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-11-30",
+    "pick_at_utc": [
+     "2026-12-01T14:00:00",
+     "2026-12-01T19:00:00",
+     "2026-12-02T01:00:00"
+    ]
+   }
+  ],
+  "pick": "day",
+  "keyword": "BUDGET",
+  "trials_ok": true,
+  "main_at_utc": "2026-12-01T14:00:00",
+  "main": {},
+  "added": "2026-11-30"
  }
 ]
