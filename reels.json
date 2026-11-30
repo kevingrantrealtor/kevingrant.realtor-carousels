@@ -7370,5 +7370,62 @@
   "main_at_utc": "2026-11-25T14:00:00",
   "main": {},
   "added": "2026-11-24"
+ },
+ {
+  "slug": "frisco-utility-bills-up-january-10-72",
+  "town": "Frisco",
+  "versions": [
+   {
+    "v": "A",
+    "tag": "reel-frisco-utility-bills-up-january-10-72-a",
+    "asset": "frisco-utility-bills-up-january-10-72-A.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\nFrisco homes are looking at about 10 dollars more a month on the utility bill, starting in January.\n\nFrisco's council approved its budget on Sept. 15 and kept the property tax rate flat for a third year. The city still expects the average tax bill to go up about 8 dollars a month.\n\nWater, sewer and stormwater rates go up too. Community Impact puts the average home at 10.72 more a month combined, and the city says about 10 dollars, starting in January.\n\nThe city says it's passing through about a 9% increase from the North Texas Municipal Water District, and only 4% of a 13% sewer increase. Trash and recycling don't change for homes.\n\nThe tax rate is only half the bill. So the real question is which towns still fit your budget.\n\nSources: City of Frisco, Sept. 16, 2026. Community Impact, Sept. 16, 2026.\n\nPhotos: \ub9e4\uc77c \ub204\uad70\uac00\uac00 \ub3c4\ub451\ub9de\uc744 \ub54c\ub9c8\ub2e4, CC0, Rainchill, CC BY 3.0, Loadmaster (David R. Tribble), CC BY-SA 3.0, Ranch9613, CC0, Michael Barera, CC BY-SA 4.0, via Wikimedia Commons. They show around Frisco.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-11-30T19:00:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-11-30",
+    "pick_at_utc": [
+     "2026-12-01T14:00:00",
+     "2026-12-01T19:00:00",
+     "2026-12-02T01:00:00"
+    ]
+   },
+   {
+    "v": "B",
+    "tag": "reel-frisco-utility-bills-up-january-10-72-b",
+    "asset": "frisco-utility-bills-up-january-10-72-B.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\nFrisco says it isn't the one driving water bills up, and it named who is.\n\nFrisco's council approved its budget on Sept. 15 and kept the property tax rate flat for a third year. The city still expects the average tax bill to go up about 8 dollars a month.\n\nWater, sewer and stormwater rates go up too. Community Impact puts the average home at 10.72 more a month combined, and the city says about 10 dollars, starting in January.\n\nThe city says it's passing through about a 9% increase from the North Texas Municipal Water District, and only 4% of a 13% sewer increase. Trash and recycling don't change for homes.\n\nThe tax rate is only half the bill. So the real question is which towns still fit your budget.\n\nSources: City of Frisco, Sept. 16, 2026. Community Impact, Sept. 16, 2026.\n\nPhotos: \ub9e4\uc77c \ub204\uad70\uac00\uac00 \ub3c4\ub451\ub9de\uc744 \ub54c\ub9c8\ub2e4, CC0, Rainchill, CC BY 3.0, Loadmaster (David R. Tribble), CC BY-SA 3.0, Ranch9613, CC0, Michael Barera, CC BY-SA 4.0, via Wikimedia Commons. They show around Frisco.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-11-30T20:00:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-11-30",
+    "pick_at_utc": [
+     "2026-12-01T14:00:00",
+     "2026-12-01T19:00:00",
+     "2026-12-02T01:00:00"
+    ]
+   },
+   {
+    "v": "C",
+    "tag": "reel-frisco-utility-bills-up-january-10-72-c",
+    "asset": "frisco-utility-bills-up-january-10-72-C.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\nFrisco kept its tax rate flat for a third year, but the utility bill is a different story.\n\nFrisco's council approved its budget on Sept. 15 and kept the property tax rate flat for a third year. The city still expects the average tax bill to go up about 8 dollars a month.\n\nWater, sewer and stormwater rates go up too. Community Impact puts the average home at 10.72 more a month combined, and the city says about 10 dollars, starting in January.\n\nThe city says it's passing through about a 9% increase from the North Texas Municipal Water District, and only 4% of a 13% sewer increase. Trash and recycling don't change for homes.\n\nThe tax rate is only half the bill. So the real question is which towns still fit your budget.\n\nSources: City of Frisco, Sept. 16, 2026. Community Impact, Sept. 16, 2026.\n\nPhotos: \ub9e4\uc77c \ub204\uad70\uac00\uac00 \ub3c4\ub451\ub9de\uc744 \ub54c\ub9c8\ub2e4, CC0, Rainchill, CC BY 3.0, Loadmaster (David R. Tribble), CC BY-SA 3.0, Ranch9613, CC0, Michael Barera, CC BY-SA 4.0, via Wikimedia Commons. They show around Frisco.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-11-30T20:30:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-11-30",
+    "pick_at_utc": [
+     "2026-12-01T14:00:00",
+     "2026-12-01T19:00:00",
+     "2026-12-02T01:00:00"
+    ]
+   }
+  ],
+  "pick": "day",
+  "keyword": "BUDGET",
+  "trials_ok": true,
+  "main_at_utc": "2026-12-01T14:00:00",
+  "main": {},
+  "added": "2026-11-30"
  }
 ]
