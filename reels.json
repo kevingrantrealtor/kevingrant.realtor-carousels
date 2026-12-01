@@ -7465,7 +7465,14 @@
     },
     "picked": true,
     "main_at_utc": "2026-12-02T01:00:00",
-    "judged": true
+    "judged": true,
+    "day1": {
+     "comments": 0,
+     "likes": 1,
+     "views": 302,
+     "kw": 0,
+     "age_h": 24.2
+    }
    }
   ],
   "pick": "day",
