@@ -7659,7 +7659,14 @@
     },
     "judged": true,
     "result": "not picked for the main feed",
-    "file_deleted": true
+    "file_deleted": true,
+    "day1": {
+     "comments": 0,
+     "likes": 1,
+     "views": 318,
+     "kw": 0,
+     "age_h": 24.2
+    }
    },
    {
     "v": "C",
@@ -7690,7 +7697,14 @@
     "main_media_id": "18097978133669851",
     "main_posted_at_utc": "2026-12-01T14:04:53",
     "result": "posted to the main feed",
-    "file_deleted": true
+    "file_deleted": true,
+    "day1": {
+     "comments": 0,
+     "likes": 9,
+     "views": 1221,
+     "kw": 0,
+     "age_h": 24.2
+    }
    }
   ],
   "pick": "day",
