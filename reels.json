@@ -7541,7 +7541,12 @@
     },
     "picked": true,
     "main_at_utc": "2026-12-01T19:00:00",
-    "judged": true
+    "judged": true,
+    "main_done": true,
+    "main_media_id": "18084113000443147",
+    "main_posted_at_utc": "2026-12-01T19:04:19",
+    "result": "posted to the main feed",
+    "file_deleted": true
    }
   ],
   "pick": "day",
