@@ -7838,5 +7838,62 @@
   "main_at_utc": "2026-12-03T14:00:00",
   "main": {},
   "added": "2026-12-02"
+ },
+ {
+  "slug": "denton-electric-increase-back-dec-1",
+  "town": "Denton",
+  "versions": [
+   {
+    "v": "A",
+    "tag": "reel-denton-electric-increase-back-dec-1-a",
+    "asset": "denton-electric-increase-back-dec-1-A.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\nDenton's council paused an electric rate increase in September, and on December 1 it came back.\n\nDenton runs its own electric company. Last budget year it planned on about 526.6 million dollars and brought in about 319.8 million, per the city's preliminary year-end numbers. That's about 207 million short. In July, its general manager said most of the revenue drop was data centers.\n\nIn September the council paused a 3% base rate increase. On December 1 it came back to the council, and the rate ordinance has a January 1 start date.\n\nThe city's own math: an average home using 1,000 kWh goes from 135.36 to 137.57 a month. That's 2.21. Small number. But in July, the city projected 7% electric increases in each of the next two budgets.\n\nThe light bill is part of the house payment. So the real question is which towns still fit your budget.\n\nSources: City of Denton council agenda and files 26-1879 and 26-1889, Dec. 1, 2026. Community Impact, Sept. 23, 2026. Denton Record-Chronicle, July 22 and Sept. 23, 2026.\n\nPhotos: Michael Barera, CC BY-SA 4.0, Rich Anderson, CC BY-SA 2.0, Adam Jones, CC BY-SA 2.0, Michael Modecki, CC BY-SA 4.0, via Wikimedia Commons. They show around Denton.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-12-02T22:00:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-12-02",
+    "pick_at_utc": [
+     "2026-12-03T14:00:00",
+     "2026-12-03T19:00:00",
+     "2026-12-04T01:00:00"
+    ]
+   },
+   {
+    "v": "B",
+    "tag": "reel-denton-electric-increase-back-dec-1-b",
+    "asset": "denton-electric-increase-back-dec-1-B.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\nDenton's electric company came up about 207 million dollars short of its budget last year, and the light bill is next.\n\nDenton runs its own electric company. Last budget year it planned on about 526.6 million dollars and brought in about 319.8 million, per the city's preliminary year-end numbers. That's about 207 million short. In July, its general manager said most of the revenue drop was data centers.\n\nIn September the council paused a 3% base rate increase. On December 1 it came back to the council, and the rate ordinance has a January 1 start date.\n\nThe city's own math: an average home using 1,000 kWh goes from 135.36 to 137.57 a month. That's 2.21. Small number. But in July, the city projected 7% electric increases in each of the next two budgets.\n\nThe light bill is part of the house payment. So the real question is which towns still fit your budget.\n\nSources: City of Denton council agenda and files 26-1879 and 26-1889, Dec. 1, 2026. Community Impact, Sept. 23, 2026. Denton Record-Chronicle, July 22 and Sept. 23, 2026.\n\nPhotos: Michael Barera, CC BY-SA 4.0, Rich Anderson, CC BY-SA 2.0, Adam Jones, CC BY-SA 2.0, Michael Modecki, CC BY-SA 4.0, via Wikimedia Commons. They show around Denton.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-12-02T22:30:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-12-02",
+    "pick_at_utc": [
+     "2026-12-03T14:00:00",
+     "2026-12-03T19:00:00",
+     "2026-12-04T01:00:00"
+    ]
+   },
+   {
+    "v": "C",
+    "tag": "reel-denton-electric-increase-back-dec-1-c",
+    "asset": "denton-electric-increase-back-dec-1-C.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\nLight bills in Denton could go up 2.21 a month on January 1, and that's only the start.\n\nDenton runs its own electric company. Last budget year it planned on about 526.6 million dollars and brought in about 319.8 million, per the city's preliminary year-end numbers. That's about 207 million short. In July, its general manager said most of the revenue drop was data centers.\n\nIn September the council paused a 3% base rate increase. On December 1 it came back to the council, and the rate ordinance has a January 1 start date.\n\nThe city's own math: an average home using 1,000 kWh goes from 135.36 to 137.57 a month. That's 2.21. Small number. But in July, the city projected 7% electric increases in each of the next two budgets.\n\nThe light bill is part of the house payment. So the real question is which towns still fit your budget.\n\nSources: City of Denton council agenda and files 26-1879 and 26-1889, Dec. 1, 2026. Community Impact, Sept. 23, 2026. Denton Record-Chronicle, July 22 and Sept. 23, 2026.\n\nPhotos: Michael Barera, CC BY-SA 4.0, Rich Anderson, CC BY-SA 2.0, Adam Jones, CC BY-SA 2.0, Michael Modecki, CC BY-SA 4.0, via Wikimedia Commons. They show around Denton.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-12-02T23:00:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-12-02",
+    "pick_at_utc": [
+     "2026-12-03T14:00:00",
+     "2026-12-03T19:00:00",
+     "2026-12-04T01:00:00"
+    ]
+   }
+  ],
+  "pick": "day",
+  "keyword": "BUDGET",
+  "trials_ok": true,
+  "main_at_utc": "2026-12-03T14:00:00",
+  "main": {},
+  "added": "2026-12-02"
  }
 ]
