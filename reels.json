@@ -7907,5 +7907,245 @@
   "main_at_utc": "2026-12-03T14:00:00",
   "main": {},
   "added": "2026-12-02"
+ },
+ {
+  "slug": "rental-515-harding",
+  "town": "",
+  "versions": [
+   {
+    "v": "B",
+    "tag": "rental-515-harding-b-20261202",
+    "asset": "515-harding-B.mp4",
+    "caption": "$1,850 a month for 3 bedrooms in Lavon.\n\nOne-story home in Grand Heritage, 1,755 square feet. Study with French doors. Granite counters and walk-in pantry.\n\nAvailable now. Lease: 12-month minimum.\nPets: Small dogs only, 40 lb or smaller. No cats.\n\nText me to see it: 972-975-8280\nKevin Grant, Pax Realty\nMLS# 21443024\n\n#dfwrentals #homeforlease #lavontx #grandheritage",
+    "trial_at_utc": "2026-12-02T23:30:00",
+    "keyword": "",
+    "batch": "2026-12-02",
+    "pick_at_utc": [
+     "2026-12-05T23:30:00"
+    ],
+    "judged": true,
+    "main_done": true,
+    "result": "main-feed repost turned off by Kevin (trials only)"
+   },
+   {
+    "v": "C",
+    "tag": "rental-515-harding-c-20261202",
+    "asset": "515-harding-C.mp4",
+    "caption": "Here's a quick walk through 515 Harding Lane in Lavon.\n\nEntry, living room, kitchen, bedroom, second bath, backyard. 3 bedrooms, 2 baths, plus a study, 1,755 square feet. It's for lease at $1,850 a month.\n\nDeposit $1,850. $25 application per adult.\nPets: Small dogs only, 40 lb or smaller. No cats.\n\nWant to see it in person? Text me at 972-975-8280.\nKevin Grant, Pax Realty\nMLS# 21443024\n\n#homeforlease #lavontx #grandheritage #dfwrentals",
+    "trial_at_utc": "2026-12-03T17:00:00",
+    "keyword": "",
+    "batch": "2026-12-03",
+    "pick_at_utc": [
+     "2026-12-06T17:00:00"
+    ],
+    "judged": true,
+    "main_done": true,
+    "result": "main-feed repost turned off by Kevin (trials only)"
+   }
+  ],
+  "pick": "day",
+  "keyword": "",
+  "trials_ok": true,
+  "main_at_utc": "2026-12-05T23:30:00",
+  "main": {
+   "done": true,
+   "result": "main-feed repost turned off by Kevin (trials only)"
+  },
+  "added": "2026-12-02"
+ },
+ {
+  "slug": "rental-3912-sonoma",
+  "town": "",
+  "versions": [
+   {
+    "v": "B",
+    "tag": "rental-3912-sonoma-b-20261202",
+    "asset": "3912-sonoma-B.mp4",
+    "caption": "$2,095 a month for 4 bedrooms in Denton.\n\nTwo-story home in The Vintage, 1,634 square feet. All four bedrooms upstairs. Luxury vinyl plank on the first floor.\n\nAvailable now. Lease: 12-month minimum.\nPets: Small dogs only, 40 lb or smaller. No cats.\n\nText me to see it: 972-975-8280\nKevin Grant, Pax Realty\nMLS# 21443014\n\n#dfwrentals #dentonrentals #dentontx #homeforlease",
+    "trial_at_utc": "2026-12-03T00:00:00",
+    "keyword": "",
+    "batch": "2026-12-02",
+    "pick_at_utc": [
+     "2026-12-06T00:00:00"
+    ],
+    "judged": true,
+    "main_done": true,
+    "result": "main-feed repost turned off by Kevin (trials only)"
+   },
+   {
+    "v": "C",
+    "tag": "rental-3912-sonoma-c-20261202",
+    "asset": "3912-sonoma-C.mp4",
+    "caption": "Here's a quick walk through 3912 Sonoma Drive in Denton.\n\nLiving room, kitchen, stairs, bedroom, bathroom, backyard. 4 bedrooms, 2.5 baths, 1,634 square feet. It's for lease at $2,095 a month.\n\nDeposit $2,095. $25 application per adult.\nPets: Small dogs only, 40 lb or smaller. No cats.\n\nWant to see it in person? Text me at 972-975-8280.\nKevin Grant, Pax Realty\nMLS# 21443014\n\n#dentonrentals #dentontx #homeforlease #dfwrentals",
+    "trial_at_utc": "2026-12-03T18:00:00",
+    "keyword": "",
+    "batch": "2026-12-03",
+    "pick_at_utc": [
+     "2026-12-06T18:00:00"
+    ],
+    "judged": true,
+    "main_done": true,
+    "result": "main-feed repost turned off by Kevin (trials only)"
+   }
+  ],
+  "pick": "day",
+  "keyword": "",
+  "trials_ok": true,
+  "main_at_utc": "2026-12-06T00:00:00",
+  "main": {
+   "done": true,
+   "result": "main-feed repost turned off by Kevin (trials only)"
+  },
+  "added": "2026-12-02"
+ },
+ {
+  "slug": "rental-3726-twin-oaks",
+  "town": "",
+  "versions": [
+   {
+    "v": "B",
+    "tag": "rental-3726-twin-oaks-b-20261202",
+    "asset": "3726-twin-oaks-B.mp4",
+    "caption": "$2,650 a month for 4 bedrooms in Flower Mound.\n\nTwo-story brick home in Timbercreek, 1,616 square feet. Cul-de-sac lot. Two living areas and two dining areas.\n\nAvailable now. Lease: 12-month minimum.\nPets: Small dogs only, 40 lb or smaller. No cats.\n\nText me to see it: 972-975-8280\nKevin Grant, Pax Realty\nMLS# 21443002\n\n#homeforlease #flowermoundrentals #flowermoundtx #dfwrentals",
+    "trial_at_utc": "2026-12-03T00:30:00",
+    "keyword": "",
+    "batch": "2026-12-02",
+    "pick_at_utc": [
+     "2026-12-06T00:30:00"
+    ],
+    "judged": true,
+    "main_done": true,
+    "result": "main-feed repost turned off by Kevin (trials only)"
+   },
+   {
+    "v": "C",
+    "tag": "rental-3726-twin-oaks-c-20261202",
+    "asset": "3726-twin-oaks-C.mp4",
+    "caption": "Here's a quick walk through 3726 Twin Oaks Court in Flower Mound.\n\nEntry, living room, kitchen, second living area, bedroom, bathroom. 4 bedrooms, 2.5 baths, 1,616 square feet. It's for lease at $2,650 a month.\n\nDeposit $2,650. $25 application per adult.\nPets: Small dogs only, 40 lb or smaller. No cats.\n\nWant to see it in person? Text me at 972-975-8280.\nKevin Grant, Pax Realty\nMLS# 21443002\n\n#flowermoundrentals #flowermoundtx #dfwrentals #homeforlease",
+    "trial_at_utc": "2026-12-03T19:00:00",
+    "keyword": "",
+    "batch": "2026-12-03",
+    "pick_at_utc": [
+     "2026-12-06T19:00:00"
+    ],
+    "judged": true,
+    "main_done": true,
+    "result": "main-feed repost turned off by Kevin (trials only)"
+   }
+  ],
+  "pick": "day",
+  "keyword": "",
+  "trials_ok": true,
+  "main_at_utc": "2026-12-06T00:30:00",
+  "main": {
+   "done": true,
+   "result": "main-feed repost turned off by Kevin (trials only)"
+  },
+  "added": "2026-12-02"
+ },
+ {
+  "slug": "rental-3104-canterbury",
+  "town": "",
+  "versions": [
+   {
+    "v": "B",
+    "tag": "rental-3104-canterbury-b-20261202",
+    "asset": "3104-canterbury-B.mp4",
+    "caption": "$2,595 a month for 4 bedrooms in Flower Mound.\n\nOne-story brick home in Westchester, 2,085 square feet. Vaulted living room. Family room with painted brick wood-burning fireplace.\n\nAvailable now. Lease: 12-month minimum.\nPets: Small dogs only, 40 lb or smaller. No cats.\n\nText me to see it: 972-975-8280\nKevin Grant, Pax Realty\nMLS# 21440473\n\n#dfwrentals #homeforlease #flowermoundtx #flowermoundrentals",
+    "trial_at_utc": "2026-12-03T01:00:00",
+    "keyword": "",
+    "batch": "2026-12-02",
+    "pick_at_utc": [
+     "2026-12-06T01:00:00"
+    ],
+    "judged": true,
+    "main_done": true,
+    "result": "main-feed repost turned off by Kevin (trials only)"
+   },
+   {
+    "v": "C",
+    "tag": "rental-3104-canterbury-c-20261202",
+    "asset": "3104-canterbury-C.mp4",
+    "caption": "Here's a quick walk through 3104 Canterbury Lane in Flower Mound.\n\nVaulted living room, kitchen, bedroom, bathroom, back patio, backyard. 4 bedrooms, 2 baths, 2,085 square feet. It's for lease at $2,595 a month.\n\nDeposit $2,595. $25 application per adult.\nPets: Small dogs only, 40 lb or smaller. No cats.\n\nWant to see it in person? Text me at 972-975-8280.\nKevin Grant, Pax Realty\nMLS# 21440473\n\n#homeforlease #flowermoundtx #flowermoundrentals #dfwrentals",
+    "trial_at_utc": "2026-12-03T20:00:00",
+    "keyword": "",
+    "batch": "2026-12-03",
+    "pick_at_utc": [
+     "2026-12-06T20:00:00"
+    ],
+    "judged": true,
+    "main_done": true,
+    "result": "main-feed repost turned off by Kevin (trials only)"
+   }
+  ],
+  "pick": "day",
+  "keyword": "",
+  "trials_ok": true,
+  "main_at_utc": "2026-12-06T01:00:00",
+  "main": {
+   "done": true,
+   "result": "main-feed repost turned off by Kevin (trials only)"
+  },
+  "added": "2026-12-02"
+ },
+ {
+  "slug": "rental-501-wounded-knee",
+  "town": "",
+  "versions": [
+   {
+    "v": "C",
+    "tag": "rental-501-wounded-knee-c-20261202",
+    "asset": "501-wounded-knee-C.mp4",
+    "caption": "Here's a quick walk through 501 Wounded Knee Drive in Aubrey.\n\nStudy, family room, kitchen, game room, primary bath, covered patio. 4 bedrooms, 2.5 baths, 2,491 square feet. It's for lease at $2,250 a month.\n\nDeposit $2,250. $25 application per adult.\nPets: Small dogs only, 40 lb or smaller. No cats.\n\nWant to see it in person? Text me at 972-975-8280.\nKevin Grant, Pax Realty\nMLS# 21439841\n\n#aubreytx #crossoakranch #dfwrentals #homeforlease",
+    "trial_at_utc": "2026-12-03T15:00:00",
+    "keyword": "",
+    "batch": "2026-12-03",
+    "pick_at_utc": [
+     "2026-12-06T15:00:00"
+    ],
+    "judged": true,
+    "main_done": true,
+    "result": "main-feed repost turned off by Kevin (trials only)"
+   }
+  ],
+  "pick": "day",
+  "keyword": "",
+  "trials_ok": true,
+  "main_at_utc": "2026-12-06T15:00:00",
+  "main": {
+   "done": true,
+   "result": "main-feed repost turned off by Kevin (trials only)"
+  },
+  "added": "2026-12-02"
+ },
+ {
+  "slug": "rental-540-coolidge",
+  "town": "",
+  "versions": [
+   {
+    "v": "C",
+    "tag": "rental-540-coolidge-c-20261202",
+    "asset": "540-coolidge-C.mp4",
+    "caption": "Here's a quick walk through 540 Coolidge Lane in Lavon.\n\nFront living and dining, family room, kitchen, primary bath, bedroom, backyard. 4 bedrooms, 2 baths, 2,185 square feet. It's for lease at $2,150 a month.\n\nDeposit $2,150. $25 application per adult.\nPets: Up to 2 small dogs, 40 lb max each. No cats.\n\nWant to see it in person? Text me at 972-975-8280.\nKevin Grant, Pax Realty\nMLS# 21439823\n\n#homeforlease #lavontx #collincounty #dfwrentals",
+    "trial_at_utc": "2026-12-03T16:00:00",
+    "keyword": "",
+    "batch": "2026-12-03",
+    "pick_at_utc": [
+     "2026-12-06T16:00:00"
+    ],
+    "judged": true,
+    "main_done": true,
+    "result": "main-feed repost turned off by Kevin (trials only)"
+   }
+  ],
+  "pick": "day",
+  "keyword": "",
+  "trials_ok": true,
+  "main_at_utc": "2026-12-06T16:00:00",
+  "main": {
+   "done": true,
+   "result": "main-feed repost turned off by Kevin (trials only)"
+  },
+  "added": "2026-12-02"
  }
 ]
