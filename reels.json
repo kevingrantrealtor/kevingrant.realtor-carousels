@@ -7718,5 +7718,62 @@
   "main_at_utc": "2026-12-01T14:00:00",
   "main": {},
   "added": "2026-11-30"
+ },
+ {
+  "slug": "flower-mound-police-hq-open-space-may-2027",
+  "town": "Flower Mound",
+  "versions": [
+   {
+    "v": "A",
+    "tag": "reel-flower-mound-police-hq-open-space-may-2027-a",
+    "asset": "flower-mound-police-hq-open-space-may-2027-A.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\nA 100 million dollar police headquarters could land on Flower Mound's May ballot, and the town already has a tax number on it.\n\nOn November 19, Flower Mound's council made plans to put two projects on a May 2027 ballot. One is a new police headquarters at FM 2499 and Aberdeen Drive. The other is 30 million dollars for open space.\n\nThe town's study puts the police building at 99.31 million. Town leaders say it adds about four cents to the tax rate, and the open space about one cent.\n\nIf both pass, that's about 50 dollars a year for every 100,000 dollars of taxable value. That's five cents per 100 dollars, times 1,000.\n\nThe formal vote to call the election has to happen before Jan. 31, 2027. The 75 million dollar arts center isn't headed to voters.\n\nA few cents on the rate adds up. So the real question is which towns still fit your budget.\n\nSources: Cross Timbers Gazette, Nov. 21 and Oct. 26, 2026. Town of Flower Mound.\n\nPhotos: formulanone, CC BY-SA 2.0, Runfellow, CC BY 3.0, Shiva Shenoy, CC BY 2.0, via Wikimedia Commons. They show around Flower Mound.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-12-02T18:00:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-12-02",
+    "pick_at_utc": [
+     "2026-12-03T14:00:00",
+     "2026-12-03T19:00:00",
+     "2026-12-04T01:00:00"
+    ]
+   },
+   {
+    "v": "B",
+    "tag": "reel-flower-mound-police-hq-open-space-may-2027-b",
+    "asset": "flower-mound-police-hq-open-space-may-2027-B.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\nFlower Mound police have worked out of an old Food Lion grocery store for more than 25 years, and that could change in May.\n\nOn November 19, Flower Mound's council made plans to put two projects on a May 2027 ballot. One is a new police headquarters at FM 2499 and Aberdeen Drive. The other is 30 million dollars for open space.\n\nThe town's study puts the police building at 99.31 million. Town leaders say it adds about four cents to the tax rate, and the open space about one cent.\n\nIf both pass, that's about 50 dollars a year for every 100,000 dollars of taxable value. That's five cents per 100 dollars, times 1,000.\n\nThe formal vote to call the election has to happen before Jan. 31, 2027. The 75 million dollar arts center isn't headed to voters.\n\nA few cents on the rate adds up. So the real question is which towns still fit your budget.\n\nSources: Cross Timbers Gazette, Nov. 21 and Oct. 26, 2026. Town of Flower Mound.\n\nPhotos: formulanone, CC BY-SA 2.0, Runfellow, CC BY 3.0, Shiva Shenoy, CC BY 2.0, via Wikimedia Commons. They show around Flower Mound.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-12-02T19:00:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-12-02",
+    "pick_at_utc": [
+     "2026-12-03T14:00:00",
+     "2026-12-03T19:00:00",
+     "2026-12-04T01:00:00"
+    ]
+   },
+   {
+    "v": "C",
+    "tag": "reel-flower-mound-police-hq-open-space-may-2027-c",
+    "asset": "flower-mound-police-hq-open-space-may-2027-C.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\nTwo Flower Mound projects could add a nickel to the town's tax rate, and voters could get the final say in May.\n\nOn November 19, Flower Mound's council made plans to put two projects on a May 2027 ballot. One is a new police headquarters at FM 2499 and Aberdeen Drive. The other is 30 million dollars for open space.\n\nThe town's study puts the police building at 99.31 million. Town leaders say it adds about four cents to the tax rate, and the open space about one cent.\n\nIf both pass, that's about 50 dollars a year for every 100,000 dollars of taxable value. That's five cents per 100 dollars, times 1,000.\n\nThe formal vote to call the election has to happen before Jan. 31, 2027. The 75 million dollar arts center isn't headed to voters.\n\nA few cents on the rate adds up. So the real question is which towns still fit your budget.\n\nSources: Cross Timbers Gazette, Nov. 21 and Oct. 26, 2026. Town of Flower Mound.\n\nPhotos: formulanone, CC BY-SA 2.0, Runfellow, CC BY 3.0, Shiva Shenoy, CC BY 2.0, via Wikimedia Commons. They show around Flower Mound.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-12-02T20:00:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-12-02",
+    "pick_at_utc": [
+     "2026-12-03T14:00:00",
+     "2026-12-03T19:00:00",
+     "2026-12-04T01:00:00"
+    ]
+   }
+  ],
+  "pick": "day",
+  "keyword": "BUDGET",
+  "trials_ok": true,
+  "main_at_utc": "2026-12-03T14:00:00",
+  "main": {},
+  "added": "2026-12-02"
  }
 ]
