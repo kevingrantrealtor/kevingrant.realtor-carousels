@@ -7472,7 +7472,12 @@
      "views": 302,
      "kw": 0,
      "age_h": 24.2
-    }
+    },
+    "main_done": true,
+    "main_media_id": "17929948296433174",
+    "main_posted_at_utc": "2026-12-02T01:04:30",
+    "result": "posted to the main feed",
+    "file_deleted": true
    }
   ],
   "pick": "day",
