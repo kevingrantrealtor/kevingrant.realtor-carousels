@@ -7739,7 +7739,20 @@
     ],
     "media_id": "18006648374809393",
     "posted_at_utc": "2026-12-02T18:04:54",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "score": {
+     "comments": 0,
+     "likes": 7,
+     "views": 1202
+    },
+    "picked": true,
+    "main_at_utc": "2026-12-03T14:00:00",
+    "judged": true,
+    "main_done": true,
+    "main_media_id": "18111242011955564",
+    "main_posted_at_utc": "2026-12-03T14:05:11",
+    "result": "posted to the main feed",
+    "file_deleted": true
    },
    {
     "v": "B",
@@ -7757,7 +7770,15 @@
     ],
     "media_id": "17906472636372992",
     "posted_at_utc": "2026-12-02T19:04:41",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "score": {
+     "comments": 0,
+     "likes": 1,
+     "views": 262
+    },
+    "judged": true,
+    "result": "not picked for the main feed",
+    "file_deleted": true
    },
    {
     "v": "C",
@@ -7775,7 +7796,15 @@
     ],
     "media_id": "18082820204412674",
     "posted_at_utc": "2026-12-02T20:19:38",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "score": {
+     "comments": 0,
+     "likes": 0,
+     "views": 116
+    },
+    "judged": true,
+    "result": "not picked for the main feed",
+    "file_deleted": true
    }
   ],
   "pick": "day",
@@ -7805,7 +7834,15 @@
     ],
     "media_id": "18150304381681309",
     "posted_at_utc": "2026-12-02T20:34:35",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "score": {
+     "comments": 0,
+     "likes": 0,
+     "views": 171
+    },
+    "judged": true,
+    "result": "not picked for the main feed",
+    "file_deleted": true
    },
    {
     "v": "B",
@@ -7823,7 +7860,15 @@
     ],
     "media_id": "18128558782928231",
     "posted_at_utc": "2026-12-02T21:05:09",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "score": {
+     "comments": 0,
+     "likes": 0,
+     "views": 176
+    },
+    "judged": true,
+    "result": "not picked for the main feed",
+    "file_deleted": true
    },
    {
     "v": "C",
@@ -7841,7 +7886,15 @@
     ],
     "media_id": "18415649731089128",
     "posted_at_utc": "2026-12-02T21:47:36",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "score": {
+     "comments": 0,
+     "likes": 2,
+     "views": 269
+    },
+    "picked": true,
+    "main_at_utc": "2026-12-03T19:00:00",
+    "judged": true
    }
   ],
   "pick": "day",
@@ -7871,7 +7924,10 @@
     ],
     "tries": 3,
     "last_error": "publishing failed: User is performing too many actions",
-    "failed": true
+    "failed": true,
+    "judged": true,
+    "result": "never went out",
+    "file_deleted": true
    },
    {
     "v": "B",
@@ -7889,7 +7945,10 @@
     ],
     "tries": 3,
     "last_error": "publishing failed: User is performing too many actions",
-    "failed": true
+    "failed": true,
+    "judged": true,
+    "result": "never went out",
+    "file_deleted": true
    },
    {
     "v": "C",
@@ -7907,7 +7966,10 @@
     ],
     "tries": 3,
     "last_error": "publishing failed: User is performing too many actions",
-    "failed": true
+    "failed": true,
+    "judged": true,
+    "result": "never went out",
+    "file_deleted": true
    }
   ],
   "pick": "day",
@@ -7934,10 +7996,11 @@
     ],
     "judged": true,
     "main_done": true,
-    "result": "main-feed repost turned off by Kevin (trials only)",
+    "result": "never went out",
     "tries": 3,
     "last_error": "publishing failed: User is performing too many actions",
-    "failed": true
+    "failed": true,
+    "file_deleted": true
    },
    {
     "v": "C",
@@ -7982,10 +8045,11 @@
     ],
     "judged": true,
     "main_done": true,
-    "result": "main-feed repost turned off by Kevin (trials only)",
+    "result": "never went out",
     "tries": 3,
     "last_error": "publishing failed: User is performing too many actions",
-    "failed": true
+    "failed": true,
+    "file_deleted": true
    },
    {
     "v": "C",
@@ -8030,10 +8094,11 @@
     ],
     "judged": true,
     "main_done": true,
-    "result": "main-feed repost turned off by Kevin (trials only)",
+    "result": "never went out",
     "tries": 3,
     "last_error": "publishing failed: User is performing too many actions",
-    "failed": true
+    "failed": true,
+    "file_deleted": true
    },
    {
     "v": "C",
@@ -8078,10 +8143,11 @@
     ],
     "judged": true,
     "main_done": true,
-    "result": "main-feed repost turned off by Kevin (trials only)",
+    "result": "never went out",
     "tries": 3,
     "last_error": "publishing failed: User is performing too many actions",
-    "failed": true
+    "failed": true,
+    "file_deleted": true
    },
    {
     "v": "C",
