@@ -7785,7 +7785,14 @@
     },
     "judged": true,
     "result": "not picked for the main feed",
-    "file_deleted": true
+    "file_deleted": true,
+    "day1": {
+     "comments": 0,
+     "likes": 1,
+     "views": 280,
+     "kw": 0,
+     "age_h": 24.2
+    }
    },
    {
     "v": "C",
@@ -7901,7 +7908,12 @@
     },
     "picked": true,
     "main_at_utc": "2026-12-03T19:00:00",
-    "judged": true
+    "judged": true,
+    "main_done": true,
+    "main_media_id": "17900482116682551",
+    "main_posted_at_utc": "2026-12-03T19:20:17",
+    "result": "posted to the main feed",
+    "file_deleted": true
    }
   ],
   "pick": "day",
@@ -8096,7 +8108,10 @@
     ],
     "judged": true,
     "main_done": true,
-    "result": "main-feed repost turned off by Kevin (trials only)"
+    "result": "main-feed repost turned off by Kevin (trials only)",
+    "media_id": "17949315609360890",
+    "posted_at_utc": "2026-12-03T19:19:35",
+    "landed_as_trial": true
    }
   ],
   "pick": "day",
