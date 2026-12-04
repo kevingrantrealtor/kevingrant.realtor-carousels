@@ -7971,7 +7971,15 @@
     ],
     "media_id": "17941376601408042",
     "posted_at_utc": "2026-12-03T21:34:41",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "score": {
+     "comments": 0,
+     "likes": 0,
+     "views": 161
+    },
+    "judged": true,
+    "result": "not picked for the main feed",
+    "file_deleted": true
    },
    {
     "v": "B",
@@ -7989,7 +7997,15 @@
     ],
     "media_id": "18139731841662284",
     "posted_at_utc": "2026-12-03T22:35:23",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "score": {
+     "comments": 0,
+     "likes": 0,
+     "views": 251
+    },
+    "judged": true,
+    "result": "not picked for the main feed",
+    "file_deleted": true
    },
    {
     "v": "C",
@@ -8007,7 +8023,20 @@
     ],
     "media_id": "18027920579945813",
     "posted_at_utc": "2026-12-04T00:18:56",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "score": {
+     "comments": 0,
+     "likes": 1,
+     "views": 137
+    },
+    "picked": true,
+    "main_at_utc": "2026-12-04T14:00:00",
+    "judged": true,
+    "main_done": true,
+    "main_media_id": "18121875380098679",
+    "main_posted_at_utc": "2026-12-04T15:20:14",
+    "result": "posted to the main feed",
+    "file_deleted": true
    }
   ],
   "pick": "day",
@@ -8229,7 +8258,14 @@
     "result": "main-feed repost turned off by Kevin (trials only)",
     "media_id": "18212699440333024",
     "posted_at_utc": "2026-12-03T15:04:30",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "day1": {
+     "comments": 0,
+     "likes": 0,
+     "views": 99,
+     "kw": null,
+     "age_h": 24.2
+    }
    }
   ],
   "pick": "day",
