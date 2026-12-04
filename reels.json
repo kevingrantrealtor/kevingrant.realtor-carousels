@@ -8324,5 +8324,62 @@
    "result": "main-feed repost turned off by Kevin (trials only)"
   },
   "added": "2026-12-02"
+ },
+ {
+  "slug": "carrollton-water-sewer-3-percent-jan-1",
+  "town": "Carrollton",
+  "versions": [
+   {
+    "v": "A",
+    "tag": "reel-carrollton-water-sewer-3-percent-jan-1-a",
+    "asset": "carrollton-water-sewer-3-percent-jan-1-A.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\n2.36 dollars more a month hits a typical Carrollton water bill on January 1, and the city says the reason is outside Carrollton.\n\nOn December 1, Carrollton's council approved a 3% increase for water and sewer. It starts January 1. The city puts it at about 2.36 more a month for a typical home, and 1.47 for minimum users.\n\nCarrollton buys water pumping from Dallas Water Utilities and sewer treatment from the Trinity River Authority. The city says the river authority's costs went up about 8% a year from 2022 to 2027, and it expects about 11% a year from here.\n\nLast year's increase averaged about 7.5%. The city says this one is under the 6.4% regional average, and Carrollton is still the third least expensive of 19 nearby cities for water and sewer.\n\nThe water bill is part of the house payment. So the real question is which towns still fit your budget.\n\nSources: City of Carrollton release via WFAA, Dec. 2, 2026. Context Corner, Dec. 3, 2026. CBS News Texas, Dec. 4, 2025.\n\nPhotos: Michael Barera, CC BY-SA 4.0, via Wikimedia Commons. They show around Carrollton.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-12-05T14:00:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-12-05",
+    "pick_at_utc": [
+     "2026-12-06T14:00:00",
+     "2026-12-06T19:00:00",
+     "2026-12-07T01:00:00"
+    ]
+   },
+   {
+    "v": "B",
+    "tag": "reel-carrollton-water-sewer-3-percent-jan-1-b",
+    "asset": "carrollton-water-sewer-3-percent-jan-1-B.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\nCarrollton's council voted December 1 to raise water and sewer rates, and the city blames Dallas Water Utilities and the Trinity River Authority.\n\nOn December 1, Carrollton's council approved a 3% increase for water and sewer. It starts January 1. The city puts it at about 2.36 more a month for a typical home, and 1.47 for minimum users.\n\nCarrollton buys water pumping from Dallas Water Utilities and sewer treatment from the Trinity River Authority. The city says the river authority's costs went up about 8% a year from 2022 to 2027, and it expects about 11% a year from here.\n\nLast year's increase averaged about 7.5%. The city says this one is under the 6.4% regional average, and Carrollton is still the third least expensive of 19 nearby cities for water and sewer.\n\nThe water bill is part of the house payment. So the real question is which towns still fit your budget.\n\nSources: City of Carrollton release via WFAA, Dec. 2, 2026. Context Corner, Dec. 3, 2026. CBS News Texas, Dec. 4, 2025.\n\nPhotos: Michael Barera, CC BY-SA 4.0, via Wikimedia Commons. They show around Carrollton.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-12-05T15:00:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-12-05",
+    "pick_at_utc": [
+     "2026-12-06T14:00:00",
+     "2026-12-06T19:00:00",
+     "2026-12-07T01:00:00"
+    ]
+   },
+   {
+    "v": "C",
+    "tag": "reel-carrollton-water-sewer-3-percent-jan-1-c",
+    "asset": "carrollton-water-sewer-3-percent-jan-1-C.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\nCarrollton water bills go up again on January 1, and the city expects what it pays for sewer treatment to climb faster from here.\n\nOn December 1, Carrollton's council approved a 3% increase for water and sewer. It starts January 1. The city puts it at about 2.36 more a month for a typical home, and 1.47 for minimum users.\n\nCarrollton buys water pumping from Dallas Water Utilities and sewer treatment from the Trinity River Authority. The city says the river authority's costs went up about 8% a year from 2022 to 2027, and it expects about 11% a year from here.\n\nLast year's increase averaged about 7.5%. The city says this one is under the 6.4% regional average, and Carrollton is still the third least expensive of 19 nearby cities for water and sewer.\n\nThe water bill is part of the house payment. So the real question is which towns still fit your budget.\n\nSources: City of Carrollton release via WFAA, Dec. 2, 2026. Context Corner, Dec. 3, 2026. CBS News Texas, Dec. 4, 2025.\n\nPhotos: Michael Barera, CC BY-SA 4.0, via Wikimedia Commons. They show around Carrollton.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-12-05T16:00:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-12-05",
+    "pick_at_utc": [
+     "2026-12-06T14:00:00",
+     "2026-12-06T19:00:00",
+     "2026-12-07T01:00:00"
+    ]
+   }
+  ],
+  "pick": "day",
+  "keyword": "BUDGET",
+  "trials_ok": true,
+  "main_at_utc": "2026-12-06T14:00:00",
+  "main": {},
+  "added": "2026-12-04"
  }
 ]
