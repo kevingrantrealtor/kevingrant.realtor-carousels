@@ -1,0 +1,22 @@
+name: Buffer test (drafts only)
+
+# Run by hand. Makes Buffer DRAFTS (TikTok and YouTube) for the 3 newest
+# main-feed reels so Kevin can check them in Buffer. Nothing goes public and
+# nothing is recorded. Added 12/4/26.
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Make Buffer drafts for the 3 newest main-feed reels
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python3 buffer_reels.py --test

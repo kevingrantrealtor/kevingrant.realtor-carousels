@@ -5,6 +5,8 @@ name: After the reel poster
 # This file is ours, not the bangers skill's, so its updates never overwrite it.
 #   1. Carousels that are due go to Instagram and the Facebook Page.
 #   2. Reels that just went to the Instagram main feed go to the Page as Facebook Reels.
+#   3. The same reels go to TikTok and YouTube Shorts through Buffer (added 12/4/26).
+#      Repo variable BUFFER_MODE: draft (default, nothing goes public) or live.
 on:
   workflow_run:
     workflows: ["Post scheduled reels"]
@@ -44,13 +46,21 @@ jobs:
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
         run: python3 fb_reels.py
 
+      - name: Copy new main-feed reels to TikTok and YouTube (through Buffer)
+        continue-on-error: true
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          BUFFER_MODE: ${{ vars.BUFFER_MODE || 'draft' }}
+        run: python3 buffer_reels.py
+
       - name: Record what went out
         run: |
-          if [ -n "$(git status --porcelain queue.json fb_reels.json)" ]; then
+          if [ -n "$(git status --porcelain queue.json fb_reels.json buffer_reels.json)" ]; then
             git config user.name "after-reels bot"
             git config user.email "actions@github.com"
-            git add queue.json fb_reels.json
-            git commit -m "posted carousels / Facebook reels"
+            git add queue.json fb_reels.json buffer_reels.json
+            git commit -m "posted carousels / Facebook, TikTok, YouTube reels"
             git pull --rebase
             git push
           else
