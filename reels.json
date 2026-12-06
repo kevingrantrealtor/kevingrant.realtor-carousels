@@ -8553,7 +8553,12 @@
      "views": 1238,
      "kw": 0,
      "age_h": 24.2
-    }
+    },
+    "main_done": true,
+    "main_media_id": "17898299913492456",
+    "main_posted_at_utc": "2026-12-06T19:04:43",
+    "result": "posted to the main feed",
+    "file_deleted": true
    },
    {
     "v": "B",
