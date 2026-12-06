@@ -8579,7 +8579,14 @@
     },
     "judged": true,
     "result": "not picked for the main feed",
-    "file_deleted": true
+    "file_deleted": true,
+    "day1": {
+     "comments": 0,
+     "likes": 5,
+     "views": 1186,
+     "kw": 0,
+     "age_h": 24.2
+    }
    },
    {
     "v": "C",
