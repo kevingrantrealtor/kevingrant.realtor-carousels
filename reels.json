@@ -8667,7 +8667,14 @@
     "main_media_id": "17916848820665907",
     "main_posted_at_utc": "2026-12-06T14:05:09",
     "result": "posted to the main feed",
-    "file_deleted": true
+    "file_deleted": true,
+    "day1": {
+     "comments": 0,
+     "likes": 5,
+     "views": 1149,
+     "kw": 0,
+     "age_h": 24.2
+    }
    },
    {
     "v": "B",
