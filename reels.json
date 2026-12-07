@@ -8754,5 +8754,65 @@
   "main_at_utc": "2026-12-06T14:00:00",
   "main": {},
   "added": "2026-12-04"
+ },
+ {
+  "slug": "rental-11225-buchanan",
+  "town": "",
+  "versions": [
+   {
+    "v": "A",
+    "tag": "rental-11225-buchanan-a-20261207",
+    "asset": "11225-buchanan-A.mp4",
+    "caption": "11225 Buchanan Drive, Dallas, TX\nFor lease: $2,495 a month\n\nTwo-story home in Braeburn Glen\n4 bedrooms, 3 baths\n2,189 sq ft (public records)\n\n- New wood floors\n- Two living areas plus a dining area\n- Covered patio and a fenced backyard\n- 2-car attached garage\n\nAvailable January 6, 2027\nLease: 36-month minimum\nPets: Dogs OK\n\nContact Kevin Grant, Pax Realty: 972-975-8280\nMLS# 21450105\n\n#dallastx #eastdallas #dfwrentals #homeforlease",
+    "trial_at_utc": "2026-12-08T14:00:00",
+    "keyword": "",
+    "batch": "rental-11225-buchanan-2026-12-08",
+    "pick_at_utc": [
+     "2026-12-08T14:00:00"
+    ],
+    "judged": true,
+    "main_done": true,
+    "result": "main-feed repost turned off by Kevin (trials only)"
+   },
+   {
+    "v": "B",
+    "tag": "rental-11225-buchanan-b-20261207",
+    "asset": "11225-buchanan-B.mp4",
+    "caption": "$2,495 a month for 4 bedrooms in Dallas.\n\nIt's 2,189 square feet in Braeburn Glen. Two living areas, new wood floors, and a covered patio out back. Plus a 2-car garage.\n\nAvailable January 6, 2027. 36-month minimum lease.\nDogs OK.\n\nText me to see it: 972-975-8280\nKevin Grant, Pax Realty\nMLS# 21450105\n\n#homeforlease #dallastx #dfwrentals #eastdallas",
+    "trial_at_utc": "2026-12-08T15:00:00",
+    "keyword": "",
+    "batch": "rental-11225-buchanan-2026-12-08",
+    "pick_at_utc": [
+     "2026-12-08T15:00:00"
+    ],
+    "judged": true,
+    "main_done": true,
+    "result": "main-feed repost turned off by Kevin (trials only)"
+   },
+   {
+    "v": "C",
+    "tag": "rental-11225-buchanan-c-20261207",
+    "asset": "11225-buchanan-C.mp4",
+    "caption": "Here's a quick walk through 11225 Buchanan Drive in Dallas.\n\nEntry, living room, kitchen, bedroom, bathroom, garage and driveway. 4 bedrooms, 3 baths, 2,189 square feet. It's for lease at $2,495 a month.\n\nDeposit $2,500. $75 application per adult.\nDogs OK. Tenant pays all utilities.\n\nWant to see it in person? Text me at 972-975-8280.\nKevin Grant, Pax Realty\nMLS# 21450105\n\n#dfwrentals #eastdallas #homeforlease #dallastx",
+    "trial_at_utc": "2026-12-08T16:00:00",
+    "keyword": "",
+    "batch": "rental-11225-buchanan-2026-12-08",
+    "pick_at_utc": [
+     "2026-12-08T16:00:00"
+    ],
+    "judged": true,
+    "main_done": true,
+    "result": "main-feed repost turned off by Kevin (trials only)"
+   }
+  ],
+  "pick": "none",
+  "keyword": "",
+  "trials_ok": true,
+  "main_at_utc": "2026-12-08T16:00:00",
+  "main": {
+   "done": true,
+   "result": "main-feed repost turned off by Kevin (trials only)"
+  },
+  "added": "2026-12-07"
  }
 ]
