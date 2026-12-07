@@ -8874,5 +8874,65 @@
    "result": "main-feed repost turned off by Kevin (trials only)"
   },
   "added": "2026-12-07"
+ },
+ {
+  "slug": "rental-2639-globe",
+  "town": "",
+  "versions": [
+   {
+    "v": "A",
+    "tag": "rental-2639-globe-a-20261207",
+    "asset": "2639-globe-A.mp4",
+    "caption": "2639 Globe Avenue, Dallas, TX\nFor lease: $1,999 a month\n\nOne-story home near Casa Linda\n3 bedrooms, 2 baths\n1,489 sq ft (public records)\n\n- Granite counters and white cabinets\n- Two living areas, one works as a study\n- Crown and picture-frame molding\n- Deck and a large fenced backyard\n\nAvailable now\nLease: 36-month minimum\nPets: Dogs OK\n\nContact Kevin Grant, Pax Realty: 972-975-8280\nMLS# 21450166\n\n#dallastx #eastdallas #dfwrentals #homeforlease",
+    "trial_at_utc": "2026-12-08T20:00:00",
+    "keyword": "",
+    "batch": "rental-2639-globe-2026-12-08",
+    "pick_at_utc": [
+     "2026-12-08T20:00:00"
+    ],
+    "judged": true,
+    "main_done": true,
+    "result": "main-feed repost turned off by Kevin (trials only)"
+   },
+   {
+    "v": "B",
+    "tag": "rental-2639-globe-b-20261207",
+    "asset": "2639-globe-B.mp4",
+    "caption": "$1,999 a month for 3 bedrooms in Dallas.\n\nIt's 1,489 square feet near Casa Linda. Two living areas, so one can be a study. Granite in the kitchen, and the heat and air are new.\n\nAvailable now. 36-month minimum lease.\nDogs OK.\n\nText me to see it: 972-975-8280\nKevin Grant, Pax Realty\nMLS# 21450166\n\n#homeforlease #dallastx #dfwrentals #eastdallas",
+    "trial_at_utc": "2026-12-08T21:00:00",
+    "keyword": "",
+    "batch": "rental-2639-globe-2026-12-08",
+    "pick_at_utc": [
+     "2026-12-08T21:00:00"
+    ],
+    "judged": true,
+    "main_done": true,
+    "result": "main-feed repost turned off by Kevin (trials only)"
+   },
+   {
+    "v": "C",
+    "tag": "rental-2639-globe-c-20261207",
+    "asset": "2639-globe-C.mp4",
+    "caption": "Here's a quick walk through 2639 Globe Avenue in Dallas.\n\nEntry, living room, kitchen, bedroom, bathroom. 3 bedrooms, 2 baths, 1,489 square feet. It's for lease at $1,999 a month.\n\nDeposit $2,500. $75 application per adult.\nDogs OK. Tenant pays all utilities.\n\nWant to see it in person? Text me at 972-975-8280.\nKevin Grant, Pax Realty\nMLS# 21450166\n\n#dfwrentals #eastdallas #homeforlease #dallastx",
+    "trial_at_utc": "2026-12-08T22:00:00",
+    "keyword": "",
+    "batch": "rental-2639-globe-2026-12-08",
+    "pick_at_utc": [
+     "2026-12-08T22:00:00"
+    ],
+    "judged": true,
+    "main_done": true,
+    "result": "main-feed repost turned off by Kevin (trials only)"
+   }
+  ],
+  "pick": "none",
+  "keyword": "",
+  "trials_ok": true,
+  "main_at_utc": "2026-12-08T22:00:00",
+  "main": {
+   "done": true,
+   "result": "main-feed repost turned off by Kevin (trials only)"
+  },
+  "added": "2026-12-07"
  }
 ]
