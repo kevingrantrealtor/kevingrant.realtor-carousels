@@ -8934,5 +8934,65 @@
    "result": "main-feed repost turned off by Kevin (trials only)"
   },
   "added": "2026-12-07"
+ },
+ {
+  "slug": "rental-11503-flamingo",
+  "town": "",
+  "versions": [
+   {
+    "v": "A",
+    "tag": "rental-11503-flamingo-a-20261207",
+    "asset": "11503-flamingo-A.mp4",
+    "caption": "11503 Flamingo Lane, Dallas, TX\nFor lease: $1,899 a month\n\nOne-story home in Gaston Park\n3 bedrooms, 2 baths\n1,153 sq ft (public records)\n\n- Wood floors in the living area and bedrooms\n- Gas range, dishwasher and disposal\n- Oversized attached 1-car garage with a workroom\n- Large fenced backyard with a deck and patio\n\nAvailable December 9, 2026\nLease: 36-month minimum\nPets: Dogs OK\n\nContact Kevin Grant, Pax Realty: 972-975-8280\nMLS# 21450176\n\n#dallastx #eastdallas #dfwrentals #homeforlease",
+    "trial_at_utc": "2026-12-08T23:00:00",
+    "keyword": "",
+    "batch": "rental-11503-flamingo-2026-12-08",
+    "pick_at_utc": [
+     "2026-12-08T23:00:00"
+    ],
+    "judged": true,
+    "main_done": true,
+    "result": "main-feed repost turned off by Kevin (trials only)"
+   },
+   {
+    "v": "B",
+    "tag": "rental-11503-flamingo-b-20261207",
+    "asset": "11503-flamingo-B.mp4",
+    "caption": "$1,899 a month for 3 bedrooms in Dallas.\n\nIt's 1,153 square feet in Gaston Park, about 8 minutes from White Rock Lake. Wood floors, a gas range, and an oversized garage with a workroom.\n\nAvailable December 9, 2026. 36-month minimum lease.\nDogs OK.\n\nText me to see it: 972-975-8280\nKevin Grant, Pax Realty\nMLS# 21450176\n\n#homeforlease #dallastx #dfwrentals #eastdallas",
+    "trial_at_utc": "2026-12-09T00:00:00",
+    "keyword": "",
+    "batch": "rental-11503-flamingo-2026-12-08",
+    "pick_at_utc": [
+     "2026-12-09T00:00:00"
+    ],
+    "judged": true,
+    "main_done": true,
+    "result": "main-feed repost turned off by Kevin (trials only)"
+   },
+   {
+    "v": "C",
+    "tag": "rental-11503-flamingo-c-20261207",
+    "asset": "11503-flamingo-C.mp4",
+    "caption": "Here's a quick walk through 11503 Flamingo Lane in Dallas.\n\nLiving room, kitchen, hallway, bedroom, bathroom. 3 bedrooms, 2 baths, 1,153 square feet. It's for lease at $1,899 a month.\n\nDeposit $1,899. $75 application per adult.\nDogs OK. Tenant pays all utilities.\n\nWant to see it in person? Text me at 972-975-8280.\nKevin Grant, Pax Realty\nMLS# 21450176\n\n#dfwrentals #eastdallas #homeforlease #dallastx",
+    "trial_at_utc": "2026-12-09T01:00:00",
+    "keyword": "",
+    "batch": "rental-11503-flamingo-2026-12-08",
+    "pick_at_utc": [
+     "2026-12-09T01:00:00"
+    ],
+    "judged": true,
+    "main_done": true,
+    "result": "main-feed repost turned off by Kevin (trials only)"
+   }
+  ],
+  "pick": "none",
+  "keyword": "",
+  "trials_ok": true,
+  "main_at_utc": "2026-12-09T01:00:00",
+  "main": {
+   "done": true,
+   "result": "main-feed repost turned off by Kevin (trials only)"
+  },
+  "added": "2026-12-07"
  }
 ]
