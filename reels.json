@@ -9114,5 +9114,65 @@
    "result": "main-feed repost turned off by Kevin (trials only)"
   },
   "added": "2026-12-07"
+ },
+ {
+  "slug": "rental-3401-sidney",
+  "town": "",
+  "versions": [
+   {
+    "v": "A",
+    "tag": "rental-3401-sidney-a-20261207",
+    "asset": "3401-sidney-A.mp4",
+    "caption": "3401 Sidney Drive, Mesquite, TX\nFor lease: $2,200 a month\n\nOne-story home in Casa View Heights\n4 bedrooms, 2 baths\n1,294 sq ft (public records)\n\n- Hardwood floors in the living area\n- Built-in shelving and picture-frame molding\n- Newer central heat and air\n- Huge backyard with a wood privacy fence\n\nAvailable now\nLease: 36-month minimum\nPets: Small dogs OK\nA one-time $150 non-refundable Mesquite occupancy fee applies.\n\nContact Kevin Grant, Pax Realty: 972-975-8280\nMLS# 21450203\n\n#mesquitetx #dallascounty #dfwrentals #homeforlease",
+    "trial_at_utc": "2026-12-09T21:00:00",
+    "keyword": "",
+    "batch": "rental-3401-sidney-2026-12-09",
+    "pick_at_utc": [
+     "2026-12-09T21:00:00"
+    ],
+    "judged": true,
+    "main_done": true,
+    "result": "main-feed repost turned off by Kevin (trials only)"
+   },
+   {
+    "v": "B",
+    "tag": "rental-3401-sidney-b-20261207",
+    "asset": "3401-sidney-B.mp4",
+    "caption": "$2,200 a month for 4 bedrooms in Mesquite.\n\nIt's 1,294 square feet in Casa View Heights, walking distance to Motley Park. Hardwood floors, built-in shelving, and a huge fenced backyard.\n\nAvailable now. 36-month minimum lease.\nSmall dogs OK.\nA one-time $150 non-refundable Mesquite occupancy fee applies.\n\nText me to see it: 972-975-8280\nKevin Grant, Pax Realty\nMLS# 21450203\n\n#homeforlease #mesquitetx #dfwrentals #dallascounty",
+    "trial_at_utc": "2026-12-09T22:00:00",
+    "keyword": "",
+    "batch": "rental-3401-sidney-2026-12-09",
+    "pick_at_utc": [
+     "2026-12-09T22:00:00"
+    ],
+    "judged": true,
+    "main_done": true,
+    "result": "main-feed repost turned off by Kevin (trials only)"
+   },
+   {
+    "v": "C",
+    "tag": "rental-3401-sidney-c-20261207",
+    "asset": "3401-sidney-C.mp4",
+    "caption": "Here's a quick walk through 3401 Sidney Drive in Mesquite.\n\nLiving room, kitchen, hallway, bedroom, bathroom, utility room. 4 bedrooms, 2 baths, 1,294 square feet. It's for lease at $2,200 a month.\n\nDeposit $2,500. $75 application per adult.\nSmall dogs OK. Tenant pays all utilities.\nA one-time $150 non-refundable Mesquite occupancy fee applies.\n\nWant to see it in person? Text me at 972-975-8280.\nKevin Grant, Pax Realty\nMLS# 21450203\n\n#dfwrentals #dallascounty #homeforlease #mesquitetx",
+    "trial_at_utc": "2026-12-09T23:00:00",
+    "keyword": "",
+    "batch": "rental-3401-sidney-2026-12-09",
+    "pick_at_utc": [
+     "2026-12-09T23:00:00"
+    ],
+    "judged": true,
+    "main_done": true,
+    "result": "main-feed repost turned off by Kevin (trials only)"
+   }
+  ],
+  "pick": "none",
+  "keyword": "",
+  "trials_ok": true,
+  "main_at_utc": "2026-12-09T23:00:00",
+  "main": {
+   "done": true,
+   "result": "main-feed repost turned off by Kevin (trials only)"
+  },
+  "added": "2026-12-07"
  }
 ]
