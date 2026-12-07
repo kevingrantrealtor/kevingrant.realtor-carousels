@@ -8994,5 +8994,65 @@
    "result": "main-feed repost turned off by Kevin (trials only)"
   },
   "added": "2026-12-07"
+ },
+ {
+  "slug": "rental-2101-evergreen",
+  "town": "",
+  "versions": [
+   {
+    "v": "A",
+    "tag": "rental-2101-evergreen-a-20261207",
+    "asset": "2101-evergreen-A.mp4",
+    "caption": "2101 Evergreen Street, Garland, TX\nFor lease: $1,685 a month\n\nOne-story home in Miller Park\n3 bedrooms, 1 bath\n919 sq ft (public records)\n\n- Real hardwood floors\n- Washer, dryer and fridge included\n- Heat and air about 3 years old\n- Next to a park and a creek\n\nAvailable now\nLease: 36-month minimum\nPets: Dogs OK\n\nContact Kevin Grant, Pax Realty: 972-975-8280\nMLS# 21450184\n\n#garlandtx #dallascounty #dfwrentals #homeforlease",
+    "trial_at_utc": "2026-12-09T15:00:00",
+    "keyword": "",
+    "batch": "rental-2101-evergreen-2026-12-09",
+    "pick_at_utc": [
+     "2026-12-09T15:00:00"
+    ],
+    "judged": true,
+    "main_done": true,
+    "result": "main-feed repost turned off by Kevin (trials only)"
+   },
+   {
+    "v": "B",
+    "tag": "rental-2101-evergreen-b-20261207",
+    "asset": "2101-evergreen-B.mp4",
+    "caption": "$1,685 a month for 3 bedrooms in Garland.\n\nIt's 919 square feet in Miller Park, right next to a park and a creek. Real hardwood floors, and the washer and dryer stay.\n\nAvailable now. 36-month minimum lease.\nDogs OK.\n\nText me to see it: 972-975-8280\nKevin Grant, Pax Realty\nMLS# 21450184\n\n#homeforlease #garlandtx #dfwrentals #dallascounty",
+    "trial_at_utc": "2026-12-09T16:00:00",
+    "keyword": "",
+    "batch": "rental-2101-evergreen-2026-12-09",
+    "pick_at_utc": [
+     "2026-12-09T16:00:00"
+    ],
+    "judged": true,
+    "main_done": true,
+    "result": "main-feed repost turned off by Kevin (trials only)"
+   },
+   {
+    "v": "C",
+    "tag": "rental-2101-evergreen-c-20261207",
+    "asset": "2101-evergreen-C.mp4",
+    "caption": "Here's a quick walk through 2101 Evergreen Street in Garland.\n\nLiving room, kitchen, bedroom, bathroom. 3 bedrooms, 1 bath, 919 square feet. It's for lease at $1,685 a month.\n\nDeposit $2,500. $75 application per adult.\nDogs OK. Tenant pays all utilities.\n\nWant to see it in person? Text me at 972-975-8280.\nKevin Grant, Pax Realty\nMLS# 21450184\n\n#dfwrentals #dallascounty #homeforlease #garlandtx",
+    "trial_at_utc": "2026-12-09T17:00:00",
+    "keyword": "",
+    "batch": "rental-2101-evergreen-2026-12-09",
+    "pick_at_utc": [
+     "2026-12-09T17:00:00"
+    ],
+    "judged": true,
+    "main_done": true,
+    "result": "main-feed repost turned off by Kevin (trials only)"
+   }
+  ],
+  "pick": "none",
+  "keyword": "",
+  "trials_ok": true,
+  "main_at_utc": "2026-12-09T17:00:00",
+  "main": {
+   "done": true,
+   "result": "main-feed repost turned off by Kevin (trials only)"
+  },
+  "added": "2026-12-07"
  }
 ]
