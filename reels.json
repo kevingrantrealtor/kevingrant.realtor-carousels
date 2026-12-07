@@ -8814,5 +8814,65 @@
    "result": "main-feed repost turned off by Kevin (trials only)"
   },
   "added": "2026-12-07"
+ },
+ {
+  "slug": "rental-11227-drummond",
+  "town": "",
+  "versions": [
+   {
+    "v": "A",
+    "tag": "rental-11227-drummond-a-20261207",
+    "asset": "11227-drummond-A.mp4",
+    "caption": "11227 Drummond Drive, Dallas, TX\nFor lease: $2,999 a month\n\nTwo-story home in Braeburn Glen\n6 bedrooms, 3 baths\n2,952 sq ft (public records)\n\n- Two large living areas\n- Primary bedroom on the first floor\n- Double wall ovens, cooktop and a breakfast area\n- Large fenced backyard and a big driveway\n\nLease: 36-month minimum\nPets: Dogs OK\n\nContact Kevin Grant, Pax Realty: 972-975-8280\nMLS# 21450146\n\n#dallastx #eastdallas #dfwrentals #homeforlease",
+    "trial_at_utc": "2026-12-08T17:00:00",
+    "keyword": "",
+    "batch": "rental-11227-drummond-2026-12-08",
+    "pick_at_utc": [
+     "2026-12-08T17:00:00"
+    ],
+    "judged": true,
+    "main_done": true,
+    "result": "main-feed repost turned off by Kevin (trials only)"
+   },
+   {
+    "v": "B",
+    "tag": "rental-11227-drummond-b-20261207",
+    "asset": "11227-drummond-B.mp4",
+    "caption": "$2,999 a month for 6 bedrooms in Dallas.\n\nIt's 2,952 square feet in Braeburn Glen, two stories, with two big living areas and the primary bedroom downstairs. No garage, but the driveway is huge.\n\n36-month minimum lease.\nDogs OK.\n\nText me to see it: 972-975-8280\nKevin Grant, Pax Realty\nMLS# 21450146\n\n#homeforlease #dallastx #dfwrentals #eastdallas",
+    "trial_at_utc": "2026-12-08T18:00:00",
+    "keyword": "",
+    "batch": "rental-11227-drummond-2026-12-08",
+    "pick_at_utc": [
+     "2026-12-08T18:00:00"
+    ],
+    "judged": true,
+    "main_done": true,
+    "result": "main-feed repost turned off by Kevin (trials only)"
+   },
+   {
+    "v": "C",
+    "tag": "rental-11227-drummond-c-20261207",
+    "asset": "11227-drummond-C.mp4",
+    "caption": "Here's a quick walk through 11227 Drummond Drive in Dallas.\n\nKitchen, bedroom, bathroom, upstairs room, closets. 6 bedrooms, 3 baths, 2,952 square feet. It's for lease at $2,999 a month.\n\nDeposit $3,000. $75 application per adult.\nDogs OK. Tenant pays all utilities.\n\nWant to see it in person? Text me at 972-975-8280.\nKevin Grant, Pax Realty\nMLS# 21450146\n\n#dfwrentals #eastdallas #homeforlease #dallastx",
+    "trial_at_utc": "2026-12-08T19:00:00",
+    "keyword": "",
+    "batch": "rental-11227-drummond-2026-12-08",
+    "pick_at_utc": [
+     "2026-12-08T19:00:00"
+    ],
+    "judged": true,
+    "main_done": true,
+    "result": "main-feed repost turned off by Kevin (trials only)"
+   }
+  ],
+  "pick": "none",
+  "keyword": "",
+  "trials_ok": true,
+  "main_at_utc": "2026-12-08T19:00:00",
+  "main": {
+   "done": true,
+   "result": "main-feed repost turned off by Kevin (trials only)"
+  },
+  "added": "2026-12-07"
  }
 ]
