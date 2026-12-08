@@ -59,6 +59,8 @@ def api(path, params, method="GET"):
 
 
 def signature(caption):
+    # Items with "same_caption_ok" (rental listing posts, which all share Kevin's fixed
+    # caption) skip this duplicate check; their published ids alone stop a repost.
     """A fingerprint of a caption, used to tell posts apart.
 
     The first paragraph is the keyword line, which repeats across posts, so it
@@ -166,7 +168,7 @@ def facebook(queue, now):
     if live is None:
         return changed
     for item in due:
-        if signature(item["caption"]) in live:
+        if not item.get("same_caption_ok") and signature(item["caption"]) in live:
             print(f"{item['slug']}: already on your Page, marking it done")
             item["fb_published_id"] = "already-live"
             changed = True
@@ -215,7 +217,7 @@ def instagram(queue, now):
     live = already_posted()
     changed = False
     for item in due:
-        if signature(item["caption"]) in live:
+        if not item.get("same_caption_ok") and signature(item["caption"]) in live:
             print(f"{item['slug']}: already on Instagram, marking it done")
             item["published_id"] = "already-live"
             changed = True
