@@ -8979,7 +8979,10 @@
     ],
     "judged": true,
     "main_done": true,
-    "result": "main-feed repost turned off by Kevin (trials only)"
+    "result": "main-feed repost turned off by Kevin (trials only)",
+    "media_id": "18182897617454962",
+    "posted_at_utc": "2026-12-08T23:04:55",
+    "landed_as_trial": true
    },
    {
     "v": "B",
