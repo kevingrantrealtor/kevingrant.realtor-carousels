@@ -8865,7 +8865,14 @@
     "result": "main-feed repost turned off by Kevin (trials only)",
     "media_id": "18150057793608547",
     "posted_at_utc": "2026-12-08T17:04:26",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "day1": {
+     "comments": 0,
+     "likes": 0,
+     "views": 107,
+     "kw": null,
+     "age_h": 24.2
+    }
    },
    {
     "v": "B",
