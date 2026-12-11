@@ -10038,5 +10038,62 @@
   "main_at_utc": "2026-12-14T14:00:00",
   "main": {},
   "added": "2026-12-10"
+ },
+ {
+  "slug": "alliance-wistron-nvidia-plant-two-75-million",
+  "town": "Fort Worth",
+  "versions": [
+   {
+    "v": "A",
+    "tag": "reel-alliance-wistron-nvidia-plant-two-75-million-a",
+    "asset": "alliance-wistron-nvidia-plant-two-75-million-A.mp4",
+    "caption": "Comment the word \"DATA\" on this post and I'll send you the market report for your town \ud83d\udc47\n\n75 million dollars is the cost Wistron filed for turning a second Alliance building in far north Fort Worth into an AI plant.\n\nIn November, Wistron filed with the state to spend $75 million turning a second Alliance building into an AI plant. The filing covers 14601 Mobility Way, about 281,500 square feet plus a new utility plant, with work listed from November 30 to December 30, 2027.\n\nWistron's first plant on Heritage Parkway opened July 21. It puts together Nvidia AI systems that used to be built overseas. Together the two Alliance sites are a $761 million project with more than 800 jobs.\n\nAt the July opening, council member Chris Jamieson said the jobs are why this area is growing as fast as it is. So the real question is what homes around Alliance are selling for right now.\n\nSources: Texas Department of Licensing and Regulation filing TABS2027006242, Nov. 19, 2026. Community Impact, Nov. 24, 2026. Fort Worth Report and NVIDIA, July 21, 2026. Hillwood, Aug. 21, 2025 and May 1, 2024.\n\nPhotos: Yu tptw, CC BY-SA 4.0, Non-dropframe, CC BY-SA 3.0, Anderseidesvik, CC BY-SA 4.0, Designism, CC0, Hsinchu County Government, Attribution, via Wikimedia Commons. Wistron building photos are in Taiwan, not Fort Worth.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-12-13T20:00:00",
+    "keyword": "DATA",
+    "ending": "data",
+    "batch": "2026-12-13",
+    "pick_at_utc": [
+     "2026-12-14T14:00:00",
+     "2026-12-14T19:00:00",
+     "2026-12-15T01:00:00"
+    ]
+   },
+   {
+    "v": "B",
+    "tag": "reel-alliance-wistron-nvidia-plant-two-75-million-b",
+    "asset": "alliance-wistron-nvidia-plant-two-75-million-B.mp4",
+    "caption": "Comment the word \"DATA\" on this post and I'll send you the market report for your town \ud83d\udc47\n\nAlliance's Nvidia AI plant is getting a sister plant, and Wistron filed the paperwork with the state in November.\n\nIn November, Wistron filed with the state to spend $75 million turning a second Alliance building into an AI plant. The filing covers 14601 Mobility Way, about 281,500 square feet plus a new utility plant, with work listed from November 30 to December 30, 2027.\n\nWistron's first plant on Heritage Parkway opened July 21. It puts together Nvidia AI systems that used to be built overseas. Together the two Alliance sites are a $761 million project with more than 800 jobs.\n\nAt the July opening, council member Chris Jamieson said the jobs are why this area is growing as fast as it is. So the real question is what homes around Alliance are selling for right now.\n\nSources: Texas Department of Licensing and Regulation filing TABS2027006242, Nov. 19, 2026. Community Impact, Nov. 24, 2026. Fort Worth Report and NVIDIA, July 21, 2026. Hillwood, Aug. 21, 2025 and May 1, 2024.\n\nPhotos: Yu tptw, CC BY-SA 4.0, Non-dropframe, CC BY-SA 3.0, Anderseidesvik, CC BY-SA 4.0, Designism, CC0, Hsinchu County Government, Attribution, via Wikimedia Commons. Wistron building photos are in Taiwan, not Fort Worth.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-12-13T20:30:00",
+    "keyword": "DATA",
+    "ending": "data",
+    "batch": "2026-12-13",
+    "pick_at_utc": [
+     "2026-12-14T14:00:00",
+     "2026-12-14T19:00:00",
+     "2026-12-15T01:00:00"
+    ]
+   },
+   {
+    "v": "C",
+    "tag": "reel-alliance-wistron-nvidia-plant-two-75-million-c",
+    "asset": "alliance-wistron-nvidia-plant-two-75-million-C.mp4",
+    "caption": "Comment the word \"DATA\" on this post and I'll send you the market report for your town \ud83d\udc47\n\nDecember 30, 2027 is the finish date on a second Wistron AI plant at Alliance, near Intermodal Parkway and FM 156.\n\nIn November, Wistron filed with the state to spend $75 million turning a second Alliance building into an AI plant. The filing covers 14601 Mobility Way, about 281,500 square feet plus a new utility plant, with work listed from November 30 to December 30, 2027.\n\nWistron's first plant on Heritage Parkway opened July 21. It puts together Nvidia AI systems that used to be built overseas. Together the two Alliance sites are a $761 million project with more than 800 jobs.\n\nAt the July opening, council member Chris Jamieson said the jobs are why this area is growing as fast as it is. So the real question is what homes around Alliance are selling for right now.\n\nSources: Texas Department of Licensing and Regulation filing TABS2027006242, Nov. 19, 2026. Community Impact, Nov. 24, 2026. Fort Worth Report and NVIDIA, July 21, 2026. Hillwood, Aug. 21, 2025 and May 1, 2024.\n\nPhotos: Yu tptw, CC BY-SA 4.0, Non-dropframe, CC BY-SA 3.0, Anderseidesvik, CC BY-SA 4.0, Designism, CC0, Hsinchu County Government, Attribution, via Wikimedia Commons. Wistron building photos are in Taiwan, not Fort Worth.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-12-13T21:00:00",
+    "keyword": "DATA",
+    "ending": "data",
+    "batch": "2026-12-13",
+    "pick_at_utc": [
+     "2026-12-14T14:00:00",
+     "2026-12-14T19:00:00",
+     "2026-12-15T01:00:00"
+    ]
+   }
+  ],
+  "pick": "day",
+  "keyword": "DATA",
+  "trials_ok": true,
+  "main_at_utc": "2026-12-14T14:00:00",
+  "main": {},
+  "added": "2026-12-10"
  }
 ]
