@@ -66,5 +66,22 @@
    "at_utc": "2026-12-11T14:06:39"
   },
   "finished": true
+ },
+ "mckinney-texas-health-hospital-296-million:A": {
+  "youtube": {
+   "post_id": "6b1c49b42db604a508992a8d",
+   "status": "sent",
+   "link": "https://www.youtube.com/watch?v=7qLv61pgIt4",
+   "draft": false,
+   "at_utc": "2026-12-11T19:06:30"
+  },
+  "tiktok": {
+   "post_id": "6b1c49b7493a6639d48e447e",
+   "status": "sending",
+   "link": null,
+   "draft": false,
+   "at_utc": "2026-12-11T19:06:41"
+  },
+  "finished": true
  }
 }
