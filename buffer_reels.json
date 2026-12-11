@@ -49,5 +49,22 @@
    "at_utc": "2026-12-07T01:05:34"
   },
   "finished": true
+ },
+ "arlington-first-heb-i30-collins:C": {
+  "youtube": {
+   "post_id": "6b1c0360eadb57b0699d306b",
+   "status": "sent",
+   "link": "https://www.youtube.com/watch?v=ieG7UBY-mZE",
+   "draft": false,
+   "at_utc": "2026-12-11T14:06:28"
+  },
+  "tiktok": {
+   "post_id": "6b1c0364eadb57b0699d32bd",
+   "status": "sending",
+   "link": null,
+   "draft": false,
+   "at_utc": "2026-12-11T14:06:39"
+  },
+  "finished": true
  }
 }
