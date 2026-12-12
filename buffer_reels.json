@@ -83,5 +83,9 @@
    "at_utc": "2026-12-11T19:06:41"
   },
   "finished": true
+ },
+ "celina-baylor-scott-white-light-farms:C": {
+  "tries": 1,
+  "last_error": "Buffer would not make the youtube post: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day."
  }
 }
