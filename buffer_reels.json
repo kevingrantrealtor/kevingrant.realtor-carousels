@@ -144,5 +144,22 @@
    "at_utc": "2026-12-13T14:07:03"
   },
   "finished": true
+ },
+ "frisco-fields-west-47-tenants-rivian:B": {
+  "youtube": {
+   "post_id": "6b1eecae57640054289632c2",
+   "status": "error",
+   "link": null,
+   "draft": false,
+   "at_utc": "2026-12-13T19:06:23"
+  },
+  "tiktok": {
+   "post_id": "6b1eecaf409ff957988a91be",
+   "status": "sending",
+   "link": null,
+   "draft": false,
+   "at_utc": "2026-12-13T19:06:34"
+  },
+  "finished": true
  }
 }
