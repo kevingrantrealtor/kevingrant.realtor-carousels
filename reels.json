@@ -10258,7 +10258,14 @@
     },
     "picked": true,
     "main_at_utc": "2026-12-14T01:00:00",
-    "judged": true
+    "judged": true,
+    "day1": {
+     "comments": 0,
+     "likes": 2,
+     "views": 366,
+     "kw": 0,
+     "age_h": 24.2
+    }
    },
    {
     "v": "C",
