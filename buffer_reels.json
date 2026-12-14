@@ -197,7 +197,8 @@
   "finished": true
  },
  "carrollton-i35e-709-million-final-lanes:B": {
-  "tries": 2,
-  "last_error": "Buffer would not make the youtube post: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day."
+  "tries": 3,
+  "last_error": "Buffer would not make the youtube post: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.",
+  "gave_up": "failed 3 times"
  }
 }
