@@ -10265,7 +10265,9 @@
      "views": 366,
      "kw": 0,
      "age_h": 24.2
-    }
+    },
+    "main_tries": 1,
+    "last_error": "Instagram would not start the upload: An unknown error has occurred."
    },
    {
     "v": "C",
