@@ -10499,7 +10499,12 @@
      "views": 1113,
      "kw": 0,
      "age_h": 24.2
-    }
+    },
+    "main_done": true,
+    "main_media_id": "17923444125540977",
+    "main_posted_at_utc": "2026-12-14T19:04:40",
+    "result": "posted to the main feed",
+    "file_deleted": true
    },
    {
     "v": "C",
