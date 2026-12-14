@@ -10267,7 +10267,12 @@
      "age_h": 24.2
     },
     "main_tries": 1,
-    "last_error": "Instagram would not start the upload: An unknown error has occurred."
+    "last_error": "Instagram would not start the upload: An unknown error has occurred.",
+    "main_done": true,
+    "main_media_id": "18400587751166368",
+    "main_posted_at_utc": "2026-12-14T10:06:35",
+    "result": "posted to the main feed",
+    "file_deleted": true
    },
    {
     "v": "C",
