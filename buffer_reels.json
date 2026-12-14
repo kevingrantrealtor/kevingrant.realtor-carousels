@@ -161,5 +161,22 @@
    "at_utc": "2026-12-13T19:06:34"
   },
   "finished": true
+ },
+ "royse-city-heb-anderson-crossing-january-4:B": {
+  "youtube": {
+   "post_id": "6b1fbfe23b7c0b07735f9fc2",
+   "status": "sent",
+   "link": "https://www.youtube.com/watch?v=aSffBq0dVLk",
+   "draft": false,
+   "at_utc": "2026-12-14T10:07:33"
+  },
+  "tiktok": {
+   "post_id": "6b1fbfe582089bb2915a5924",
+   "status": "sending",
+   "link": null,
+   "draft": false,
+   "at_utc": "2026-12-14T10:07:44"
+  },
+  "finished": true
  }
 }
