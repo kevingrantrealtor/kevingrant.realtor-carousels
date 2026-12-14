@@ -10451,7 +10451,22 @@
     ],
     "media_id": "18028261022929224",
     "posted_at_utc": "2026-12-13T14:05:00",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "day1": {
+     "comments": 2,
+     "likes": 5,
+     "views": 1126,
+     "kw": 0,
+     "age_h": 24.5
+    },
+    "score": {
+     "comments": 2,
+     "likes": 5,
+     "views": 1126
+    },
+    "judged": true,
+    "result": "not picked for the main feed",
+    "file_deleted": true
    },
    {
     "v": "B",
@@ -10469,7 +10484,15 @@
     ],
     "media_id": "18007679112013138",
     "posted_at_utc": "2026-12-13T15:04:48",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "score": {
+     "comments": 0,
+     "likes": 12,
+     "views": 1112
+    },
+    "picked": true,
+    "main_at_utc": "2026-12-14T19:00:00",
+    "judged": true
    },
    {
     "v": "C",
@@ -10487,7 +10510,15 @@
     ],
     "media_id": "17982065253149895",
     "posted_at_utc": "2026-12-13T16:04:28",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "score": {
+     "comments": 0,
+     "likes": 2,
+     "views": 392
+    },
+    "judged": true,
+    "result": "not picked for the main feed",
+    "file_deleted": true
    }
   ],
   "pick": "day",
@@ -10517,7 +10548,15 @@
     ],
     "media_id": "17969546883218304",
     "posted_at_utc": "2026-12-13T17:04:49",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "score": {
+     "comments": 1,
+     "likes": 6,
+     "views": 753
+    },
+    "judged": true,
+    "result": "not picked for the main feed",
+    "file_deleted": true
    },
    {
     "v": "B",
@@ -10535,7 +10574,20 @@
     ],
     "media_id": "18354534712267558",
     "posted_at_utc": "2026-12-13T18:04:27",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "score": {
+     "comments": 1,
+     "likes": 9,
+     "views": 1216
+    },
+    "picked": true,
+    "main_at_utc": "2026-12-14T14:00:00",
+    "judged": true,
+    "main_done": true,
+    "main_media_id": "18119317307156862",
+    "main_posted_at_utc": "2026-12-14T14:34:58",
+    "result": "posted to the main feed",
+    "file_deleted": true
    },
    {
     "v": "C",
@@ -10553,7 +10605,15 @@
     ],
     "media_id": "18093835823278585",
     "posted_at_utc": "2026-12-13T19:04:59",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "score": {
+     "comments": 0,
+     "likes": 2,
+     "views": 533
+    },
+    "judged": true,
+    "result": "not picked for the main feed",
+    "file_deleted": true
    }
   ],
   "pick": "day",
@@ -10583,7 +10643,15 @@
     ],
     "media_id": "17900939022416981",
     "posted_at_utc": "2026-12-13T20:05:11",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "score": {
+     "comments": 0,
+     "likes": 2,
+     "views": 583
+    },
+    "picked": true,
+    "main_at_utc": "2026-12-15T01:00:00",
+    "judged": true
    },
    {
     "v": "B",
@@ -10601,7 +10669,15 @@
     ],
     "media_id": "18091669409312397",
     "posted_at_utc": "2026-12-13T20:34:30",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "score": {
+     "comments": 0,
+     "likes": 1,
+     "views": 344
+    },
+    "judged": true,
+    "result": "not picked for the main feed",
+    "file_deleted": true
    },
    {
     "v": "C",
@@ -10619,7 +10695,15 @@
     ],
     "media_id": "18659469223016418",
     "posted_at_utc": "2026-12-13T21:04:58",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "score": {
+     "comments": 0,
+     "likes": 0,
+     "views": 325
+    },
+    "judged": true,
+    "result": "not picked for the main feed",
+    "file_deleted": true
    }
   ],
   "pick": "day",
