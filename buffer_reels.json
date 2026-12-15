@@ -205,5 +205,22 @@
   "tries": 3,
   "last_error": "Buffer would not make the youtube post: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.",
   "gave_up": "failed 3 times"
+ },
+ "celina-ten-mile-creek-pid-5325-a-year:B": {
+  "youtube": {
+   "post_id": "6b216f082b8294be757f550c",
+   "status": "sent",
+   "link": "https://www.youtube.com/watch?v=3W0SKvo03fE",
+   "draft": false,
+   "at_utc": "2026-12-15T16:47:06"
+  },
+  "tiktok": {
+   "post_id": "6b216f0a063e298edf1cd9ac",
+   "status": "sending",
+   "link": null,
+   "draft": false,
+   "at_utc": "2026-12-15T16:47:16"
+  },
+  "finished": true
  }
 }
