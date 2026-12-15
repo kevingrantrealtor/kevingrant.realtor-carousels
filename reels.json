@@ -11860,5 +11860,62 @@
   "main_at_utc": "2026-12-21T14:00:00",
   "main": {},
   "added": "2026-12-15"
+ },
+ {
+  "slug": "collin-county-esd-first-fire-tax",
+  "town": "Collin County",
+  "versions": [
+   {
+    "v": "A",
+    "tag": "reel-collin-county-esd-first-fire-tax-a",
+    "asset": "collin-county-esd-first-fire-tax-A.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\nA new Collin County fire and ambulance district put its first property tax on this year's bills, across about 75 square miles outside city limits.\n\nIf you don't know me, I'm Kevin Grant. I'm a real estate agent here in town. Collin County Emergency Services District No. 1 has its first property tax on this year's bills. It's 10 cents per 100 dollars of taxable value, and it pays for fire and ambulance service across about 75 square miles outside city limits.\n\nThe district's tax notice puts the average homestead's taxable value at 389,821 dollars. That's 389 dollars and 82 cents a year. Last year there was no district tax at all. The first full-year budget plans on 12.85 million dollars in revenue.\n\nOne board member said none of them wanted to be at 10 cents, and the rate could come down later as the tax base grows and reserves build. For now, the bill has to be paid by January 31 to skip penalties. So the real question is which parts of Collin County still fit your budget.\n\nSources: Princeton Herald, Dec. 3 and Dec. 10, 2026. Collin County ESD No. 1 tax notice and adopted rate (collincountyesd1.org). Collin County Tax Office.\n\nPhotos: Michael Barera, CC BY-SA 4.0, Renelibrary, CC BY-SA 3.0, via Wikimedia Commons.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-12-20T17:00:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-12-20",
+    "pick_at_utc": [
+     "2026-12-21T14:00:00",
+     "2026-12-21T19:00:00",
+     "2026-12-22T01:00:00"
+    ]
+   },
+   {
+    "v": "B",
+    "tag": "reel-collin-county-esd-first-fire-tax-b",
+    "asset": "collin-county-esd-first-fire-tax-B.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\nJanuary 31 is the penalty deadline for a tax that one rural part of Collin County never paid before this year.\n\nIf you don't know me, I'm Kevin Grant. I'm a real estate agent here in town. Collin County Emergency Services District No. 1 has its first property tax on this year's bills. It's 10 cents per 100 dollars of taxable value, and it pays for fire and ambulance service across about 75 square miles outside city limits.\n\nThe district's tax notice puts the average homestead's taxable value at 389,821 dollars. That's 389 dollars and 82 cents a year. Last year there was no district tax at all. The first full-year budget plans on 12.85 million dollars in revenue.\n\nOne board member said none of them wanted to be at 10 cents, and the rate could come down later as the tax base grows and reserves build. For now, the bill has to be paid by January 31 to skip penalties. So the real question is which parts of Collin County still fit your budget.\n\nSources: Princeton Herald, Dec. 3 and Dec. 10, 2026. Collin County ESD No. 1 tax notice and adopted rate (collincountyesd1.org). Collin County Tax Office.\n\nPhotos: Michael Barera, CC BY-SA 4.0, Renelibrary, CC BY-SA 3.0, via Wikimedia Commons.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-12-20T18:00:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-12-20",
+    "pick_at_utc": [
+     "2026-12-21T14:00:00",
+     "2026-12-21T19:00:00",
+     "2026-12-22T01:00:00"
+    ]
+   },
+   {
+    "v": "C",
+    "tag": "reel-collin-county-esd-first-fire-tax-c",
+    "asset": "collin-county-esd-first-fire-tax-C.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\nRural Collin County homes in a new fire district owe a new tax this year, 389 dollars and 82 cents on the average homestead.\n\nIf you don't know me, I'm Kevin Grant. I'm a real estate agent here in town. Collin County Emergency Services District No. 1 has its first property tax on this year's bills. It's 10 cents per 100 dollars of taxable value, and it pays for fire and ambulance service across about 75 square miles outside city limits.\n\nThe district's tax notice puts the average homestead's taxable value at 389,821 dollars. That's 389 dollars and 82 cents a year. Last year there was no district tax at all. The first full-year budget plans on 12.85 million dollars in revenue.\n\nOne board member said none of them wanted to be at 10 cents, and the rate could come down later as the tax base grows and reserves build. For now, the bill has to be paid by January 31 to skip penalties. So the real question is which parts of Collin County still fit your budget.\n\nSources: Princeton Herald, Dec. 3 and Dec. 10, 2026. Collin County ESD No. 1 tax notice and adopted rate (collincountyesd1.org). Collin County Tax Office.\n\nPhotos: Michael Barera, CC BY-SA 4.0, Renelibrary, CC BY-SA 3.0, via Wikimedia Commons.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-12-20T19:00:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-12-20",
+    "pick_at_utc": [
+     "2026-12-21T14:00:00",
+     "2026-12-21T19:00:00",
+     "2026-12-22T01:00:00"
+    ]
+   }
+  ],
+  "pick": "day",
+  "keyword": "BUDGET",
+  "trials_ok": true,
+  "main_at_utc": "2026-12-21T14:00:00",
+  "main": {},
+  "added": "2026-12-15"
  }
 ]
