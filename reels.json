@@ -11284,5 +11284,62 @@
   "main_at_utc": "2026-12-17T14:00:00",
   "main": {},
   "added": "2026-12-15"
+ },
+ {
+  "slug": "garland-rental-permit-fee-back-to-65",
+  "town": "Garland",
+  "versions": [
+   {
+    "v": "A",
+    "tag": "reel-garland-rental-permit-fee-back-to-65-a",
+    "asset": "garland-rental-permit-fee-back-to-65-A.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\n250 dollars a year is what Garland started charging on October 1 to rent out a house, up from 65.\n\nIf you don't know me, I'm Kevin Grant. I'm a real estate agent here in town. Garland makes owners get a city permit to rent out a single-family house. On October 1 the yearly fee went from 65 dollars to 250, with the new budget. The city says owners raised concerns about the size of the jump.\n\nFor the December 14 work session, the city's code team proposes putting it back at 65 and sending the whole rental program to a committee for a rebuild. A vote on the fee could come January 5.\n\nThe city's own chart compares it to other towns. Forney charges 300 dollars a year. Mesquite charges 150 per license and Richardson 85 a year. Rowlett shows 50 a year plus 75 per inspection.\n\nEvery fee on a house is part of what it costs to live there. So the real question is which towns still fit your budget.\n\nSources: City of Garland, City Council work session packet, Dec. 14, 2026 (item 8). Mayor Dylan Hedrick's work session notes, Dec. 13, 2026.\n\nPhotos: Renelibrary, CC BY-SA 4.0, Frj, CC BY-SA 4.0, Michael Barera, CC BY-SA 4.0, via Wikimedia Commons.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-12-16T17:00:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-12-16",
+    "pick_at_utc": [
+     "2026-12-17T14:00:00",
+     "2026-12-17T19:00:00",
+     "2026-12-18T01:00:00"
+    ]
+   },
+   {
+    "v": "B",
+    "tag": "reel-garland-rental-permit-fee-back-to-65-b",
+    "asset": "garland-rental-permit-fee-back-to-65-B.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\nGarland owners pushed back on a rental fee that nearly quadrupled in October, and now city staff wants to undo it.\n\nIf you don't know me, I'm Kevin Grant. I'm a real estate agent here in town. Garland makes owners get a city permit to rent out a single-family house. On October 1 the yearly fee went from 65 dollars to 250, with the new budget. The city says owners raised concerns about the size of the jump.\n\nFor the December 14 work session, the city's code team proposes putting it back at 65 and sending the whole rental program to a committee for a rebuild. A vote on the fee could come January 5.\n\nThe city's own chart compares it to other towns. Forney charges 300 dollars a year. Mesquite charges 150 per license and Richardson 85 a year. Rowlett shows 50 a year plus 75 per inspection.\n\nEvery fee on a house is part of what it costs to live there. So the real question is which towns still fit your budget.\n\nSources: City of Garland, City Council work session packet, Dec. 14, 2026 (item 8). Mayor Dylan Hedrick's work session notes, Dec. 13, 2026.\n\nPhotos: Renelibrary, CC BY-SA 4.0, Frj, CC BY-SA 4.0, Michael Barera, CC BY-SA 4.0, via Wikimedia Commons.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-12-16T18:00:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-12-16",
+    "pick_at_utc": [
+     "2026-12-17T14:00:00",
+     "2026-12-17T19:00:00",
+     "2026-12-18T01:00:00"
+    ]
+   },
+   {
+    "v": "C",
+    "tag": "reel-garland-rental-permit-fee-back-to-65-c",
+    "asset": "garland-rental-permit-fee-back-to-65-C.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\nGarland's own staff wants to cut the city's rental house fee from 250 dollars back to 65, with a vote possible January 5.\n\nIf you don't know me, I'm Kevin Grant. I'm a real estate agent here in town. Garland makes owners get a city permit to rent out a single-family house. On October 1 the yearly fee went from 65 dollars to 250, with the new budget. The city says owners raised concerns about the size of the jump.\n\nFor the December 14 work session, the city's code team proposes putting it back at 65 and sending the whole rental program to a committee for a rebuild. A vote on the fee could come January 5.\n\nThe city's own chart compares it to other towns. Forney charges 300 dollars a year. Mesquite charges 150 per license and Richardson 85 a year. Rowlett shows 50 a year plus 75 per inspection.\n\nEvery fee on a house is part of what it costs to live there. So the real question is which towns still fit your budget.\n\nSources: City of Garland, City Council work session packet, Dec. 14, 2026 (item 8). Mayor Dylan Hedrick's work session notes, Dec. 13, 2026.\n\nPhotos: Renelibrary, CC BY-SA 4.0, Frj, CC BY-SA 4.0, Michael Barera, CC BY-SA 4.0, via Wikimedia Commons.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-12-16T19:00:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-12-16",
+    "pick_at_utc": [
+     "2026-12-17T14:00:00",
+     "2026-12-17T19:00:00",
+     "2026-12-18T01:00:00"
+    ]
+   }
+  ],
+  "pick": "day",
+  "keyword": "BUDGET",
+  "trials_ok": true,
+  "main_at_utc": "2026-12-17T14:00:00",
+  "main": {},
+  "added": "2026-12-15"
  }
 ]
