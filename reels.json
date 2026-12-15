@@ -11572,5 +11572,62 @@
   "main_at_utc": "2026-12-19T14:00:00",
   "main": {},
   "added": "2026-12-15"
+ },
+ {
+  "slug": "mesquite-roadway-impact-fee-8824-new-home",
+  "town": "Mesquite",
+  "versions": [
+   {
+    "v": "A",
+    "tag": "reel-mesquite-roadway-impact-fee-8824-new-home-a",
+    "asset": "mesquite-roadway-impact-fee-8824-new-home-A.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\n8,824 dollars is the proposed top fee on a new house in Mesquite, up from 3,108 today.\n\nIf you don't know me, I'm Kevin Grant. I'm a real estate agent here in town. Mesquite charges a roadway impact fee on new development. It helps pay for road projects that growth needs. A city chart in the December 7 council packet shows the top fee on a new single-family house at 3,108 dollars today. The proposed top fee is 8,824.\n\nThe city's consultant study says the most Mesquite could legally charge on one house is more than 23,000 dollars in north Mesquite. The study expects about 600 new single-family homes a year. State law says once a city raises this fee it can't raise it again for 3 years.\n\nStaff asked council to set a public hearing for January 19. Nothing is decided yet. After the hearing the council can pick any amount up to the max.\n\nIn my head a fee like this is part of what a new house costs. So the real question is which towns still fit your budget.\n\nSources: City of Mesquite, December 7, 2026 council packet (roadway impact fee comparison chart, Kimley-Horn 2026 Roadway Impact Fee Study and File 26-8516).\n\nPhotos: Michael Barera, CC BY-SA 4.0, EAmesquite, CC BY-SA 4.0, via Wikimedia Commons.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-12-18T17:00:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-12-18",
+    "pick_at_utc": [
+     "2026-12-19T14:00:00",
+     "2026-12-19T19:00:00",
+     "2026-12-20T01:00:00"
+    ]
+   },
+   {
+    "v": "B",
+    "tag": "reel-mesquite-roadway-impact-fee-8824-new-home-b",
+    "asset": "mesquite-roadway-impact-fee-8824-new-home-B.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\nJanuary 19 is the date Mesquite staff asked council to pick for a public hearing on a bigger fee for new houses.\n\nIf you don't know me, I'm Kevin Grant. I'm a real estate agent here in town. Mesquite charges a roadway impact fee on new development. It helps pay for road projects that growth needs. A city chart in the December 7 council packet shows the top fee on a new single-family house at 3,108 dollars today. The proposed top fee is 8,824.\n\nThe city's consultant study says the most Mesquite could legally charge on one house is more than 23,000 dollars in north Mesquite. The study expects about 600 new single-family homes a year. State law says once a city raises this fee it can't raise it again for 3 years.\n\nStaff asked council to set a public hearing for January 19. Nothing is decided yet. After the hearing the council can pick any amount up to the max.\n\nIn my head a fee like this is part of what a new house costs. So the real question is which towns still fit your budget.\n\nSources: City of Mesquite, December 7, 2026 council packet (roadway impact fee comparison chart, Kimley-Horn 2026 Roadway Impact Fee Study and File 26-8516).\n\nPhotos: Michael Barera, CC BY-SA 4.0, EAmesquite, CC BY-SA 4.0, via Wikimedia Commons.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-12-18T18:00:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-12-18",
+    "pick_at_utc": [
+     "2026-12-19T14:00:00",
+     "2026-12-19T19:00:00",
+     "2026-12-20T01:00:00"
+    ]
+   },
+   {
+    "v": "C",
+    "tag": "reel-mesquite-roadway-impact-fee-8824-new-home-c",
+    "asset": "mesquite-roadway-impact-fee-8824-new-home-C.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\nA Mesquite city chart puts Garland's top road fee on a new house at 3,034, and Mesquite's could jump to 8,824.\n\nIf you don't know me, I'm Kevin Grant. I'm a real estate agent here in town. Mesquite charges a roadway impact fee on new development. It helps pay for road projects that growth needs. A city chart in the December 7 council packet shows the top fee on a new single-family house at 3,108 dollars today. The proposed top fee is 8,824.\n\nThe city's consultant study says the most Mesquite could legally charge on one house is more than 23,000 dollars in north Mesquite. The study expects about 600 new single-family homes a year. State law says once a city raises this fee it can't raise it again for 3 years.\n\nStaff asked council to set a public hearing for January 19. Nothing is decided yet. After the hearing the council can pick any amount up to the max.\n\nIn my head a fee like this is part of what a new house costs. So the real question is which towns still fit your budget.\n\nSources: City of Mesquite, December 7, 2026 council packet (roadway impact fee comparison chart, Kimley-Horn 2026 Roadway Impact Fee Study and File 26-8516).\n\nPhotos: Michael Barera, CC BY-SA 4.0, EAmesquite, CC BY-SA 4.0, via Wikimedia Commons.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-12-18T19:00:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-12-18",
+    "pick_at_utc": [
+     "2026-12-19T14:00:00",
+     "2026-12-19T19:00:00",
+     "2026-12-20T01:00:00"
+    ]
+   }
+  ],
+  "pick": "day",
+  "keyword": "BUDGET",
+  "trials_ok": true,
+  "main_at_utc": "2026-12-19T14:00:00",
+  "main": {},
+  "added": "2026-12-15"
  }
 ]
