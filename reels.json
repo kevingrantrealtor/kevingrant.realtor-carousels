@@ -12041,5 +12041,62 @@
   "main_at_utc": "2026-12-17T14:00:00",
   "main": {},
   "added": "2026-12-15"
+ },
+ {
+  "slug": "melissa-vineyard-hills-pid-6174-a-year",
+  "town": "Melissa",
+  "versions": [
+   {
+    "v": "A",
+    "tag": "reel-melissa-vineyard-hills-pid-6174-a-year-a",
+    "asset": "melissa-vineyard-hills-pid-6174-a-year-A.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\nMelissa's plan puts a 70,302 dollar assessment on each of 142 new home lots near Milrany Lane and County Road 362.\n\nIf you don't know me, I'm Kevin Grant. I'm a real estate agent here in town. Melissa's plan for Vineyard Hills Estates, near Milrany Lane and County Road 362, puts a 70,302 dollar assessment on each of the first 142 home lots. That's 9,983,000 dollars total, for streets, water, sewer and drainage.\n\nIt's a public improvement district. The city sells bonds and the homes pay them back over 30 years. The city's plan projects about 6,174 dollars a year per home, collected the same way and at the same time as property taxes.\n\nThe public hearing to levy it was set for December 8, and staff recommended approval. The streets and pipes are expected done in early 2027. So the real question is which Melissa homes still fit your budget.\n\nSources: City of Melissa, Dec. 8, 2026 council agenda packet, item 7.A (Vineyard Hills Estates PID Service and Assessment Plan). Melissa Chronicle, Nov. 21, 2026.\n\nPhotos: QuantumDrip, CC0, Larry D. Moore, CC BY 4.0, Michael Barera, CC BY-SA 4.0, via Wikimedia Commons.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-12-19T20:00:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-12-19",
+    "pick_at_utc": [
+     "2026-12-20T14:00:00",
+     "2026-12-20T19:00:00",
+     "2026-12-21T01:00:00"
+    ]
+   },
+   {
+    "v": "B",
+    "tag": "reel-melissa-vineyard-hills-pid-6174-a-year-b",
+    "asset": "melissa-vineyard-hills-pid-6174-a-year-B.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\nA December 8 Melissa council agenda put a price tag on every home in the first phase of a new neighborhood near Milrany Lane.\n\nIf you don't know me, I'm Kevin Grant. I'm a real estate agent here in town. Melissa's plan for Vineyard Hills Estates, near Milrany Lane and County Road 362, puts a 70,302 dollar assessment on each of the first 142 home lots. That's 9,983,000 dollars total, for streets, water, sewer and drainage.\n\nIt's a public improvement district. The city sells bonds and the homes pay them back over 30 years. The city's plan projects about 6,174 dollars a year per home, collected the same way and at the same time as property taxes.\n\nThe public hearing to levy it was set for December 8, and staff recommended approval. The streets and pipes are expected done in early 2027. So the real question is which Melissa homes still fit your budget.\n\nSources: City of Melissa, Dec. 8, 2026 council agenda packet, item 7.A (Vineyard Hills Estates PID Service and Assessment Plan). Melissa Chronicle, Nov. 21, 2026.\n\nPhotos: QuantumDrip, CC0, Larry D. Moore, CC BY 4.0, Michael Barera, CC BY-SA 4.0, via Wikimedia Commons.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-12-19T20:30:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-12-19",
+    "pick_at_utc": [
+     "2026-12-20T14:00:00",
+     "2026-12-20T19:00:00",
+     "2026-12-21T01:00:00"
+    ]
+   },
+   {
+    "v": "C",
+    "tag": "reel-melissa-vineyard-hills-pid-6174-a-year-c",
+    "asset": "melissa-vineyard-hills-pid-6174-a-year-C.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\nEarly 2027 is when the streets in a new Melissa neighborhood should be done, and each home is set to pay back about 70,000 dollars.\n\nIf you don't know me, I'm Kevin Grant. I'm a real estate agent here in town. Melissa's plan for Vineyard Hills Estates, near Milrany Lane and County Road 362, puts a 70,302 dollar assessment on each of the first 142 home lots. That's 9,983,000 dollars total, for streets, water, sewer and drainage.\n\nIt's a public improvement district. The city sells bonds and the homes pay them back over 30 years. The city's plan projects about 6,174 dollars a year per home, collected the same way and at the same time as property taxes.\n\nThe public hearing to levy it was set for December 8, and staff recommended approval. The streets and pipes are expected done in early 2027. So the real question is which Melissa homes still fit your budget.\n\nSources: City of Melissa, Dec. 8, 2026 council agenda packet, item 7.A (Vineyard Hills Estates PID Service and Assessment Plan). Melissa Chronicle, Nov. 21, 2026.\n\nPhotos: QuantumDrip, CC0, Larry D. Moore, CC BY 4.0, Michael Barera, CC BY-SA 4.0, via Wikimedia Commons.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-12-19T21:00:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-12-19",
+    "pick_at_utc": [
+     "2026-12-20T14:00:00",
+     "2026-12-20T19:00:00",
+     "2026-12-21T01:00:00"
+    ]
+   }
+  ],
+  "pick": "day",
+  "keyword": "BUDGET",
+  "trials_ok": true,
+  "main_at_utc": "2026-12-20T14:00:00",
+  "main": {},
+  "added": "2026-12-15"
  }
 ]
