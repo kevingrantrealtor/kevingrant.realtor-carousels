@@ -11398,5 +11398,62 @@
   "main_at_utc": "2026-12-18T14:00:00",
   "main": {},
   "added": "2026-12-15"
+ },
+ {
+  "slug": "hunt-county-college-tax-5-cents-vote",
+  "town": "Greenville",
+  "versions": [
+   {
+    "v": "A",
+    "tag": "reel-hunt-county-college-tax-5-cents-vote-a",
+    "asset": "hunt-county-college-tax-5-cents-vote-A.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\n5 cents per 100 dollars is the most a new college tax could add to Hunt County tax bills, if voters say yes.\n\nIf you don't know me, I'm Kevin Grant. I'm a real estate agent here in town. On December 8, Greenville's council backed Paris Junior College's plan to make its Greenville center an official branch campus. It also backed letting Hunt County voters decide on a new tax for it.\n\nNow, the order matters. The state board decides on the branch campus, and the Herald-Banner says that could come in January. If it says yes, the Hunt County Commissioners Court can call an election on a maintenance tax.\n\nState law caps this kind of tax at 5 cents per 100 dollars of taxable value. On a home taxed at 300,000 dollars, that's at most 150 dollars a year (3,000 times 5 cents). The college president says the money could only run the Hunt County campus, and that they're looking at adding programs like welding and nursing.\n\nA new county tax changes the math on every house. So the real question is which towns still fit your budget.\n\nSources: The Herald-Banner, Dec. 5 and Dec. 10, 2026. City of Greenville council agenda, Dec. 8, 2026. Texas Education Code Section 130.253.\n\nPhotos: Fkbowen, CC BY-SA 4.0, Michael Barera, CC BY-SA 4.0, Renelibrary, CC BY-SA 4.0, via Wikimedia Commons.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-12-17T17:00:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-12-17",
+    "pick_at_utc": [
+     "2026-12-18T14:00:00",
+     "2026-12-18T19:00:00",
+     "2026-12-19T01:00:00"
+    ]
+   },
+   {
+    "v": "B",
+    "tag": "reel-hunt-county-college-tax-5-cents-vote-b",
+    "asset": "hunt-county-college-tax-5-cents-vote-B.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\nGreenville's council backed letting Hunt County vote on a new tax for Paris Junior College on December 8.\n\nIf you don't know me, I'm Kevin Grant. I'm a real estate agent here in town. On December 8, Greenville's council backed Paris Junior College's plan to make its Greenville center an official branch campus. It also backed letting Hunt County voters decide on a new tax for it.\n\nNow, the order matters. The state board decides on the branch campus, and the Herald-Banner says that could come in January. If it says yes, the Hunt County Commissioners Court can call an election on a maintenance tax.\n\nState law caps this kind of tax at 5 cents per 100 dollars of taxable value. On a home taxed at 300,000 dollars, that's at most 150 dollars a year (3,000 times 5 cents). The college president says the money could only run the Hunt County campus, and that they're looking at adding programs like welding and nursing.\n\nA new county tax changes the math on every house. So the real question is which towns still fit your budget.\n\nSources: The Herald-Banner, Dec. 5 and Dec. 10, 2026. City of Greenville council agenda, Dec. 8, 2026. Texas Education Code Section 130.253.\n\nPhotos: Fkbowen, CC BY-SA 4.0, Michael Barera, CC BY-SA 4.0, Renelibrary, CC BY-SA 4.0, via Wikimedia Commons.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-12-17T18:00:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-12-17",
+    "pick_at_utc": [
+     "2026-12-18T14:00:00",
+     "2026-12-18T19:00:00",
+     "2026-12-19T01:00:00"
+    ]
+   },
+   {
+    "v": "C",
+    "tag": "reel-hunt-county-college-tax-5-cents-vote-c",
+    "asset": "hunt-county-college-tax-5-cents-vote-C.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\nJanuary is when the state could approve Paris Junior College's Greenville branch campus, and that opens the door to a Hunt County tax vote.\n\nIf you don't know me, I'm Kevin Grant. I'm a real estate agent here in town. On December 8, Greenville's council backed Paris Junior College's plan to make its Greenville center an official branch campus. It also backed letting Hunt County voters decide on a new tax for it.\n\nNow, the order matters. The state board decides on the branch campus, and the Herald-Banner says that could come in January. If it says yes, the Hunt County Commissioners Court can call an election on a maintenance tax.\n\nState law caps this kind of tax at 5 cents per 100 dollars of taxable value. On a home taxed at 300,000 dollars, that's at most 150 dollars a year (3,000 times 5 cents). The college president says the money could only run the Hunt County campus, and that they're looking at adding programs like welding and nursing.\n\nA new county tax changes the math on every house. So the real question is which towns still fit your budget.\n\nSources: The Herald-Banner, Dec. 5 and Dec. 10, 2026. City of Greenville council agenda, Dec. 8, 2026. Texas Education Code Section 130.253.\n\nPhotos: Fkbowen, CC BY-SA 4.0, Michael Barera, CC BY-SA 4.0, Renelibrary, CC BY-SA 4.0, via Wikimedia Commons.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-12-17T19:00:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-12-17",
+    "pick_at_utc": [
+     "2026-12-18T14:00:00",
+     "2026-12-18T19:00:00",
+     "2026-12-19T01:00:00"
+    ]
+   }
+  ],
+  "pick": "day",
+  "keyword": "BUDGET",
+  "trials_ok": true,
+  "main_at_utc": "2026-12-18T14:00:00",
+  "main": {},
+  "added": "2026-12-15"
  }
 ]
