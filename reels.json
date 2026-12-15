@@ -11917,5 +11917,62 @@
   "main_at_utc": "2026-12-21T14:00:00",
   "main": {},
   "added": "2026-12-15"
+ },
+ {
+  "slug": "richardson-missing-middle-quarter-afford",
+  "town": "Richardson",
+  "versions": [
+   {
+    "v": "A",
+    "tag": "reel-richardson-missing-middle-quarter-afford-a",
+    "asset": "richardson-missing-middle-quarter-afford-A.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\nA third of Richardson households can't afford a newly built home there, a consultant told the city council on December 7.\n\nIf you don't know me, I'm Kevin Grant. I'm a real estate agent here in town. On December 7, consultant Paris Rutherford of Catalyst Urban Development told Richardson's council the city is short on lower-priced homes. He said less than a quarter of households can afford its main home types, a detached house or a unit in an apartment tower. About a third can't afford a new home at market price.\n\nThe plan he brought is townhomes, duplexes and courtyard homes on older commercial sites first. He says up to 57% of households could qualify for those. The goal is about 350,000 dollars or less. His timeline has a builder able to start around the end of 2028.\n\nCouncil member Jennifer Justice said that takes about 3,300 a month. She said a new teacher in Richardson couldn't afford it. The council asked for pilot program options, and those come back sometime next year.\n\nIn my head the price is where every move starts. So the real question is which towns still fit your budget.\n\nSources: Community Impact, Dec. 11, 2026. City of Richardson council work session video, Dec. 7, 2026. Richardson Today, Dec. 11, 2026.\n\nPhotos: Frj, CC BY-SA 4.0, Michael Barera, CC BY-SA 4.0, Augusthorsesdroppings10, CC BY-SA 4.0, NathanBeach, public domain, via Wikimedia Commons.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-12-20T20:00:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-12-20",
+    "pick_at_utc": [
+     "2026-12-21T14:00:00",
+     "2026-12-21T19:00:00",
+     "2026-12-22T01:00:00"
+    ]
+   },
+   {
+    "v": "B",
+    "tag": "reel-richardson-missing-middle-quarter-afford-b",
+    "asset": "richardson-missing-middle-quarter-afford-B.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\nRichardson's council heard a plan on December 7 to add more townhomes, duplexes and courtyard homes at lower prices.\n\nIf you don't know me, I'm Kevin Grant. I'm a real estate agent here in town. On December 7, consultant Paris Rutherford of Catalyst Urban Development told Richardson's council the city is short on lower-priced homes. He said less than a quarter of households can afford its main home types, a detached house or a unit in an apartment tower. About a third can't afford a new home at market price.\n\nThe plan he brought is townhomes, duplexes and courtyard homes on older commercial sites first. He says up to 57% of households could qualify for those. The goal is about 350,000 dollars or less. His timeline has a builder able to start around the end of 2028.\n\nCouncil member Jennifer Justice said that takes about 3,300 a month. She said a new teacher in Richardson couldn't afford it. The council asked for pilot program options, and those come back sometime next year.\n\nIn my head the price is where every move starts. So the real question is which towns still fit your budget.\n\nSources: Community Impact, Dec. 11, 2026. City of Richardson council work session video, Dec. 7, 2026. Richardson Today, Dec. 11, 2026.\n\nPhotos: Frj, CC BY-SA 4.0, Michael Barera, CC BY-SA 4.0, Augusthorsesdroppings10, CC BY-SA 4.0, NathanBeach, public domain, via Wikimedia Commons.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-12-20T20:30:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-12-20",
+    "pick_at_utc": [
+     "2026-12-21T14:00:00",
+     "2026-12-21T19:00:00",
+     "2026-12-22T01:00:00"
+    ]
+   },
+   {
+    "v": "C",
+    "tag": "reel-richardson-missing-middle-quarter-afford-c",
+    "asset": "richardson-missing-middle-quarter-afford-C.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\nRichardson has plenty of jobs but not enough lower-priced homes, a consultant told the city council on December 7.\n\nIf you don't know me, I'm Kevin Grant. I'm a real estate agent here in town. On December 7, consultant Paris Rutherford of Catalyst Urban Development told Richardson's council the city is short on lower-priced homes. He said less than a quarter of households can afford its main home types, a detached house or a unit in an apartment tower. About a third can't afford a new home at market price.\n\nThe plan he brought is townhomes, duplexes and courtyard homes on older commercial sites first. He says up to 57% of households could qualify for those. The goal is about 350,000 dollars or less. His timeline has a builder able to start around the end of 2028.\n\nCouncil member Jennifer Justice said that takes about 3,300 a month. She said a new teacher in Richardson couldn't afford it. The council asked for pilot program options, and those come back sometime next year.\n\nIn my head the price is where every move starts. So the real question is which towns still fit your budget.\n\nSources: Community Impact, Dec. 11, 2026. City of Richardson council work session video, Dec. 7, 2026. Richardson Today, Dec. 11, 2026.\n\nPhotos: Frj, CC BY-SA 4.0, Michael Barera, CC BY-SA 4.0, Augusthorsesdroppings10, CC BY-SA 4.0, NathanBeach, public domain, via Wikimedia Commons.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-12-20T21:00:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-12-20",
+    "pick_at_utc": [
+     "2026-12-21T14:00:00",
+     "2026-12-21T19:00:00",
+     "2026-12-22T01:00:00"
+    ]
+   }
+  ],
+  "pick": "day",
+  "keyword": "BUDGET",
+  "trials_ok": true,
+  "main_at_utc": "2026-12-21T14:00:00",
+  "main": {},
+  "added": "2026-12-15"
  }
 ]
