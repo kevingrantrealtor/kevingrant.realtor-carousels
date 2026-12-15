@@ -200,5 +200,9 @@
   "tries": 3,
   "last_error": "Buffer would not make the youtube post: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.",
   "gave_up": "failed 3 times"
+ },
+ "alliance-wistron-nvidia-plant-two-75-million:A": {
+  "tries": 1,
+  "last_error": "Buffer would not make the youtube post: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day."
  }
 }
