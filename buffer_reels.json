@@ -228,7 +228,14 @@
  "carrollton-i35e-709-million-final-lanes:B": {
   "requeued_utc": "2026-12-16T19:38:49",
   "note": "re-queued 12/16 after the YouTube daily-limit fix",
-  "old_error": "Buffer would not make the youtube post: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day."
+  "old_error": "Buffer would not make the youtube post: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.",
+  "tiktok": {
+   "post_id": "6b22eef173b7df8d0897a6fa",
+   "status": "sending",
+   "link": null,
+   "draft": false,
+   "at_utc": "2026-12-16T20:05:17"
+  }
  },
  "alliance-wistron-nvidia-plant-two-75-million:A": {
   "requeued_utc": "2026-12-16T19:38:49",
