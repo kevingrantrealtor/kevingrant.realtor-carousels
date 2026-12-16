@@ -222,5 +222,22 @@
    "at_utc": "2026-12-15T16:47:16"
   },
   "finished": true
+ },
+ "forney-public-safety-156-million-tax-bill:A": {
+  "youtube": {
+   "post_id": "6b229b3bb4ef050d105cb024",
+   "status": "error",
+   "link": null,
+   "draft": false,
+   "at_utc": "2026-12-16T14:07:57"
+  },
+  "tiktok": {
+   "post_id": "6b229b3d8148cfba39ffe870",
+   "status": "sending",
+   "link": null,
+   "draft": false,
+   "at_utc": "2026-12-16T14:08:07"
+  },
+  "finished": true
  }
 }
