@@ -85,9 +85,9 @@
   "finished": true
  },
  "celina-baylor-scott-white-light-farms:C": {
-  "tries": 3,
-  "last_error": "Buffer would not make the youtube post: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.",
-  "gave_up": "failed 3 times"
+  "requeued_utc": "2026-12-16T19:38:49",
+  "note": "re-queued 12/16 after the YouTube daily-limit fix",
+  "old_error": "Buffer would not make the youtube post: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day."
  },
  "dallas-mavericks-downtown-arena-15-0:B": {
   "youtube": {
@@ -124,9 +124,9 @@
   "finished": true
  },
  "flower-mound-costco-approved-5-0:A": {
-  "tries": 3,
-  "last_error": "Buffer would not make the youtube post: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.",
-  "gave_up": "failed 3 times"
+  "requeued_utc": "2026-12-16T19:38:49",
+  "note": "re-queued 12/16 after the YouTube daily-limit fix",
+  "old_error": "Buffer would not make the youtube post: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day."
  },
  "plano-willow-bend-stars-deal-expired:A": {
   "youtube": {
@@ -146,13 +146,6 @@
   "finished": true
  },
  "frisco-fields-west-47-tenants-rivian:B": {
-  "youtube": {
-   "post_id": "6b1eecae57640054289632c2",
-   "status": "error",
-   "link": null,
-   "draft": false,
-   "at_utc": "2026-12-13T19:06:23"
-  },
   "tiktok": {
    "post_id": "6b1eecaf409ff957988a91be",
    "status": "sending",
@@ -160,7 +153,15 @@
    "draft": false,
    "at_utc": "2026-12-13T19:06:34"
   },
-  "finished": true
+  "failed_posts": [
+   {
+    "service": "youtube",
+    "post_id": "6b1eecae57640054289632c2",
+    "at_utc": "2026-12-13T19:06:23"
+   }
+  ],
+  "requeued_utc": "2026-12-16T19:38:49",
+  "note": "re-queued 12/16 after the YouTube daily-limit fix"
  },
  "royse-city-heb-anderson-crossing-january-4:B": {
   "youtube": {
@@ -197,14 +198,14 @@
   "finished": true
  },
  "carrollton-i35e-709-million-final-lanes:B": {
-  "tries": 3,
-  "last_error": "Buffer would not make the youtube post: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.",
-  "gave_up": "failed 3 times"
+  "requeued_utc": "2026-12-16T19:38:49",
+  "note": "re-queued 12/16 after the YouTube daily-limit fix",
+  "old_error": "Buffer would not make the youtube post: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day."
  },
  "alliance-wistron-nvidia-plant-two-75-million:A": {
-  "tries": 3,
-  "last_error": "Buffer would not make the youtube post: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.",
-  "gave_up": "failed 3 times"
+  "requeued_utc": "2026-12-16T19:38:49",
+  "note": "re-queued 12/16 after the YouTube daily-limit fix",
+  "old_error": "Buffer would not make the youtube post: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day."
  },
  "celina-ten-mile-creek-pid-5325-a-year:B": {
   "youtube": {
@@ -224,13 +225,6 @@
   "finished": true
  },
  "forney-public-safety-156-million-tax-bill:A": {
-  "youtube": {
-   "post_id": "6b229b3bb4ef050d105cb024",
-   "status": "error",
-   "link": null,
-   "draft": false,
-   "at_utc": "2026-12-16T14:07:57"
-  },
   "tiktok": {
    "post_id": "6b229b3d8148cfba39ffe870",
    "status": "sending",
@@ -238,6 +232,14 @@
    "draft": false,
    "at_utc": "2026-12-16T14:08:07"
   },
-  "finished": true
+  "failed_posts": [
+   {
+    "service": "youtube",
+    "post_id": "6b229b3bb4ef050d105cb024",
+    "at_utc": "2026-12-16T14:07:57"
+   }
+  ],
+  "requeued_utc": "2026-12-16T19:38:49",
+  "note": "re-queued 12/16 after the YouTube daily-limit fix"
  }
 }

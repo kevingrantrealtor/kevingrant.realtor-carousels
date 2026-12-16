@@ -28,6 +28,14 @@ Test run:  python3 buffer_reels.py --test
   for them. Writes nothing to buffer_reels.json.
 
 Needs BUFFER_API_KEY and FB_PAGE_TOKEN (repository secrets).
+
+Daily limits (changed 12/16/26): YouTube lets this channel post only 2 a day.
+When Buffer refuses a post for a daily limit, that service WAITS until the
+next day (Chicago time) instead of using up a try, and every other reel's post
+to that service waits too, so nothing gives up because of the limit. Each
+service is tracked on its own, so a YouTube problem never holds back TikTok.
+Each run also asks Buffer which of our posts ended in error after Buffer
+accepted them; those are sent again (after the wait, if it was the limit).
 """
 import base64
 import json
@@ -37,6 +45,8 @@ import sys
 import time
 import urllib.error
 import urllib.parse
+from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 import urllib.request
 
 GRAPH = "https://graph.facebook.com/v25.0"
@@ -56,6 +66,11 @@ LATE_HOURS = 24
 TRIES = 3
 SERVICES = ("tiktok", "youtube")
 YOUTUBE_CATEGORY = "22"              # People & Blogs
+try:  # Buffer counts daily limits by the channel's local day
+    LOCAL_TZ = ZoneInfo("America/Chicago")
+except Exception:  # no time zone data on this machine: plain Central Standard Time
+    LOCAL_TZ = timezone(timedelta(hours=-6))
+LIMIT_WORDS = re.compile(r"daily posting limit|maximum number of posts|posts .*allows in a day", re.I)
 
 FIRST_LINE = {
     "tiktok": "The towns and homes that fit your budget are at the link in my bio 👇",
@@ -162,11 +177,23 @@ def create_post(channel, service, text, asset, title, draft):
                                         "privacy": "public", "madeForKids": False,
                                         "type": "short"}}
     out = gql("mutation($p: CreatePostInput!) { createPost(input: $p) { "
-              "... on PostActionSuccess { post { id status externalLink } } "
+              "... on PostActionSuccess { post { id status externalLink error { message } } } "
               "... on MutationError { message } } }", {"p": post})["createPost"]
     if "post" not in out:
         raise RuntimeError(f"Buffer would not make the {service} post: {out.get('message')}")
-    return out["post"]
+    p = out["post"]
+    if p.get("status") == "error":
+        # Buffer took the post but the network refused it right away (this is
+        # how YouTube's daily limit showed up on 12/13 and 12/16).
+        msg = (p.get("error") or {}).get("message") or "no reason given"
+        raise PostFailed(f"Buffer made the {service} post but it failed: {msg}", p["id"])
+    return p
+
+
+class PostFailed(RuntimeError):
+    def __init__(self, msg, post_id):
+        super().__init__(msg)
+        self.post_id = post_id
 
 
 # ---------- captions ----------
@@ -203,9 +230,37 @@ def winners(reels):
                 yield s, v
 
 
-def due(reels, done, cut):
+def tomorrow_local_utc():
+    """The next midnight in Chicago, as a UTC timestamp string."""
+    local = datetime.now(LOCAL_TZ)
+    nxt = (local + timedelta(days=1)).replace(hour=0, minute=5, second=0, microsecond=0)
+    return nxt.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S")
+
+
+def tries_of(rec, service):
+    t = rec.get("tries")
+    return t.get(service, 0) if isinstance(t, dict) else 0
+
+
+def blocked(done, t):
+    """{service: wait-until} for every service that is waiting out a daily limit."""
+    out = {}
+    for rec in done.values():
+        for service, until in (rec.get("wait_until") or {}).items():
+            if until > t:
+                out[service] = max(out.get(service, ""), until)
+    return out
+
+
+def needs(rec, service):
+    return not rec.get(service) and service not in (rec.get("gave_up_on") or {})
+
+
+def due(reels, done, cut, t):
+    """Reels with at least one service that can be sent right now, oldest first."""
+    wait = blocked(done, t)
     out = []
-    for s, v in winners(reels):
+    for s, v in sorted(winners(reels), key=lambda sv: sv[1].get("main_posted_at_utc") or ""):
         at = v.get("main_posted_at_utc") or ""
         key = f"{s['slug']}:{v['v']}"
         if at < BUFFER_FROM:
@@ -216,27 +271,64 @@ def due(reels, done, cut):
         if at < cut and not rec:
             done[key] = {"gave_up": "more than a day late, not sent to Buffer"}
             continue
-        out.append((key, v))
+        ready = [sv for sv in SERVICES if needs(rec, sv) and sv not in wait]
+        if ready:
+            out.append((key, v, ready))
     return out
 
 
-def send(key, v, org, chans, rec, draft):
-    """Post one reel to every channel it has not reached yet."""
+def finish_if_done(rec, chans):
+    if all(rec.get(sv) or sv in (rec.get("gave_up_on") or {}) for sv in chans):
+        rec["finished"] = True
+        rec.pop("wait_until", None)
+
+
+def send(key, v, org, chans, rec, draft, only=None):
+    """Post one reel to each channel it has not reached yet. Each service on its
+    own: one failing never stops the other. Returns the errors, if any."""
     media = ig_media(v["main_media_id"])
     if not media.get("media_url"):
         raise RuntimeError(f"Instagram would not give the video link: {json.dumps(media)[:300]}")
     caption = media.get("caption") or v.get("caption", "")
-    asset = None
+    asset, errors = None, []
     for service, channel in chans.items():
-        if rec.get(service):
+        if rec.get(service) or (only is not None and service not in only):
             continue
-        if asset is None:
-            asset = upload(download(media["media_url"]), org, key.replace(":", "-") + ".mp4")
-        p = create_post(channel, service, caption_for(service, caption), asset,
-                        youtube_title(caption), draft)
+        try:
+            if asset is None:
+                asset = upload(download(media["media_url"]), org, key.replace(":", "-") + ".mp4")
+            p = create_post(channel, service, caption_for(service, caption), asset,
+                            youtube_title(caption), draft)
+        except Exception as e:
+            if isinstance(e, PostFailed):
+                rec.setdefault("failed_posts", []).append({"service": service, "post_id": e.post_id,
+                                                           "at_utc": now()})
+            errors.append((service, e))
+            continue
         rec[service] = {"post_id": p["id"], "status": p.get("status"),
                         "link": p.get("externalLink"), "draft": draft, "at_utc": now()}
+        (rec.get("wait_until") or {}).pop(service, None)
         print(f"{key}: {service} {'draft made' if draft else 'sent'} in Buffer ({p.get('status')})")
+    return errors
+
+
+def record_error(key, rec, service, e):
+    msg = str(e)[:400]
+    rec.setdefault("last_error", {})
+    if not isinstance(rec["last_error"], dict):
+        rec["last_error"] = {}
+    rec["last_error"][service] = msg
+    if LIMIT_WORDS.search(msg):
+        until = tomorrow_local_utc()
+        rec.setdefault("wait_until", {})[service] = until
+        print(f"{key}: {service} is at its daily limit, waiting until {until} UTC (no try used)")
+        return
+    tries = rec.get("tries") if isinstance(rec.get("tries"), dict) else {}
+    tries[service] = tries.get(service, 0) + 1
+    rec["tries"] = tries
+    print(f"{key}: {service} FAILED ({tries[service]} of {TRIES}). {msg}")
+    if tries[service] >= TRIES:
+        rec.setdefault("gave_up_on", {})[service] = "failed 3 times"
 
 
 def main():
@@ -259,30 +351,35 @@ def main():
         for s, v in newest:
             key = f"{s['slug']}:{v['v']}"
             print(f"TEST: making Buffer drafts for {key} (nothing goes public, nothing is recorded)")
-            send(key, v, org, chans, {}, draft=True)
+            for service, e in send(key, v, org, chans, {}, draft=True):
+                print(f"TEST: {service} failed: {e}")
         return
 
     done = json.load(open(DONE, encoding="utf8")) if os.path.exists(DONE) else {}
     before = json.dumps(done, sort_keys=True)
+    t = now()
     cut = time.strftime("%Y-%m-%dT%H:%M:%S", time.gmtime(time.time() - LATE_HOURS * 3600))
 
-    todo = due(reels, done, cut)
+    todo = due(reels, done, cut, t)
     if not todo:
-        print("buffer: nothing due")
+        wait = blocked(done, t)
+        print("buffer: nothing due" + (f" (waiting on daily limits: {wait})" if wait else ""))
     else:
-        key, v = todo[0]  # one per run, like Facebook
+        key, v, ready = todo[0]  # one reel per run, like Facebook
         rec = done.setdefault(key, {})
         try:
             org, chans = org_and_channels()
-            send(key, v, org, chans, rec, draft=(MODE == "draft"))
-            if all(rec.get(s) for s in chans):
-                rec["finished"] = True
         except Exception as e:
-            rec["tries"] = rec.get("tries", 0) + 1
-            rec["last_error"] = str(e)[:400]
-            print(f"{key}: Buffer FAILED ({rec['tries']} of {TRIES}). {e}")
-            if rec["tries"] >= TRIES:
-                rec["gave_up"] = "failed 3 times"
+            print(f"buffer: could not reach Buffer: {e}")
+            chans = None
+        if chans is not None:
+            try:
+                errors = send(key, v, org, chans, rec, draft=(MODE == "draft"), only=ready)
+            except Exception as e:  # Instagram would not give the video
+                errors = [(sv, e) for sv in ready]
+            for service, e in errors:
+                record_error(key, rec, service, e)
+            finish_if_done(rec, chans)
 
     if json.dumps(done, sort_keys=True) != before:
         json.dump(done, open(DONE, "w", encoding="utf8"), indent=1, ensure_ascii=False)
