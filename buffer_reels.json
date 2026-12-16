@@ -240,7 +240,14 @@
  "alliance-wistron-nvidia-plant-two-75-million:A": {
   "requeued_utc": "2026-12-16T19:38:49",
   "note": "re-queued 12/16 after the YouTube daily-limit fix",
-  "old_error": "Buffer would not make the youtube post: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day."
+  "old_error": "Buffer would not make the youtube post: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.",
+  "tiktok": {
+   "post_id": "6b22f23737b0bb60c26b0f58",
+   "status": "sending",
+   "link": null,
+   "draft": false,
+   "at_utc": "2026-12-16T20:19:13"
+  }
  },
  "celina-ten-mile-creek-pid-5325-a-year:B": {
   "youtube": {
