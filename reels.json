@@ -11183,7 +11183,14 @@
     },
     "judged": true,
     "result": "not picked for the main feed",
-    "file_deleted": true
+    "file_deleted": true,
+    "day1": {
+     "comments": 0,
+     "likes": 0,
+     "views": 136,
+     "kw": 0,
+     "age_h": 25.5
+    }
    },
    {
     "v": "C",
@@ -11209,7 +11216,14 @@
     },
     "judged": true,
     "result": "not picked for the main feed",
-    "file_deleted": true
+    "file_deleted": true,
+    "day1": {
+     "comments": 0,
+     "likes": 0,
+     "views": 117,
+     "kw": 0,
+     "age_h": 24.5
+    }
    }
   ],
   "pick": "day",
@@ -11500,7 +11514,10 @@
      "2026-12-17T14:00:00",
      "2026-12-17T19:00:00",
      "2026-12-18T01:00:00"
-    ]
+    ],
+    "media_id": "18128359864911115",
+    "posted_at_utc": "2026-12-16T19:35:01",
+    "landed_as_trial": true
    },
    {
     "v": "C",
@@ -11515,7 +11532,10 @@
      "2026-12-17T14:00:00",
      "2026-12-17T19:00:00",
      "2026-12-18T01:00:00"
-    ]
+    ],
+    "media_id": "18223070503361854",
+    "posted_at_utc": "2026-12-16T19:35:42",
+    "landed_as_trial": true
    }
   ],
   "pick": "day",
