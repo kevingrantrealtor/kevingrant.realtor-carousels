@@ -87,7 +87,22 @@
  "celina-baylor-scott-white-light-farms:C": {
   "requeued_utc": "2026-12-16T19:38:49",
   "note": "re-queued 12/16 after the YouTube daily-limit fix",
-  "old_error": "Buffer would not make the youtube post: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day."
+  "old_error": "Buffer would not make the youtube post: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.",
+  "youtube": {
+   "post_id": "6b22eb285ee1b74468d4c1d0",
+   "status": "sent",
+   "link": "https://www.youtube.com/watch?v=8VrfZoH0RDU",
+   "draft": false,
+   "at_utc": "2026-12-16T19:48:58"
+  },
+  "tiktok": {
+   "post_id": "6b22eb2a73b7df8d08964942",
+   "status": "sending",
+   "link": null,
+   "draft": false,
+   "at_utc": "2026-12-16T19:49:08"
+  },
+  "finished": true
  },
  "dallas-mavericks-downtown-arena-15-0:B": {
   "youtube": {
