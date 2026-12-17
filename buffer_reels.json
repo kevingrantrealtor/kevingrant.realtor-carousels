@@ -290,5 +290,14 @@
   ],
   "requeued_utc": "2026-12-16T19:38:49",
   "note": "re-queued 12/16 after the YouTube daily-limit fix"
+ },
+ "garland-rental-permit-fee-back-to-65:A": {
+  "tiktok": {
+   "post_id": "6b24104efc37fece82a1483d",
+   "status": "sending",
+   "link": null,
+   "draft": false,
+   "at_utc": "2026-12-17T16:39:52"
+  }
  }
 }
