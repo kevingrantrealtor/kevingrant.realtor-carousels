@@ -36,6 +36,14 @@ to that service waits too, so nothing gives up because of the limit. Each
 service is tracked on its own, so a YouTube problem never holds back TikTok.
 Each run also asks Buffer which of our posts ended in error after Buffer
 accepted them; those are sent again (after the wait, if it was the limit).
+
+One YouTube post a day (Kevin's call, 12/17/26): the main feed gets up to 3
+winners a day but YouTube takes only 2, so the YouTube queue kept growing.
+Now YouTube gets ONE winner per Chicago day (the day of its main-feed slot):
+the one with the best trial score (comments, then likes, then views). The pick
+is made once every winner slotted for that day is on the main feed (or the day
+is over). A day that already has a YouTube post keeps it and gets no more. The
+other winners skip YouTube (marked in gave_up_on) and still go to TikTok.
 """
 import base64
 import json
@@ -256,9 +264,64 @@ def needs(rec, service):
     return not rec.get(service) and service not in (rec.get("gave_up_on") or {})
 
 
+def local_day(utc):
+    """The Chicago date of a UTC timestamp string."""
+    at = datetime.strptime(utc[:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=timezone.utc)
+    return at.astimezone(LOCAL_TZ).strftime("%Y-%m-%d")
+
+
+def score_of(v):
+    s = v.get("score") if isinstance(v.get("score"), dict) else {}
+    return (s.get("comments") or 0, s.get("likes") or 0, s.get("views") or 0)
+
+
+def youtube_days(reels, done, t):
+    """{reel key: (day, pick)} for every main-feed winner since BUFFER_FROM.
+    pick is the key that gets the day's one YouTube post, or None while the
+    day is still open (a winner slotted that day has not posted yet)."""
+    days = {}
+    for s in reels:
+        if s.get("cancelled"):
+            continue
+        for v in s.get("versions", []):
+            slot = v.get("main_at_utc") or v.get("main_posted_at_utc")
+            if not v.get("picked") and not v.get("main_media_id"):
+                continue
+            if not slot or v.get("trial_missed") or slot < BUFFER_FROM:
+                continue
+            days.setdefault(local_day(slot), []).append((f"{s['slug']}:{v['v']}", v))
+    today = local_day(t)
+    out = {}
+    for day, group in days.items():
+        sent = [k for k, _ in group if (done.get(k) or {}).get("youtube")]
+        if sent:
+            pick = sent[0]
+        elif day < today or all(v.get("main_media_id") for _, v in group):
+            posted = [(k, v) for k, v in group if v.get("main_media_id")]
+            pick = max(posted, key=lambda kv: score_of(kv[1]))[0] if posted else None
+        else:
+            pick = None
+        for k, _ in group:
+            out[k] = (day, pick)
+    return out
+
+
+def skip_youtube(key, rec, day, pick):
+    """Mark a winner as not going to YouTube because another reel is that day's pick."""
+    rec.setdefault("gave_up_on", {})["youtube"] = f"YouTube gets one reel a day; {pick} is the pick for {day}"
+    if isinstance(rec.get("last_error"), dict):
+        rec["last_error"].pop("youtube", None)
+    if isinstance(rec.get("wait_until"), dict):
+        rec["wait_until"].pop("youtube", None)
+        if not rec["wait_until"]:
+            rec.pop("wait_until")
+    print(f"{key}: skipping YouTube, {pick} is the one YouTube reel for {day}")
+
+
 def due(reels, done, cut, t):
     """Reels with at least one service that can be sent right now, oldest first."""
     wait = blocked(done, t)
+    yt = youtube_days(reels, done, t)
     out = []
     for s, v in sorted(winners(reels), key=lambda sv: sv[1].get("main_posted_at_utc") or ""):
         at = v.get("main_posted_at_utc") or ""
@@ -271,7 +334,19 @@ def due(reels, done, cut, t):
         if at < cut and not rec:
             done[key] = {"gave_up": "more than a day late, not sent to Buffer"}
             continue
-        ready = [sv for sv in SERVICES if needs(rec, sv) and sv not in wait]
+        hold_youtube = False
+        if needs(rec, "youtube"):
+            day, pick = yt.get(key, (None, None))
+            if pick is None:
+                hold_youtube = True  # that day's pick is not made yet
+            elif pick != key:
+                rec = done.setdefault(key, rec)
+                skip_youtube(key, rec, day, pick)
+                if all(rec.get(sv) or sv in rec["gave_up_on"] for sv in SERVICES):
+                    rec["finished"] = True
+                    continue
+        ready = [sv for sv in SERVICES if needs(rec, sv) and sv not in wait
+                 and not (sv == "youtube" and hold_youtube)]
         if ready:
             out.append((key, v, ready))
     return out
