@@ -149,19 +149,18 @@
    "draft": false,
    "at_utc": "2026-12-16T19:49:51"
   },
-  "last_error": {
-   "youtube": "Buffer made the youtube post but it failed: The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
-  },
-  "wait_until": {
-   "youtube": "2026-12-18T06:05:00"
-  },
+  "last_error": {},
   "failed_posts": [
    {
     "service": "youtube",
     "post_id": "6b237ed7df101201b0da18a0",
     "at_utc": "2026-12-17T06:19:04"
    }
-  ]
+  ],
+  "gave_up_on": {
+   "youtube": "YouTube gets one reel a day; dallas-mavericks-downtown-arena-15-0:B is the pick for 2026-12-12"
+  },
+  "finished": true
  },
  "plano-willow-bend-stars-deal-expired:A": {
   "youtube": {
@@ -196,7 +195,11 @@
    }
   ],
   "requeued_utc": "2026-12-16T19:38:49",
-  "note": "re-queued 12/16 after the YouTube daily-limit fix"
+  "note": "re-queued 12/16 after the YouTube daily-limit fix",
+  "gave_up_on": {
+   "youtube": "YouTube gets one reel a day; plano-willow-bend-stars-deal-expired:A is the pick for 2026-12-13"
+  },
+  "finished": true
  },
  "royse-city-heb-anderson-crossing-january-4:B": {
   "youtube": {
@@ -242,7 +245,11 @@
    "link": null,
    "draft": false,
    "at_utc": "2026-12-16T20:05:17"
-  }
+  },
+  "gave_up_on": {
+   "youtube": "YouTube gets one reel a day; sanger-i35-138-million-rector-to-fm455:B is the pick for 2026-12-14"
+  },
+  "finished": true
  },
  "alliance-wistron-nvidia-plant-two-75-million:A": {
   "requeued_utc": "2026-12-16T19:38:49",
@@ -254,7 +261,11 @@
    "link": null,
    "draft": false,
    "at_utc": "2026-12-16T20:19:13"
-  }
+  },
+  "gave_up_on": {
+   "youtube": "YouTube gets one reel a day; sanger-i35-138-million-rector-to-fm455:B is the pick for 2026-12-14"
+  },
+  "finished": true
  },
  "celina-ten-mile-creek-pid-5325-a-year:B": {
   "youtube": {
