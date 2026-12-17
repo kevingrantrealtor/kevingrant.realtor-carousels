@@ -11637,7 +11637,14 @@
     },
     "judged": true,
     "result": "not picked for the main feed",
-    "file_deleted": true
+    "file_deleted": true,
+    "day1": {
+     "comments": 0,
+     "likes": 1,
+     "views": 390,
+     "kw": 0,
+     "age_h": 24.2
+    }
    },
    {
     "v": "C",
@@ -11663,7 +11670,14 @@
     },
     "judged": true,
     "result": "not picked for the main feed",
-    "file_deleted": true
+    "file_deleted": true,
+    "day1": {
+     "comments": 0,
+     "likes": 0,
+     "views": 149,
+     "kw": 0,
+     "age_h": 24.2
+    }
    }
   ],
   "pick": "day",
