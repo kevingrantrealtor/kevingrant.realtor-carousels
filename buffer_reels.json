@@ -150,11 +150,18 @@
    "at_utc": "2026-12-16T19:49:51"
   },
   "last_error": {
-   "youtube": "Buffer would not make the youtube post: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day."
+   "youtube": "Buffer made the youtube post but it failed: The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
   },
   "wait_until": {
-   "youtube": "2026-12-17T06:05:00"
-  }
+   "youtube": "2026-12-18T06:05:00"
+  },
+  "failed_posts": [
+   {
+    "service": "youtube",
+    "post_id": "6b237ed7df101201b0da18a0",
+    "at_utc": "2026-12-17T06:19:04"
+   }
+  ]
  },
  "plano-willow-bend-stars-deal-expired:A": {
   "youtube": {
