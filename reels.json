@@ -11599,7 +11599,14 @@
     "main_media_id": "17919274779557224",
     "main_posted_at_utc": "2026-12-17T16:38:48",
     "result": "posted to the main feed",
-    "file_deleted": true
+    "file_deleted": true,
+    "day1": {
+     "comments": 0,
+     "likes": 6,
+     "views": 1232,
+     "kw": 0,
+     "age_h": 24.2
+    }
    },
    {
     "v": "B",
