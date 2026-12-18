@@ -11987,7 +11987,12 @@
     },
     "picked": true,
     "main_at_utc": "2026-12-18T19:00:00",
-    "judged": true
+    "judged": true,
+    "main_done": true,
+    "main_media_id": "18109884911639884",
+    "main_posted_at_utc": "2026-12-18T19:05:29",
+    "result": "posted to the main feed",
+    "file_deleted": true
    }
   ],
   "pick": "day",
@@ -12116,7 +12121,10 @@
      "2026-12-19T14:00:00",
      "2026-12-19T19:00:00",
      "2026-12-20T01:00:00"
-    ]
+    ],
+    "media_id": "18138073801747189",
+    "posted_at_utc": "2026-12-18T19:04:48",
+    "landed_as_trial": true
    }
   ],
   "pick": "day",
