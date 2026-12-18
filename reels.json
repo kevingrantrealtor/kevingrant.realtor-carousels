@@ -12208,7 +12208,9 @@
      "2026-12-19T14:00:00",
      "2026-12-19T19:00:00",
      "2026-12-20T01:00:00"
-    ]
+    ],
+    "tries": 1,
+    "last_error": "publishing failed: An unexpected error has occurred. Please retry your request later."
    }
   ],
   "pick": "day",
