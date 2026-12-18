@@ -11707,7 +11707,20 @@
     ],
     "media_id": "17981468931156966",
     "posted_at_utc": "2026-12-17T16:35:10",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "score": {
+     "comments": 1,
+     "likes": 2,
+     "views": 526
+    },
+    "picked": true,
+    "main_at_utc": "2026-12-18T14:00:00",
+    "judged": true,
+    "main_done": true,
+    "main_media_id": "18104840708428788",
+    "main_posted_at_utc": "2026-12-18T15:42:20",
+    "result": "posted to the main feed",
+    "file_deleted": true
    },
    {
     "v": "B",
@@ -11725,7 +11738,15 @@
     ],
     "media_id": "18142506904629617",
     "posted_at_utc": "2026-12-17T16:36:14",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "score": {
+     "comments": 0,
+     "likes": 0,
+     "views": 392
+    },
+    "judged": true,
+    "result": "not picked for the main feed",
+    "file_deleted": true
    },
    {
     "v": "C",
@@ -11743,7 +11764,15 @@
     ],
     "media_id": "18093921797285788",
     "posted_at_utc": "2026-12-17T16:37:07",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "score": {
+     "comments": 0,
+     "likes": 3,
+     "views": 177
+    },
+    "judged": true,
+    "result": "not picked for the main feed",
+    "file_deleted": true
    }
   ],
   "pick": "day",
@@ -11773,7 +11802,15 @@
     ],
     "media_id": "17966596850997063",
     "posted_at_utc": "2026-12-17T17:01:07",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "score": {
+     "comments": 0,
+     "likes": 0,
+     "views": 121
+    },
+    "judged": true,
+    "result": "not picked for the main feed",
+    "file_deleted": true
    },
    {
     "v": "B",
@@ -11791,7 +11828,15 @@
     ],
     "media_id": "18205192231384632",
     "posted_at_utc": "2026-12-17T18:20:25",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "score": {
+     "comments": 0,
+     "likes": 0,
+     "views": 115
+    },
+    "judged": true,
+    "result": "not picked for the main feed",
+    "file_deleted": true
    },
    {
     "v": "C",
@@ -11809,7 +11854,15 @@
     ],
     "media_id": "18098385623283690",
     "posted_at_utc": "2026-12-17T19:04:57",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "score": {
+     "comments": 0,
+     "likes": 0,
+     "views": 106
+    },
+    "judged": true,
+    "result": "not picked for the main feed",
+    "file_deleted": true
    }
   ],
   "pick": "day",
@@ -11839,7 +11892,15 @@
     ],
     "media_id": "18245819119319208",
     "posted_at_utc": "2026-12-17T20:04:57",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "score": {
+     "comments": 0,
+     "likes": 0,
+     "views": 122
+    },
+    "judged": true,
+    "result": "not picked for the main feed",
+    "file_deleted": true
    },
    {
     "v": "B",
@@ -11857,7 +11918,15 @@
     ],
     "media_id": "18114155666266744",
     "posted_at_utc": "2026-12-17T20:34:37",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "score": {
+     "comments": 0,
+     "likes": 0,
+     "views": 142
+    },
+    "judged": true,
+    "result": "not picked for the main feed",
+    "file_deleted": true
    },
    {
     "v": "C",
@@ -11875,7 +11944,15 @@
     ],
     "media_id": "18118086485146619",
     "posted_at_utc": "2026-12-17T21:05:10",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "score": {
+     "comments": 0,
+     "likes": 1,
+     "views": 171
+    },
+    "picked": true,
+    "main_at_utc": "2026-12-18T19:00:00",
+    "judged": true
    }
   ],
   "pick": "day",
@@ -11902,7 +11979,10 @@
      "2026-12-19T14:00:00",
      "2026-12-19T19:00:00",
      "2026-12-20T01:00:00"
-    ]
+    ],
+    "media_id": "18121878443031567",
+    "posted_at_utc": "2026-12-18T15:40:16",
+    "landed_as_trial": true
    },
    {
     "v": "B",
@@ -11917,7 +11997,10 @@
      "2026-12-19T14:00:00",
      "2026-12-19T19:00:00",
      "2026-12-20T01:00:00"
-    ]
+    ],
+    "media_id": "18365894119218407",
+    "posted_at_utc": "2026-12-18T15:41:10",
+    "landed_as_trial": true
    },
    {
     "v": "C",
