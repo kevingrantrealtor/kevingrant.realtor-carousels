@@ -11942,7 +11942,14 @@
     },
     "judged": true,
     "result": "not picked for the main feed",
-    "file_deleted": true
+    "file_deleted": true,
+    "day1": {
+     "comments": 0,
+     "likes": 0,
+     "views": 122,
+     "kw": 0,
+     "age_h": 24.2
+    }
    },
    {
     "v": "B",
@@ -12158,7 +12165,10 @@
      "2026-12-19T14:00:00",
      "2026-12-19T19:00:00",
      "2026-12-20T01:00:00"
-    ]
+    ],
+    "media_id": "18122486590811694",
+    "posted_at_utc": "2026-12-18T20:20:07",
+    "landed_as_trial": true
    },
    {
     "v": "B",
