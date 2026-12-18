@@ -12013,7 +12013,14 @@
     "main_media_id": "18109884911639884",
     "main_posted_at_utc": "2026-12-18T19:05:29",
     "result": "posted to the main feed",
-    "file_deleted": true
+    "file_deleted": true,
+    "day1": {
+     "comments": 0,
+     "likes": 1,
+     "views": 173,
+     "kw": 0,
+     "age_h": 24.2
+    }
    }
   ],
   "pick": "day",
@@ -12209,8 +12216,8 @@
      "2026-12-19T19:00:00",
      "2026-12-20T01:00:00"
     ],
-    "tries": 1,
-    "last_error": "publishing failed: An unexpected error has occurred. Please retry your request later."
+    "tries": 2,
+    "last_error": "publishing failed: User is performing too many actions"
    }
   ],
   "pick": "day",
