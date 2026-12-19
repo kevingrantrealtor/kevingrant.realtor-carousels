@@ -321,16 +321,21 @@
   "last_error": {
    "youtube": "Buffer made the youtube post but it failed: The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
   },
-  "wait_until": {
-   "youtube": "2026-12-19T06:05:00"
-  },
   "failed_posts": [
    {
     "service": "youtube",
     "post_id": "6b2506cdd38ef6b539313269",
     "at_utc": "2026-12-18T10:11:27"
    }
-  ]
+  ],
+  "youtube": {
+   "post_id": "6b262b38d0c4ec9f2a41d067",
+   "status": "sent",
+   "link": "https://www.youtube.com/watch?v=NJm9IqCCkU0",
+   "draft": false,
+   "at_utc": "2026-12-19T06:59:06"
+  },
+  "finished": true
  },
  "bedford-trash-recycling-33-percent-jan-1:B": {
   "tiktok": {
