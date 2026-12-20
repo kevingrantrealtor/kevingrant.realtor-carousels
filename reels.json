@@ -12376,7 +12376,20 @@
     ],
     "media_id": "18024805760968616",
     "posted_at_utc": "2026-12-19T17:41:09",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "score": {
+     "comments": 4,
+     "likes": 28,
+     "views": 1211
+    },
+    "picked": true,
+    "main_at_utc": "2026-12-20T14:00:00",
+    "judged": true,
+    "main_done": true,
+    "main_media_id": "18136421053832154",
+    "main_posted_at_utc": "2026-12-20T14:55:56",
+    "result": "posted to the main feed",
+    "file_deleted": true
    },
    {
     "v": "B",
@@ -12394,7 +12407,15 @@
     ],
     "media_id": "18110017556379205",
     "posted_at_utc": "2026-12-19T17:41:53",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "score": {
+     "comments": 0,
+     "likes": 3,
+     "views": 268
+    },
+    "judged": true,
+    "result": "not picked for the main feed",
+    "file_deleted": true
    },
    {
     "v": "C",
@@ -12412,7 +12433,15 @@
     ],
     "media_id": "17896119741456443",
     "posted_at_utc": "2026-12-19T17:42:47",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "score": {
+     "comments": 0,
+     "likes": 0,
+     "views": 211
+    },
+    "judged": true,
+    "result": "not picked for the main feed",
+    "file_deleted": true
    }
   ],
   "pick": "day",
@@ -12442,7 +12471,10 @@
     ],
     "tries": 3,
     "last_error": "publishing failed: User is performing too many actions",
-    "failed": true
+    "failed": true,
+    "judged": true,
+    "result": "never went out",
+    "file_deleted": true
    },
    {
     "v": "B",
@@ -12460,7 +12492,10 @@
     ],
     "tries": 3,
     "last_error": "publishing failed: User is performing too many actions",
-    "failed": true
+    "failed": true,
+    "judged": true,
+    "result": "never went out",
+    "file_deleted": true
    },
    {
     "v": "C",
@@ -12478,7 +12513,10 @@
     ],
     "tries": 3,
     "last_error": "publishing failed: User is performing too many actions",
-    "failed": true
+    "failed": true,
+    "judged": true,
+    "result": "never went out",
+    "file_deleted": true
    }
   ],
   "pick": "day",
@@ -12505,7 +12543,10 @@
      "2026-12-21T14:00:00",
      "2026-12-21T19:00:00",
      "2026-12-22T01:00:00"
-    ]
+    ],
+    "media_id": "18665076754026698",
+    "posted_at_utc": "2026-12-20T14:54:39",
+    "landed_as_trial": true
    },
    {
     "v": "B",
@@ -12795,7 +12836,10 @@
     ],
     "tries": 3,
     "last_error": "publishing failed: User is performing too many actions",
-    "failed": true
+    "failed": true,
+    "judged": true,
+    "result": "never went out",
+    "file_deleted": true
    },
    {
     "v": "B",
@@ -12813,7 +12857,10 @@
     ],
     "tries": 3,
     "last_error": "publishing failed: User is performing too many actions",
-    "failed": true
+    "failed": true,
+    "judged": true,
+    "result": "never went out",
+    "file_deleted": true
    },
    {
     "v": "C",
@@ -12833,7 +12880,15 @@
     "last_error": "publishing failed: User is performing too many actions",
     "media_id": "18033205412863644",
     "posted_at_utc": "2026-12-20T08:46:58",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "score": {
+     "comments": 0,
+     "likes": 1,
+     "views": 157
+    },
+    "picked": true,
+    "main_at_utc": "2026-12-20T19:00:00",
+    "judged": true
    }
   ],
   "pick": "day",
