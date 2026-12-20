@@ -12583,7 +12583,7 @@
      "2026-12-21T19:00:00",
      "2026-12-22T01:00:00"
     ],
-    "tries": 1,
+    "tries": 2,
     "last_error": "publishing failed: An unexpected error has occurred. Please retry your request later."
    },
    {
@@ -12600,7 +12600,7 @@
      "2026-12-21T19:00:00",
      "2026-12-22T01:00:00"
     ],
-    "tries": 1,
+    "tries": 2,
     "last_error": "publishing failed: User is performing too many actions"
    }
   ],
@@ -12629,7 +12629,7 @@
      "2026-12-21T19:00:00",
      "2026-12-22T01:00:00"
     ],
-    "tries": 1,
+    "tries": 2,
     "last_error": "publishing failed: User is performing too many actions"
    },
    {
@@ -12646,7 +12646,7 @@
      "2026-12-21T19:00:00",
      "2026-12-22T01:00:00"
     ],
-    "tries": 1,
+    "tries": 2,
     "last_error": "publishing failed: User is performing too many actions"
    },
    {
@@ -12663,7 +12663,7 @@
      "2026-12-21T19:00:00",
      "2026-12-22T01:00:00"
     ],
-    "tries": 1,
+    "tries": 2,
     "last_error": "publishing failed: User is performing too many actions"
    }
   ],
@@ -12691,7 +12691,9 @@
      "2026-12-21T14:00:00",
      "2026-12-21T19:00:00",
      "2026-12-22T01:00:00"
-    ]
+    ],
+    "tries": 1,
+    "last_error": "publishing failed: User is performing too many actions"
    },
    {
     "v": "B",
@@ -12706,7 +12708,9 @@
      "2026-12-21T14:00:00",
      "2026-12-21T19:00:00",
      "2026-12-22T01:00:00"
-    ]
+    ],
+    "tries": 1,
+    "last_error": "publishing failed: User is performing too many actions"
    },
    {
     "v": "C",
@@ -12721,7 +12725,9 @@
      "2026-12-21T14:00:00",
      "2026-12-21T19:00:00",
      "2026-12-22T01:00:00"
-    ]
+    ],
+    "tries": 1,
+    "last_error": "publishing failed: User is performing too many actions"
    }
   ],
   "pick": "day",
