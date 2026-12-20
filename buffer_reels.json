@@ -374,9 +374,14 @@
   "last_error": {
    "youtube": "Buffer would not make the youtube post: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day."
   },
-  "wait_until": {
-   "youtube": "2026-12-20T06:05:00"
-  }
+  "youtube": {
+   "post_id": "6b279615ba690c34a130d9d4",
+   "status": "sent",
+   "link": "https://www.youtube.com/watch?v=F-5z5kLT5ZQ",
+   "draft": false,
+   "at_utc": "2026-12-20T08:47:20"
+  },
+  "finished": true
  },
  "red-oak-sewer-plant-rate-up-21-percent:C": {
   "gave_up_on": {
