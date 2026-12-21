@@ -407,9 +407,14 @@
   "last_error": {
    "youtube": "Buffer would not make the youtube post: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day."
   },
-  "wait_until": {
-   "youtube": "2026-12-21T06:05:00"
-  }
+  "youtube": {
+   "post_id": "6b28e9cc78db52723b9d5c40",
+   "status": "sent",
+   "link": "https://www.youtube.com/watch?v=pInaXmcl3aA",
+   "draft": false,
+   "at_utc": "2026-12-21T08:56:46"
+  },
+  "finished": true
  },
  "melissa-vineyard-hills-pid-6174-a-year:C": {
   "gave_up_on": {
