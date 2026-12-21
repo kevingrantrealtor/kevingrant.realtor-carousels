@@ -12567,7 +12567,27 @@
     ],
     "media_id": "18665076754026698",
     "posted_at_utc": "2026-12-20T14:54:39",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "day1": {
+     "comments": 0,
+     "likes": 5,
+     "views": 1230,
+     "kw": 0,
+     "age_h": 24.9
+    },
+    "score": {
+     "comments": 0,
+     "likes": 5,
+     "views": 1230
+    },
+    "picked": true,
+    "main_at_utc": "2026-12-21T14:00:00",
+    "judged": true,
+    "main_done": true,
+    "main_media_id": "18098784092686236",
+    "main_posted_at_utc": "2026-12-21T15:51:00",
+    "result": "posted to the main feed",
+    "file_deleted": true
    },
    {
     "v": "B",
@@ -12585,7 +12605,10 @@
     ],
     "tries": 3,
     "last_error": "publishing failed: An unexpected error has occurred. Please retry your request later.",
-    "failed": true
+    "failed": true,
+    "judged": true,
+    "result": "never went out",
+    "file_deleted": true
    },
    {
     "v": "C",
@@ -12603,7 +12626,10 @@
     ],
     "tries": 3,
     "last_error": "publishing failed: User is performing too many actions",
-    "failed": true
+    "failed": true,
+    "judged": true,
+    "result": "never went out",
+    "file_deleted": true
    }
   ],
   "pick": "day",
@@ -12633,7 +12659,10 @@
     ],
     "tries": 3,
     "last_error": "publishing failed: User is performing too many actions",
-    "failed": true
+    "failed": true,
+    "judged": true,
+    "result": "never went out",
+    "file_deleted": true
    },
    {
     "v": "B",
@@ -12651,7 +12680,10 @@
     ],
     "tries": 3,
     "last_error": "publishing failed: User is performing too many actions",
-    "failed": true
+    "failed": true,
+    "judged": true,
+    "result": "never went out",
+    "file_deleted": true
    },
    {
     "v": "C",
@@ -12669,7 +12701,10 @@
     ],
     "tries": 3,
     "last_error": "publishing failed: User is performing too many actions",
-    "failed": true
+    "failed": true,
+    "judged": true,
+    "result": "never went out",
+    "file_deleted": true
    }
   ],
   "pick": "day",
@@ -12701,7 +12736,15 @@
     "last_error": "publishing failed: User is performing too many actions",
     "media_id": "18014031386783235",
     "posted_at_utc": "2026-12-21T08:54:46",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "score": {
+     "comments": 0,
+     "likes": 2,
+     "views": 201
+    },
+    "picked": true,
+    "main_at_utc": "2026-12-21T19:00:00",
+    "judged": true
    },
    {
     "v": "B",
@@ -12719,7 +12762,10 @@
     ],
     "tries": 3,
     "last_error": "publishing failed: User is performing too many actions",
-    "failed": true
+    "failed": true,
+    "judged": true,
+    "result": "never went out",
+    "file_deleted": true
    },
    {
     "v": "C",
@@ -12737,7 +12783,10 @@
     ],
     "tries": 3,
     "last_error": "publishing failed: User is performing too many actions",
-    "failed": true
+    "failed": true,
+    "judged": true,
+    "result": "never went out",
+    "file_deleted": true
    }
   ],
   "pick": "day",
