@@ -13302,5 +13302,62 @@
   "main_at_utc": "2026-12-25T14:00:00",
   "main": {},
   "added": "2026-12-22"
+ },
+ {
+  "slug": "garland-40000-home-remodel-money-axe",
+  "town": "Garland",
+  "versions": [
+   {
+    "v": "A",
+    "tag": "reel-garland-40000-home-remodel-money-axe-a",
+    "asset": "garland-40000-home-remodel-money-axe-A.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\n40,000 dollars is the most Garland will pay toward remodeling one house, under a program the council approved December 15.\n\nIf you don't know me, I'm Kevin Grant. I'm a real estate agent here in town. The City of Garland says its council approved a new home remodel program December 15. It pays back up to 25 percent of a big remodel, up to 40,000 dollars.\n\nThe job has to cost at least 20,000, and it has to include some outside work. The city's own example is a 60,000 dollar remodel. The city sends back 15,000 and the owner covers 45,000. The owner pays first though, and the money comes after the final inspection.\n\nIt opens one neighborhood at a time. Axe is planned first, by the second quarter of 2027. The average house there was built in 1963.\n\nOn an older house, the remodel is part of the price. So the real question is which towns still fit your budget.\n\nSources: City of Garland (Dec 18), City of Garland work session packet (Nov 30), Garland Housing Strategy (June 2026), Mayor Dylan Hedrick's work session notes, Hyperlocal Loop (Dec 18).\n\nPhotos: Michael Barera, CC BY-SA 4.0, Frj, CC BY-SA 4.0, William Addington, CC BY-SA 2.5, Mondo tiki man, CC BY 3.0, via Wikimedia Commons.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-12-24T17:00:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-12-24",
+    "pick_at_utc": [
+     "2026-12-25T14:00:00",
+     "2026-12-25T19:00:00",
+     "2026-12-26T01:00:00"
+    ]
+   },
+   {
+    "v": "B",
+    "tag": "reel-garland-40000-home-remodel-money-axe-b",
+    "asset": "garland-40000-home-remodel-money-axe-B.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\nGarland is going to pay part of the bill when some homeowners redo a kitchen or a bathroom.\n\nIf you don't know me, I'm Kevin Grant. I'm a real estate agent here in town. The City of Garland says its council approved a new home remodel program December 15. It pays back up to 25 percent of a big remodel, up to 40,000 dollars.\n\nThe job has to cost at least 20,000, and it has to include some outside work. The city's own example is a 60,000 dollar remodel. The city sends back 15,000 and the owner covers 45,000. The owner pays first though, and the money comes after the final inspection.\n\nIt opens one neighborhood at a time. Axe is planned first, by the second quarter of 2027. The average house there was built in 1963.\n\nOn an older house, the remodel is part of the price. So the real question is which towns still fit your budget.\n\nSources: City of Garland (Dec 18), City of Garland work session packet (Nov 30), Garland Housing Strategy (June 2026), Mayor Dylan Hedrick's work session notes, Hyperlocal Loop (Dec 18).\n\nPhotos: Michael Barera, CC BY-SA 4.0, Frj, CC BY-SA 4.0, William Addington, CC BY-SA 2.5, Mondo tiki man, CC BY 3.0, via Wikimedia Commons.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-12-24T18:00:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-12-24",
+    "pick_at_utc": [
+     "2026-12-25T14:00:00",
+     "2026-12-25T19:00:00",
+     "2026-12-26T01:00:00"
+    ]
+   },
+   {
+    "v": "C",
+    "tag": "reel-garland-40000-home-remodel-money-axe-c",
+    "asset": "garland-40000-home-remodel-money-axe-C.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\nBy the middle of 2027 Garland plans to start helping homeowners in the Axe neighborhood pay for big remodels.\n\nIf you don't know me, I'm Kevin Grant. I'm a real estate agent here in town. The City of Garland says its council approved a new home remodel program December 15. It pays back up to 25 percent of a big remodel, up to 40,000 dollars.\n\nThe job has to cost at least 20,000, and it has to include some outside work. The city's own example is a 60,000 dollar remodel. The city sends back 15,000 and the owner covers 45,000. The owner pays first though, and the money comes after the final inspection.\n\nIt opens one neighborhood at a time. Axe is planned first, by the second quarter of 2027. The average house there was built in 1963.\n\nOn an older house, the remodel is part of the price. So the real question is which towns still fit your budget.\n\nSources: City of Garland (Dec 18), City of Garland work session packet (Nov 30), Garland Housing Strategy (June 2026), Mayor Dylan Hedrick's work session notes, Hyperlocal Loop (Dec 18).\n\nPhotos: Michael Barera, CC BY-SA 4.0, Frj, CC BY-SA 4.0, William Addington, CC BY-SA 2.5, Mondo tiki man, CC BY 3.0, via Wikimedia Commons.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-12-24T19:00:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-12-24",
+    "pick_at_utc": [
+     "2026-12-25T14:00:00",
+     "2026-12-25T19:00:00",
+     "2026-12-26T01:00:00"
+    ]
+   }
+  ],
+  "pick": "day",
+  "keyword": "BUDGET",
+  "trials_ok": true,
+  "main_at_utc": "2026-12-25T14:00:00",
+  "main": {},
+  "added": "2026-12-22"
  }
 ]
