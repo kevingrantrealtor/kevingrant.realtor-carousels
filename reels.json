@@ -13530,5 +13530,62 @@
   "main_at_utc": "2026-12-27T14:00:00",
   "main": {},
   "added": "2026-12-22"
+ },
+ {
+  "slug": "melissa-66-million-new-debt-athletic-center",
+  "town": "Melissa",
+  "versions": [
+   {
+    "v": "A",
+    "tag": "reel-melissa-66-million-new-debt-athletic-center-a",
+    "asset": "melissa-66-million-new-debt-athletic-center-A.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\nMelissa put up to 66.6 million dollars of new debt on its December 8 agenda, and property taxes stand behind it.\n\nIf you don't know me, I'm Kevin Grant. I'm a real estate agent here in town. Melissa had up to 66.6 million dollars in new debt on its December 8 council agenda. I haven't found the final vote or the final amount posted yet.\n\nThe project list has the Melissa Athletic Center, a water facility, a sewer lift station design and land. The center alone is priced at about 36.9 million dollars. The city says its share of sales tax pays for that one. With interest, the city's notice puts the full payback near 116 million dollars.\n\nProperty taxes stand behind the debt too. The city kept its tax rate the same this year, at about 45 cents per 100 dollars. Its example home is taxed on 432,453 dollars, and that's about 1,964 dollars a year in city tax.\n\nThe rate is flat, but the debt plan is big. So the real question is which towns still fit your budget.\n\nSources: City of Melissa notice of intention and Dec. 8, 2026 council packet. The Dallas Chronicle, Dec. 9, 2026.\n\nPhotos: KartaView contributors, CC BY-SA 4.0 (cropped).\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-12-26T17:00:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-12-26",
+    "pick_at_utc": [
+     "2026-12-27T14:00:00",
+     "2026-12-27T19:00:00",
+     "2026-12-28T01:00:00"
+    ]
+   },
+   {
+    "v": "B",
+    "tag": "reel-melissa-66-million-new-debt-athletic-center-b",
+    "asset": "melissa-66-million-new-debt-athletic-center-B.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\nA 36.9 million dollar athletic center is planned in Melissa, and new debt on the city's agenda would help build it.\n\nIf you don't know me, I'm Kevin Grant. I'm a real estate agent here in town. Melissa had up to 66.6 million dollars in new debt on its December 8 council agenda. I haven't found the final vote or the final amount posted yet.\n\nThe project list has the Melissa Athletic Center, a water facility, a sewer lift station design and land. The center alone is priced at about 36.9 million dollars. The city says its share of sales tax pays for that one. With interest, the city's notice puts the full payback near 116 million dollars.\n\nProperty taxes stand behind the debt too. The city kept its tax rate the same this year, at about 45 cents per 100 dollars. Its example home is taxed on 432,453 dollars, and that's about 1,964 dollars a year in city tax.\n\nThe rate is flat, but the debt plan is big. So the real question is which towns still fit your budget.\n\nSources: City of Melissa notice of intention and Dec. 8, 2026 council packet. The Dallas Chronicle, Dec. 9, 2026.\n\nPhotos: KartaView contributors, CC BY-SA 4.0 (cropped).\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-12-26T18:00:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-12-26",
+    "pick_at_utc": [
+     "2026-12-27T14:00:00",
+     "2026-12-27T19:00:00",
+     "2026-12-28T01:00:00"
+    ]
+   },
+   {
+    "v": "C",
+    "tag": "reel-melissa-66-million-new-debt-athletic-center-c",
+    "asset": "melissa-66-million-new-debt-athletic-center-C.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\nPaying back Melissa's newest debt plan could take 116 million dollars once you add in the interest.\n\nIf you don't know me, I'm Kevin Grant. I'm a real estate agent here in town. Melissa had up to 66.6 million dollars in new debt on its December 8 council agenda. I haven't found the final vote or the final amount posted yet.\n\nThe project list has the Melissa Athletic Center, a water facility, a sewer lift station design and land. The center alone is priced at about 36.9 million dollars. The city says its share of sales tax pays for that one. With interest, the city's notice puts the full payback near 116 million dollars.\n\nProperty taxes stand behind the debt too. The city kept its tax rate the same this year, at about 45 cents per 100 dollars. Its example home is taxed on 432,453 dollars, and that's about 1,964 dollars a year in city tax.\n\nThe rate is flat, but the debt plan is big. So the real question is which towns still fit your budget.\n\nSources: City of Melissa notice of intention and Dec. 8, 2026 council packet. The Dallas Chronicle, Dec. 9, 2026.\n\nPhotos: KartaView contributors, CC BY-SA 4.0 (cropped).\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-12-26T19:00:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-12-26",
+    "pick_at_utc": [
+     "2026-12-27T14:00:00",
+     "2026-12-27T19:00:00",
+     "2026-12-28T01:00:00"
+    ]
+   }
+  ],
+  "pick": "day",
+  "keyword": "BUDGET",
+  "trials_ok": true,
+  "main_at_utc": "2026-12-27T14:00:00",
+  "main": {},
+  "added": "2026-12-22"
  }
 ]
