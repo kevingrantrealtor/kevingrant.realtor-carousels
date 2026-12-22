@@ -13074,5 +13074,62 @@
   "main_at_utc": "2026-12-23T14:00:00",
   "main": {},
   "added": "2026-12-22"
+ },
+ {
+  "slug": "dfw-fha-loan-limit-frozen-2027",
+  "town": "Dallas-Fort Worth",
+  "versions": [
+   {
+    "v": "A",
+    "tag": "reel-dfw-fha-loan-limit-frozen-2027-a",
+    "asset": "dfw-fha-loan-limit-frozen-2027-A.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\nOn January 1, the regular home loan limit in DFW goes up 22,650 dollars, and the FHA limit does not move at all.\n\nIf you don't know me, I'm Kevin Grant. I'm a real estate agent here in town. The FHA loan limit for a one-family home in DFW is 563,500 dollars for 2027. That's the same as 2026. FHA is the loan the government insures, and the money down can be as low as 3.5 percent.\n\nMost Texas counties got a raise. Houston's limit goes from 541,287 to 556,010, which is 14,723 more. DFW was already above that, and home prices here didn't rise enough to move ours.\n\nThe regular loan limit does go up here, from 832,750 to 855,400. That's 22,650 more. Both start January 1, and both are caps on the loan, not on the price of the house.\n\nGo over the cap and it takes more money down or a different kind of loan. So the real question is which towns still fit your budget under those caps.\n\nSources: HUD FHA Mortgage Limits lookup, Dec. 21, 2026. HUD release, Dec. 4, 2026. FHFA release and county list, Nov. 24, 2026. Home Buying Institute, Dec. 5, 2026.\n\nPhotos: Renelibrary, CC BY-SA 4.0, via Wikimedia Commons.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-12-22T21:00:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-12-22",
+    "pick_at_utc": [
+     "2026-12-23T14:00:00",
+     "2026-12-23T19:00:00",
+     "2026-12-24T01:00:00"
+    ]
+   },
+   {
+    "v": "B",
+    "tag": "reel-dfw-fha-loan-limit-frozen-2027-b",
+    "asset": "dfw-fha-loan-limit-frozen-2027-B.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\n563,500 dollars is the 2027 FHA loan limit for a DFW house, the same as 2026, while most Texas counties got a raise.\n\nIf you don't know me, I'm Kevin Grant. I'm a real estate agent here in town. The FHA loan limit for a one-family home in DFW is 563,500 dollars for 2027. That's the same as 2026. FHA is the loan the government insures, and the money down can be as low as 3.5 percent.\n\nMost Texas counties got a raise. Houston's limit goes from 541,287 to 556,010, which is 14,723 more. DFW was already above that, and home prices here didn't rise enough to move ours.\n\nThe regular loan limit does go up here, from 832,750 to 855,400. That's 22,650 more. Both start January 1, and both are caps on the loan, not on the price of the house.\n\nGo over the cap and it takes more money down or a different kind of loan. So the real question is which towns still fit your budget under those caps.\n\nSources: HUD FHA Mortgage Limits lookup, Dec. 21, 2026. HUD release, Dec. 4, 2026. FHFA release and county list, Nov. 24, 2026. Home Buying Institute, Dec. 5, 2026.\n\nPhotos: Renelibrary, CC BY-SA 4.0, via Wikimedia Commons.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-12-22T21:30:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-12-22",
+    "pick_at_utc": [
+     "2026-12-23T14:00:00",
+     "2026-12-23T19:00:00",
+     "2026-12-24T01:00:00"
+    ]
+   },
+   {
+    "v": "C",
+    "tag": "reel-dfw-fha-loan-limit-frozen-2027-c",
+    "asset": "dfw-fha-loan-limit-frozen-2027-C.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\nHouston's FHA home loan limit goes up 14,723 dollars for 2027, and Dallas-Fort Worth's goes up zero.\n\nIf you don't know me, I'm Kevin Grant. I'm a real estate agent here in town. The FHA loan limit for a one-family home in DFW is 563,500 dollars for 2027. That's the same as 2026. FHA is the loan the government insures, and the money down can be as low as 3.5 percent.\n\nMost Texas counties got a raise. Houston's limit goes from 541,287 to 556,010, which is 14,723 more. DFW was already above that, and home prices here didn't rise enough to move ours.\n\nThe regular loan limit does go up here, from 832,750 to 855,400. That's 22,650 more. Both start January 1, and both are caps on the loan, not on the price of the house.\n\nGo over the cap and it takes more money down or a different kind of loan. So the real question is which towns still fit your budget under those caps.\n\nSources: HUD FHA Mortgage Limits lookup, Dec. 21, 2026. HUD release, Dec. 4, 2026. FHFA release and county list, Nov. 24, 2026. Home Buying Institute, Dec. 5, 2026.\n\nPhotos: Renelibrary, CC BY-SA 4.0, via Wikimedia Commons.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-12-22T22:00:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-12-22",
+    "pick_at_utc": [
+     "2026-12-23T14:00:00",
+     "2026-12-23T19:00:00",
+     "2026-12-24T01:00:00"
+    ]
+   }
+  ],
+  "pick": "day",
+  "keyword": "BUDGET",
+  "trials_ok": true,
+  "main_at_utc": "2026-12-23T14:00:00",
+  "main": {},
+  "added": "2026-12-22"
  }
 ]
