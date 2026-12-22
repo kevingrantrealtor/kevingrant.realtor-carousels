@@ -14100,5 +14100,62 @@
   "main_at_utc": "2027-01-01T14:00:00",
   "main": {},
   "added": "2026-12-22"
+ },
+ {
+  "slug": "wills-point-rocky-creek-83-million-housing-district",
+  "town": "Wills Point",
+  "versions": [
+   {
+    "v": "A",
+    "tag": "reel-wills-point-rocky-creek-83-million-housing-district-a",
+    "asset": "wills-point-rocky-creek-83-million-housing-district-A.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\nA new housing district near Wills Point could carry 83.6 million dollars in bonds, and Kaufman County voted to fight it.\n\nIf you don't know me, I'm Kevin Grant. I'm a real estate agent here in town. On December 8, Kaufman County commissioners voted to oppose a new housing district and ask the state to look at it again. It's called Rocky Creek Ranch, and the state approved it on November 4.\n\nThe plan is about 1,948 homes on about 460 acres southwest of Wills Point. It's off FM 2965, and part of it sits in Van Zandt County. State papers estimate 83.6 million dollars in bonds, with about 14.8 million of that for roads.\n\nThe homes inside would pay a district tax, projected at one dollar per 100 dollars of value. The lowest planned price is 295,000 dollars. 295,000 divided by 100 is 2,950 dollars a year, before any exemptions. That's on top of the other property taxes.\n\nThat's a real chunk of a monthly payment. So the real question is which towns still fit your budget.\n\nSources: Texas Commission on Environmental Quality, Docket 2026-1153-DIS. Citizen Portal, Nov. 4 and Dec. 8, 2026. OpenTexas, Dec. 8, 2026.\n\nPhotos: Larry D. Moore, CC BY 4.0, Billy Hathorn, CC BY 3.0, via Wikimedia Commons.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-12-31T17:00:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-12-31",
+    "pick_at_utc": [
+     "2027-01-01T14:00:00",
+     "2027-01-01T19:00:00",
+     "2027-01-02T01:00:00"
+    ]
+   },
+   {
+    "v": "B",
+    "tag": "reel-wills-point-rocky-creek-83-million-housing-district-b",
+    "asset": "wills-point-rocky-creek-83-million-housing-district-B.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\nThe state said yes to a big new housing district north of I-20, and Kaufman County commissioners are pushing back.\n\nIf you don't know me, I'm Kevin Grant. I'm a real estate agent here in town. On December 8, Kaufman County commissioners voted to oppose a new housing district and ask the state to look at it again. It's called Rocky Creek Ranch, and the state approved it on November 4.\n\nThe plan is about 1,948 homes on about 460 acres southwest of Wills Point. It's off FM 2965, and part of it sits in Van Zandt County. State papers estimate 83.6 million dollars in bonds, with about 14.8 million of that for roads.\n\nThe homes inside would pay a district tax, projected at one dollar per 100 dollars of value. The lowest planned price is 295,000 dollars. 295,000 divided by 100 is 2,950 dollars a year, before any exemptions. That's on top of the other property taxes.\n\nThat's a real chunk of a monthly payment. So the real question is which towns still fit your budget.\n\nSources: Texas Commission on Environmental Quality, Docket 2026-1153-DIS. Citizen Portal, Nov. 4 and Dec. 8, 2026. OpenTexas, Dec. 8, 2026.\n\nPhotos: Larry D. Moore, CC BY 4.0, Billy Hathorn, CC BY 3.0, via Wikimedia Commons.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-12-31T18:00:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-12-31",
+    "pick_at_utc": [
+     "2027-01-01T14:00:00",
+     "2027-01-01T19:00:00",
+     "2027-01-02T01:00:00"
+    ]
+   },
+   {
+    "v": "C",
+    "tag": "reel-wills-point-rocky-creek-83-million-housing-district-c",
+    "asset": "wills-point-rocky-creek-83-million-housing-district-C.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\nOne new district tax could run 2,950 dollars a year on a 295,000 dollar home planned near Wills Point.\n\nIf you don't know me, I'm Kevin Grant. I'm a real estate agent here in town. On December 8, Kaufman County commissioners voted to oppose a new housing district and ask the state to look at it again. It's called Rocky Creek Ranch, and the state approved it on November 4.\n\nThe plan is about 1,948 homes on about 460 acres southwest of Wills Point. It's off FM 2965, and part of it sits in Van Zandt County. State papers estimate 83.6 million dollars in bonds, with about 14.8 million of that for roads.\n\nThe homes inside would pay a district tax, projected at one dollar per 100 dollars of value. The lowest planned price is 295,000 dollars. 295,000 divided by 100 is 2,950 dollars a year, before any exemptions. That's on top of the other property taxes.\n\nThat's a real chunk of a monthly payment. So the real question is which towns still fit your budget.\n\nSources: Texas Commission on Environmental Quality, Docket 2026-1153-DIS. Citizen Portal, Nov. 4 and Dec. 8, 2026. OpenTexas, Dec. 8, 2026.\n\nPhotos: Larry D. Moore, CC BY 4.0, Billy Hathorn, CC BY 3.0, via Wikimedia Commons.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-12-31T19:00:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-12-31",
+    "pick_at_utc": [
+     "2027-01-01T14:00:00",
+     "2027-01-01T19:00:00",
+     "2027-01-02T01:00:00"
+    ]
+   }
+  ],
+  "pick": "day",
+  "keyword": "BUDGET",
+  "trials_ok": true,
+  "main_at_utc": "2027-01-01T14:00:00",
+  "main": {},
+  "added": "2026-12-22"
  }
 ]
