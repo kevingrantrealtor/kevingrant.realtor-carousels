@@ -13644,5 +13644,62 @@
   "main_at_utc": "2026-12-28T14:00:00",
   "main": {},
   "added": "2026-12-22"
+ },
+ {
+  "slug": "cleburne-johnson-county-tax-rate-41-cents",
+  "town": "Cleburne",
+  "versions": [
+   {
+    "v": "A",
+    "tag": "reel-cleburne-johnson-county-tax-rate-41-cents-a",
+    "asset": "cleburne-johnson-county-tax-rate-41-cents-A.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\n5 million dollars in higher costs and lost jail money helped push up the Johnson County property tax rate.\n\nIf you don't know me, I'm Kevin Grant. I'm a real estate agent here in town. Johnson County's property tax rate went from 38.9 cents to 41.7 cents per 100 dollars. The bills are out and January 31 is the last day to pay without a penalty.\n\nThe county judge pointed to health insurance going up about 2 million dollars a year and about 3 million less from leasing jail beds. That's 5 million together. One cent of the rate goes with 60 million dollars in transportation bonds voters approved.\n\nHere's the math on a home taxed at 300,000 dollars. The tax office shows 2.77 cents more per 100 dollars than last year, so about 83 dollars more a year. That's the county part only.\n\nSchool and city taxes are on top of that. So the real question is which towns still fit your budget.\n\nSources: Cleburne Times-Review, Oct. 3, 2026. Johnson County Tax Office.\n\nPhotos: 25or6to4, CC BY-SA 4.0, Larry D. Moore, CC BY 4.0, Renelibrary, CC BY-SA 4.0, via Wikimedia Commons.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-12-27T17:00:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-12-27",
+    "pick_at_utc": [
+     "2026-12-28T14:00:00",
+     "2026-12-28T19:00:00",
+     "2026-12-29T01:00:00"
+    ]
+   },
+   {
+    "v": "B",
+    "tag": "reel-cleburne-johnson-county-tax-rate-41-cents-b",
+    "asset": "cleburne-johnson-county-tax-rate-41-cents-B.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\nJohnson County raised its property tax rate from 38.9 cents to 41.7 cents, and those bills are due by January 31.\n\nIf you don't know me, I'm Kevin Grant. I'm a real estate agent here in town. Johnson County's property tax rate went from 38.9 cents to 41.7 cents per 100 dollars. The bills are out and January 31 is the last day to pay without a penalty.\n\nThe county judge pointed to health insurance going up about 2 million dollars a year and about 3 million less from leasing jail beds. That's 5 million together. One cent of the rate goes with 60 million dollars in transportation bonds voters approved.\n\nHere's the math on a home taxed at 300,000 dollars. The tax office shows 2.77 cents more per 100 dollars than last year, so about 83 dollars more a year. That's the county part only.\n\nSchool and city taxes are on top of that. So the real question is which towns still fit your budget.\n\nSources: Cleburne Times-Review, Oct. 3, 2026. Johnson County Tax Office.\n\nPhotos: 25or6to4, CC BY-SA 4.0, Larry D. Moore, CC BY 4.0, Renelibrary, CC BY-SA 4.0, via Wikimedia Commons.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-12-27T18:00:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-12-27",
+    "pick_at_utc": [
+     "2026-12-28T14:00:00",
+     "2026-12-28T19:00:00",
+     "2026-12-29T01:00:00"
+    ]
+   },
+   {
+    "v": "C",
+    "tag": "reel-cleburne-johnson-county-tax-rate-41-cents-c",
+    "asset": "cleburne-johnson-county-tax-rate-41-cents-C.mp4",
+    "caption": "Comment the word \"BUDGET\" on this post and I'll send you the towns and homes that fit your budget \ud83d\udc47\n\nHomes in Cleburne and Joshua are getting tax bills with a higher Johnson County rate on them.\n\nIf you don't know me, I'm Kevin Grant. I'm a real estate agent here in town. Johnson County's property tax rate went from 38.9 cents to 41.7 cents per 100 dollars. The bills are out and January 31 is the last day to pay without a penalty.\n\nThe county judge pointed to health insurance going up about 2 million dollars a year and about 3 million less from leasing jail beds. That's 5 million together. One cent of the rate goes with 60 million dollars in transportation bonds voters approved.\n\nHere's the math on a home taxed at 300,000 dollars. The tax office shows 2.77 cents more per 100 dollars than last year, so about 83 dollars more a year. That's the county part only.\n\nSchool and city taxes are on top of that. So the real question is which towns still fit your budget.\n\nSources: Cleburne Times-Review, Oct. 3, 2026. Johnson County Tax Office.\n\nPhotos: 25or6to4, CC BY-SA 4.0, Larry D. Moore, CC BY 4.0, Renelibrary, CC BY-SA 4.0, via Wikimedia Commons.\n\nKevin Grant, Realtor | Pax Realty\n\nCall or text (972) 975-8280",
+    "trial_at_utc": "2026-12-27T19:00:00",
+    "keyword": "BUDGET",
+    "ending": "budget",
+    "batch": "2026-12-27",
+    "pick_at_utc": [
+     "2026-12-28T14:00:00",
+     "2026-12-28T19:00:00",
+     "2026-12-29T01:00:00"
+    ]
+   }
+  ],
+  "pick": "day",
+  "keyword": "BUDGET",
+  "trials_ok": true,
+  "main_at_utc": "2026-12-28T14:00:00",
+  "main": {},
+  "added": "2026-12-22"
  }
 ]
