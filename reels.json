@@ -13046,7 +13046,14 @@
     },
     "judged": true,
     "result": "not picked for the main feed",
-    "file_deleted": true
+    "file_deleted": true,
+    "day1": {
+     "comments": 0,
+     "likes": 0,
+     "views": 177,
+     "kw": 0,
+     "age_h": 24.7
+    }
    },
    {
     "v": "B",
@@ -13305,7 +13312,7 @@
      "2026-12-24T19:00:00",
      "2026-12-25T01:00:00"
     ],
-    "tries": 1,
+    "tries": 2,
     "last_error": "publishing failed: User is performing too many actions"
    },
    {
@@ -13322,7 +13329,7 @@
      "2026-12-24T19:00:00",
      "2026-12-25T01:00:00"
     ],
-    "tries": 1,
+    "tries": 2,
     "last_error": "publishing failed: User is performing too many actions"
    }
   ],
