@@ -13195,7 +13195,14 @@
     },
     "judged": true,
     "result": "not picked for the main feed",
-    "file_deleted": true
+    "file_deleted": true,
+    "day1": {
+     "comments": 0,
+     "likes": 0,
+     "views": 132,
+     "kw": 0,
+     "age_h": 24.5
+    }
    },
    {
     "v": "C",
