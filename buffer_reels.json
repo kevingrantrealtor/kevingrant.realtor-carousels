@@ -440,16 +440,21 @@
   "last_error": {
    "youtube": "Buffer made the youtube post but it failed: This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel."
   },
-  "wait_until": {
-   "youtube": "2026-12-23T06:05:00"
-  },
   "failed_posts": [
    {
     "service": "youtube",
     "post_id": "6b2a166a57f52dcb11044b37",
     "at_utc": "2026-12-22T06:19:23"
    }
-  ]
+  ],
+  "youtube": {
+   "post_id": "6b2b67e0a30292cd83530bec",
+   "status": "sent",
+   "link": "https://www.youtube.com/watch?v=5JRdkJYmUog",
+   "draft": false,
+   "at_utc": "2026-12-23T06:19:14"
+  },
+  "finished": true
  },
  "tarrant-county-home-values-2027-reappraisal:A": {
   "tiktok": {
