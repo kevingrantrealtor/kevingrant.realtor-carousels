@@ -467,9 +467,14 @@
   "last_error": {
    "youtube": "Buffer would not make the youtube post: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day."
   },
-  "wait_until": {
-   "youtube": "2026-12-24T06:05:00"
-  }
+  "youtube": {
+   "post_id": "6b2cdd3219ced2050aa2f200",
+   "status": "sent",
+   "link": "https://www.youtube.com/watch?v=JYhIqwIAgxM",
+   "draft": false,
+   "at_utc": "2026-12-24T08:52:04"
+  },
+  "finished": true
  },
  "richardson-missing-middle-quarter-afford:A": {
   "gave_up_on": {
