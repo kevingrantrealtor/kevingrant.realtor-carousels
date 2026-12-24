@@ -13519,7 +13519,10 @@
      "2026-12-25T14:00:00",
      "2026-12-25T19:00:00",
      "2026-12-26T01:00:00"
-    ]
+    ],
+    "media_id": "18511675471100647",
+    "posted_at_utc": "2026-12-24T20:13:29",
+    "landed_as_trial": true
    },
    {
     "v": "B",
@@ -13534,7 +13537,9 @@
      "2026-12-25T14:00:00",
      "2026-12-25T19:00:00",
      "2026-12-26T01:00:00"
-    ]
+    ],
+    "tries": 1,
+    "last_error": "publishing failed: User is performing too many actions"
    },
    {
     "v": "C",
@@ -13549,7 +13554,9 @@
      "2026-12-25T14:00:00",
      "2026-12-25T19:00:00",
      "2026-12-26T01:00:00"
-    ]
+    ],
+    "tries": 1,
+    "last_error": "publishing failed: User is performing too many actions"
    }
   ],
   "pick": "day",
