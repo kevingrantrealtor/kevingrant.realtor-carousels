@@ -13464,7 +13464,14 @@
     },
     "judged": true,
     "result": "not picked for the main feed",
-    "file_deleted": true
+    "file_deleted": true,
+    "day1": {
+     "comments": 0,
+     "likes": 0,
+     "views": 155,
+     "kw": 0,
+     "age_h": 24.0
+    }
    },
    {
     "v": "B",
@@ -13490,7 +13497,14 @@
     },
     "picked": true,
     "main_at_utc": "2026-12-25T19:00:00",
-    "judged": true
+    "judged": true,
+    "day1": {
+     "comments": 1,
+     "likes": 0,
+     "views": 148,
+     "kw": 0,
+     "age_h": 24.0
+    }
    },
    {
     "v": "C",
@@ -13516,7 +13530,14 @@
     },
     "judged": true,
     "result": "not picked for the main feed",
-    "file_deleted": true
+    "file_deleted": true,
+    "day1": {
+     "comments": 0,
+     "likes": 0,
+     "views": 150,
+     "kw": 0,
+     "age_h": 24.0
+    }
    }
   ],
   "pick": "day",
