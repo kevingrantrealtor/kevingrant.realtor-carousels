@@ -13932,8 +13932,8 @@
      "2026-12-27T19:00:00",
      "2026-12-28T01:00:00"
     ],
-    "tries": 1,
-    "last_error": "publishing failed: User is performing too many actions"
+    "tries": 2,
+    "last_error": "publishing failed: An unexpected error has occurred. Please retry your request later."
    },
    {
     "v": "C",
@@ -13949,7 +13949,7 @@
      "2026-12-27T19:00:00",
      "2026-12-28T01:00:00"
     ],
-    "tries": 1,
+    "tries": 2,
     "last_error": "publishing failed: User is performing too many actions"
    }
   ],
