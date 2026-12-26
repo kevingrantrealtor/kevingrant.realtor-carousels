@@ -500,16 +500,21 @@
   "last_error": {
    "youtube": "Buffer made the youtube post but it failed: This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel."
   },
-  "wait_until": {
-   "youtube": "2026-12-26T06:05:00"
-  },
   "failed_posts": [
    {
     "service": "youtube",
     "post_id": "6b2e0ae02b0a871074b31733",
     "at_utc": "2026-12-25T06:19:14"
    }
-  ]
+  ],
+  "youtube": {
+   "post_id": "6b2f7d341190b2fe84f24299",
+   "status": "sent",
+   "link": "https://www.youtube.com/watch?v=m0Vt0SRCrcc",
+   "draft": false,
+   "at_utc": "2026-12-26T08:39:18"
+  },
+  "finished": true
  },
  "frisco-isd-412-million-bond-tax-line:B": {
   "tiktok": {
