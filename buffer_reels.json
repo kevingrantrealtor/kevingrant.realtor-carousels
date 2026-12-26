@@ -523,6 +523,12 @@
    "link": null,
    "draft": false,
    "at_utc": "2026-12-24T16:34:16"
+  },
+  "last_error": {
+   "youtube": "Buffer would not make the youtube post: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day."
+  },
+  "wait_until": {
+   "youtube": "2026-12-27T06:05:00"
   }
  },
  "garland-40000-home-remodel-money-axe:A": {
