@@ -13929,7 +13929,14 @@
     },
     "judged": true,
     "result": "not picked for the main feed",
-    "file_deleted": true
+    "file_deleted": true,
+    "day1": {
+     "comments": 0,
+     "likes": 0,
+     "views": 151,
+     "kw": 0,
+     "age_h": 24.1
+    }
    }
   ],
   "pick": "day",
@@ -13972,7 +13979,14 @@
     "main_media_id": "18105214655553112",
     "main_posted_at_utc": "2026-12-27T14:05:37",
     "result": "posted to the main feed",
-    "file_deleted": true
+    "file_deleted": true,
+    "day1": {
+     "comments": 0,
+     "likes": 2,
+     "views": 456,
+     "kw": 0,
+     "age_h": 24.1
+    }
    },
    {
     "v": "B",
