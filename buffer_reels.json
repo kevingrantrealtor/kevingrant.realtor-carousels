@@ -570,13 +570,18 @@
     "service": "youtube",
     "post_id": "6b320a0b7b4f623d92d036dc",
     "at_utc": "2026-12-28T07:04:45"
+   },
+   {
+    "service": "youtube",
+    "post_id": "6b320d7edb0813d082b2171b",
+    "at_utc": "2026-12-28T07:19:27"
    }
   ],
   "last_error": {
    "youtube": "Buffer made the youtube post but it failed: Buffer has temporarily reached its limit for publishing to YouTube, so this post wasn't published. Please try again in a few hours."
   },
   "tries": {
-   "youtube": 1
+   "youtube": 2
   }
  },
  "north-texas-home-appraisal-cap-10-to-3-percent:B": {
