@@ -525,7 +525,7 @@
    "at_utc": "2026-12-24T16:34:16"
   },
   "last_error": {
-   "youtube": "Buffer made the youtube post but it failed: This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel."
+   "youtube": "Buffer made the youtube post but it failed: Buffer has temporarily reached its limit for publishing to YouTube, so this post wasn't published. Please try again in a few hours."
   },
   "wait_until": {
    "youtube": "2026-12-28T06:05:00"
@@ -535,8 +535,16 @@
     "service": "youtube",
     "post_id": "6b30adeb7c55a0d3257e4821",
     "at_utc": "2026-12-27T06:19:25"
+   },
+   {
+    "service": "youtube",
+    "post_id": "6b31ff6c463a1e3678be8c77",
+    "at_utc": "2026-12-28T06:19:25"
    }
-  ]
+  ],
+  "tries": {
+   "youtube": 1
+  }
  },
  "garland-40000-home-remodel-money-axe:A": {
   "tiktok": {
