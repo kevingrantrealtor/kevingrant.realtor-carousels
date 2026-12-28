@@ -626,7 +626,15 @@
   },
   "tries": {
    "youtube": 1
-  }
+  },
+  "youtube": {
+   "post_id": "6b3217fc566862e1b5b356e1",
+   "status": "sent",
+   "link": "https://www.youtube.com/watch?v=CVj1Na2w2Ns",
+   "draft": false,
+   "at_utc": "2026-12-28T08:04:15"
+  },
+  "finished": true
  },
  "fort-worth-tarrant-county-savings-down-86-million:B": {
   "gave_up_on": {
