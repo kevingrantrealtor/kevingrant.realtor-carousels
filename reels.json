@@ -14504,7 +14504,9 @@
      "2026-12-30T14:00:00",
      "2026-12-30T19:00:00",
      "2026-12-31T01:00:00"
-    ]
+    ],
+    "tries": 1,
+    "last_error": "publishing failed: User is performing too many actions"
    },
    {
     "v": "C",
