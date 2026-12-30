@@ -667,5 +667,20 @@
    "youtube": "failed 3 times"
   },
   "finished": true
+ },
+ "denton-19-muds-36000-homes-tax-rates:A": {
+  "tiktok": {
+   "post_id": "6b35103c897ea2906687e5ff",
+   "status": "sending",
+   "link": null,
+   "draft": false,
+   "at_utc": "2026-12-30T14:08:06"
+  },
+  "last_error": {
+   "youtube": "Buffer would not make the youtube post: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+  },
+  "tries": {
+   "youtube": 1
+  }
  }
 }
