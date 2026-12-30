@@ -680,7 +680,11 @@
    "youtube": "Buffer would not make the youtube post: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
   },
   "tries": {
-   "youtube": 2
-  }
+   "youtube": 3
+  },
+  "gave_up_on": {
+   "youtube": "failed 3 times"
+  },
+  "finished": true
  }
 }
