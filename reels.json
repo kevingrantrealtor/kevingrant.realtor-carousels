@@ -14868,7 +14868,9 @@
      "2027-01-01T14:00:00",
      "2027-01-01T19:00:00",
      "2027-01-02T01:00:00"
-    ]
+    ],
+    "tries": 1,
+    "last_error": "publishing failed: An unexpected error has occurred. Please retry your request later."
    },
    {
     "v": "B",
