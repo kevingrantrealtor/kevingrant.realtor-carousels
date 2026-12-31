@@ -14614,7 +14614,20 @@
     ],
     "media_id": "18073005218627180",
     "posted_at_utc": "2026-12-30T14:05:28",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "score": {
+     "comments": 0,
+     "likes": 1,
+     "views": 217
+    },
+    "picked": true,
+    "main_at_utc": "2026-12-31T14:00:00",
+    "judged": true,
+    "main_done": true,
+    "main_media_id": "18124971428170670",
+    "main_posted_at_utc": "2026-12-31T14:06:53",
+    "result": "posted to the main feed",
+    "file_deleted": true
    },
    {
     "v": "B",
@@ -14632,7 +14645,15 @@
     ],
     "media_id": "17916672060309973",
     "posted_at_utc": "2026-12-30T15:04:55",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "score": {
+     "comments": 0,
+     "likes": 0,
+     "views": 258
+    },
+    "judged": true,
+    "result": "not picked for the main feed",
+    "file_deleted": true
    },
    {
     "v": "C",
@@ -14650,7 +14671,15 @@
     ],
     "media_id": "18138108841774937",
     "posted_at_utc": "2026-12-30T16:04:54",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "score": {
+     "comments": 0,
+     "likes": 0,
+     "views": 164
+    },
+    "judged": true,
+    "result": "not picked for the main feed",
+    "file_deleted": true
    }
   ],
   "pick": "day",
@@ -14680,7 +14709,10 @@
     ],
     "tries": 3,
     "last_error": "publishing failed: User is performing too many actions",
-    "failed": true
+    "failed": true,
+    "judged": true,
+    "result": "never went out",
+    "file_deleted": true
    },
    {
     "v": "B",
@@ -14698,7 +14730,10 @@
     ],
     "tries": 3,
     "last_error": "publishing failed: User is performing too many actions",
-    "failed": true
+    "failed": true,
+    "judged": true,
+    "result": "never went out",
+    "file_deleted": true
    },
    {
     "v": "C",
@@ -14716,7 +14751,10 @@
     ],
     "tries": 3,
     "last_error": "publishing failed: User is performing too many actions",
-    "failed": true
+    "failed": true,
+    "judged": true,
+    "result": "never went out",
+    "file_deleted": true
    }
   ],
   "pick": "day",
@@ -14743,7 +14781,10 @@
      "2027-01-01T14:00:00",
      "2027-01-01T19:00:00",
      "2027-01-02T01:00:00"
-    ]
+    ],
+    "media_id": "17952758673162131",
+    "posted_at_utc": "2026-12-31T14:04:56",
+    "landed_as_trial": true
    },
    {
     "v": "B",
