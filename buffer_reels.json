@@ -686,5 +686,20 @@
    "youtube": "failed 3 times"
   },
   "finished": true
+ },
+ "westlake-501-million-data-center-power-bills:A": {
+  "tiktok": {
+   "post_id": "6b3661b0897ea2906618f6da",
+   "status": "sending",
+   "link": null,
+   "draft": false,
+   "at_utc": "2026-12-31T14:07:55"
+  },
+  "last_error": {
+   "youtube": "Buffer would not make the youtube post: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+  },
+  "tries": {
+   "youtube": 1
+  }
  }
 }
