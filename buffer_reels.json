@@ -705,5 +705,20 @@
    "youtube": "failed 3 times"
   },
   "finished": true
+ },
+ "pilot-point-lantern-1-2-billion-2000-homes:B": {
+  "tiktok": {
+   "post_id": "6b37b2b95491fab3502b5fa4",
+   "status": "sending",
+   "link": null,
+   "draft": false,
+   "at_utc": "2027-01-01T14:05:56"
+  },
+  "last_error": {
+   "youtube": "Buffer would not make the youtube post: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+  },
+  "tries": {
+   "youtube": 1
+  }
  }
 }
